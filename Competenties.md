@@ -1,4 +1,4 @@
-# Competenties# 
+# Competenties
 A. Oriënteren en begrijpen
 Kiest en verantwoordt passende technische oplossingen bij het ontwerpprobleem
 
