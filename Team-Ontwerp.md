@@ -25,7 +25,7 @@ Welke vergelijkbare applicaties heb je bekeken? Wat voor features hebben die sit
 
 ## Vampr
 Vampr is een op locatie gebaseerd sociaal en professioneel netwerkplatform dat muziekontdekking, samenwerking en communicatie faciliteert tussen muzikanten, creatievelingen, professionals uit de industrie en fans.
-*https://vampr.me/
+* https://vampr.me/
 
 ## GoHendrix
 Op het online platform kun je muzikanten vinden op basis van locatie, instrument, genre en beschikbaarheid. Je kunt daar een gratis profiel aanmaken, je muziek delen en zelfs andere muzikanten volgen die je bewondert. Het is echt een leuke manier om je muzikale netwerk uit te breiden!
