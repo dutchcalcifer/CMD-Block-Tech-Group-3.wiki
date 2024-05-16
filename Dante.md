@@ -15,3 +15,14 @@ Wij hebben als groep besproken om de file structure best practises van Node.JS t
 * [Express](https://expressjs.com/)
 * [EJS](https://ejs.co/)
 * [Nodemon](https://nodemon.io/)
+
+## Week 4
+### Product
+
+### Process
+
+### Bronnen
+* [ESLint Docs](https://eslint.org/docs/latest/)
+* [Bcrypt](https://www.npmjs.com/package/bcrypt)
+* [Express-Session](https://www.npmjs.com/package/express-session)
+* [Dotenv](https://www.npmjs.com/package/dotenv)
