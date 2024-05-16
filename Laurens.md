@@ -19,6 +19,12 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 * ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
 
 #### Evalueren
+##### Wat hebben we:
+* De website start op, en is verbonden met de database, waaruit data ook opgevraagd kan worden.
+* Mappenstructuur is overzichtelijk en werkt met routes. 
+##### Wat moet er nog komen:
+* Werkende login
+* Beveiliging & Privacy
 
 #### Samen ontwerpen 
 * Er was geen feedback sessie gekomen deze week.
@@ -34,7 +40,7 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
 * Alles even ophalen na een lang weekend. Ik heb een eigen project opgezet, los van mijn klasgenoten, maar met hun hulp. 
-* Met forms om leren gaan, en github branches toepassen op ons project. 
+* Met forms om leren gaan, en git strategieën. 
 * Express-sessions bestuderen, begrijpen en toepassen voor ons project om de website zowel een betere functionaliteit als beveiliging te geven.  
 * ESlint bestudeerd en toegepast op mijn eigen project voor een betere kwaliteit van mijn code. 
 
@@ -46,19 +52,25 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 #### Prototypen en uitwerken:
 * Een werkende login in elkaar gezet, waarbij users toegevoegd kunnen worden, en alle data wordt opgeslagen in de data base. Verificatie van een req.session.user om te zorgen dat een session beveiligd blijft.
 * Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
+* Toevoeging van de "development" branch, op deze manier houden we de "main" branch veilig. 
 
 Package toevoegingen om deze extra te beveiligen:
 * Express-session
 * Bcrypt. 
 
-
-
 #### Evalueren:
+##### Voor in het vervolg:
+* Dynamische links om posts door te kunnen sturen
+* Kwaliteit van de code. Kan het korter?
+* GET edit & DELETE user moet nog toegevoegd worden
 
 #### Samen ontwerpen:
 
 ### Bronnen:
-
+* [ESLint Docs](https://eslint.org/docs/latest/)
+* [Bcrypt](https://www.npmjs.com/package/bcrypt)
+* [Express-Session](https://www.npmjs.com/package/express-session)
+* [Dotenv](https://www.npmjs.com/package/dotenv)
 
 # Feedback & Hulpvragen:
 ## Feedback:
