@@ -37,7 +37,7 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 * Express-sessions bestuderen, begrijpen en toepassen voor ons project om de website zowel een betere functionaliteit als beveiliging te geven.  
 * ESlint bestudeerd en toegepast op mijn eigen project voor een betere kwaliteit van mijn code. 
 
-#### Verbeelden en conceptualiseren 
+#### Verbeelden en conceptualiseren: 
 -
 
 #### Prototypen en uitwerken:
@@ -47,7 +47,9 @@ Package toevoegingen om deze extra te beveiligen:
 * Bcrypt. 
 * Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
 
+#### Evalueren:
 
+#### Samen ontwerpen:
 
 # Feedback & Hulpvragen:
 ## Feedback:
