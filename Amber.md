@@ -19,3 +19,10 @@ Ziggy en ik hebben onze eigen styleboard en moodboard om vervolgens bepaalde int
 
 ### Requirements list
 Ik had al snel even een lijst gemaakt van allerlei eisen en liet deze aan Ziggy zien. Deze zagen er goed uit, maar we moeten ze voor de zekerheid even laten checken bij de rest van de groep om te kijken of ze haalbaar zijn.
+
+## Bronnen
+[Formulier](https://developer.mozilla.org/en-US/docs/Learn/Forms/Your_first_form)
+[Fetch functie](https://developer.mozilla.org/en-US/docs/Web/API/fetch#examples)
+[Moodboard](https://cmdmethods.nl/cards/stepping-stones/mood-board)
+[Persona](https://cmdmethods.nl/cards/stepping-stones/persona)
+[Requirement list](https://cmdmethods.nl/cards/stepping-stones/requirements-list)
