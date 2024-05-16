@@ -60,8 +60,8 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 * Past de persona bij onze doelgroep?
 * Hoeveel schermen gaan we uit eindelijk maken?
 * Wat zijn goede functies voor de gebruiker om hun te helpen bij het vinden van een andere artiest of band?
+* Wat vinden jullie van de volgorde van het registratie formulier?
 
 ## Hulpvragen
 * Wat moet Front-end precies maken ten opzichte van Back-end?
 * Tot hoever moeten de functionaliteiten echt bruikbaar zijn? Bijv als we een chatfunctie designen, moet die het ook echt doen?
-* Wanneer kunnen we het beste gaan coderen voor de Front-end?
