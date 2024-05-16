@@ -24,7 +24,11 @@ _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocus
 
 ## Feedbackvragen
 - Vinden jullie dat onze stijlbord en moodboard een duidelijke en consistente visuele stijl communiceren die past bij ons project? Waarom wel/niet?
+
 - Komen de job stories overeen met wat wij willen bereiken met onze app? Waarom wel/niet?
+
 - Is de voorlopige wireflow goed haalbaar qua backend? Waarom wel/niet?
+
 - Zitten er functionaliteiten in de "bad, good and best practices" die jullie sowieso in onze app willen terugzien? Waarom wel/niet?
+
 ## Hulpvragen
