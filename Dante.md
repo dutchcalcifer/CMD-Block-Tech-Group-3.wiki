@@ -15,7 +15,3 @@ Na het opzetten van het Node project met `npm init -y` hebben wij de eerste paar
 * [Express](https://expressjs.com/)
 * [EJS](https://ejs.co/)
 * [Nodemon](https://nodemon.io/)
-
-
-## Week 4
-Deze week heb ik en Laurens verder gewerkt aan de backend. wij hebben samen een simpele login validatie gemaakt met Bcrypt en Express Session. De Bcrypt integratie was puzzelen. Het stukje validatie code voor de login moest heel precies worden geschreven waardoor.
