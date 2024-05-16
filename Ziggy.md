@@ -1,1 +1,27 @@
-# Verslag per week
+# Week 4
+
+## Product
+Deze week ben ik vooral samen met Amber bezig geweest met de fase "oriënteren en begrijpen” op het gebied van frontend. Samen hebben we gemaakt: stijlbord, moodboard,  job stories, persona, bad, good and best practices, literatuuronderzoek naar de doelgroep en tot slot onze eerste tijdelijke wireflow.
+
+Dit geeft ons de optie om alle keuzes aan het einde van week 4 te finalizen zodat wij in week 5 daadwerkelijk kunnen beginnen met het coderen van het front end gedeelte.
+
+## Proces
+Onze opdrachten van week 4 waren vrij standaard en kostte niet heel veel moeite, omdat wij dit proces al vaak hebben doorlopen tijdens de opleiding. Het kostte vooral wat tijd om precies uit te zoeken welke opdrachten handig zijn voor ons einddoel en welke opdrachten verplicht zijn om te maken.
+
+### Proces keuzes
+Stijl/moodboard: Tijdens het maken keken we vooral naar voorbeelden van apps die muziek bevatten. Maar ook keken we naar apps waar mensen zelf diensten kunnen aanbieden zoals fiverr.
+
+Job stories: Dit zat eigenlijk niet echt meer in ons hoofd dus we hadden teruggekeken naar vorige projecten waardoor we wisten dat we een zin moesten schrijven over de gebruiker waar de punten “situatie, motivatie en doel” van pas komen 
+
+persona: We hebben best wel een wijde doelgroep, dus uiteindelijk hebben we gekozen voor iemand precies in het midden, niet te oud maar ook niet te jong (35) . Onderwerpen die we belangrijk vonden om te beschrijven waren (over mij, personaliteit, frustraties, gedrag en motivatie), omdat we met deze onderwerpen een goede balans konden schetsen over wat onze doelgroep drijft, waar ze tegenaan lopen, en wat hen motiveert, dus hoe ze om zullen gaan met onze app.
+
+bad, good and best practices: We hebben 5 voorbeelden van soortgelijke websites en apps die 1 of meer dezelfde doelen hebben als onze app. We hebben ze daarna verdeeld op functionaliteiten en welke apps en websites het beste ons einddoel representeren.
+
+literatuuronderzoek: Om nog dieper in te gaan op onze doelgroep hebben we artikelen en forums opgezocht over de struggles die zij nu ervaren m.b.t het vinden van een band.
+
+
+wireflow: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocust op de eisen vanuit de opdracht, omdat we nog geen vast concept hebben gekozen. 
+
+## Feedbackvragen
+
+## Hulpvragen
