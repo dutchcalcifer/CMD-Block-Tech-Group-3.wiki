@@ -2,7 +2,7 @@
 
 ## Week 1 & 2
 
-Geen groepjes waren gemaakt. Voornamelijk stof leren en opdrachten maken.
+De eerste twee weken stonden in het licht van `npm install`, `Node.js` en de basis van back-end met HTTPS requests. Hierbij hebben we wat opdrachten gemaakt. 
 
 ## Week 3
 
@@ -14,22 +14,39 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 -
 
 #### Prototypen en uitwerken
-Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.
+* Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.
 
-ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
+* ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
 
 #### Evalueren
 
 #### Samen ontwerpen 
-Er was geen feedback sessie gekomen deze week.
+* Er was geen feedback sessie gekomen deze week.
+* Samen met Dante is de volledige boilerplate opgezet. Mijn focus hierbij was op routes en het gebruik van "redirect". 
 
-Samen met Dante is de volledige boilerplate opgezet. Mijn focus hierbij was op routes en het gebruik van "redirect". 
+### Bronnen
+* [Node.JS Docs](https://nodejs.org/docs/latest/api/)
+* [Express](https://expressjs.com/)
+* [EJS](https://ejs.co/)
+* [Nodemon](https://nodemon.io/)
 
 ## Week 4
-### Les 1
-Weer even alles ophalen, na een lang weekend was toch nog het een en ander weg gezakt. Ik heb een groot gedeelte van de les besteed aan de "Movie forms" opdracht, waarin ik een eigen project opzette en daarin een film kon toevoegen en de naam terug werd gegeven. 
+#### Orienteren en begrijpen:
+* Alles even ophalen na een lang weekend. Ik heb een eigen project opgezet, los van mijn klasgenoten, maar met hun hulp. 
+* Met forms om leren gaan, en github branches toepassen op ons project. 
+* Express-sessions bestuderen, begrijpen en toepassen voor ons project om de website zowel een betere functionaliteit als beveiliging te geven.  
+* ESlint bestudeerd en toegepast op mijn eigen project voor een betere kwaliteit van mijn code. 
 
-Hiernaast moest ik bij benen met de snelle vaart die Dante achter de login had gezet. Hij was al erg ver aan het einde van de les, en gezien ik bezig was geweest met de basis nog leren, duurde het even voordat ik alle code daarvan had begrepen. 
+#### Verbeelden en conceptualiseren 
+-
+
+#### Prototypen en uitwerken:
+* Een werkende login in elkaar gezet, waarbij users toegevoegd kunnen worden, en alle data wordt opgeslagen in de data base. Verificatie van een req.session.user om te zorgen dat een session beveiligd blijft.
+Package toevoegingen om deze extra te beveiligen:
+* Express-session
+* Bcrypt. 
+* Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
+
 
 
 # Feedback & Hulpvragen:
