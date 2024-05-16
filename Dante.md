@@ -21,7 +21,7 @@ Wij hebben als groep besproken om de file structure best practises van Node.JS t
 Deze week zijn wij als backend team dieper in de verschillende NPM packages gedoken. Wij hebben geëxperimenteerd en de documentatie doorgelezen van; ESLint, Mongoose, Bcrypt, Express-Session, Dotenv en MongoDB. ESLint is een code formatter net zoals Prettier maar speciaal gericht op EJS. Mongoose is een package waarmee wij CRUD requests kunnen uitvoeren in onze applicatie. Bcrypt is een encryptie package waarmee wij wachtwoorden kunnen encrypten door middel van hasing en salting. Express-Session is een package waarmee wij gebruikers sessies kunnen aanmaken wanneer een gebruiker inlogt. Dotenv is een package wat ons de mogelijkheid geeft om makkelijk `.env` bestanden te maken om database connecties overzichtelijker te maken. MongoDB is de database waar wij dit project gebruik van gaan maken.
 
 ### Process
-Wij hebben gekozen voor Mongoose in plaats van de MongoDB package omdat je met Mongoose meer en geavanceerdere CRUD functionaliteiten krijgt wat voor ons als backend team een extra uitdaging geeft.
+Wij hebben gekozen voor Mongoose in plaats van de MongoDB package omdat je met Mongoose meer en geavanceerdere CRUD functionaliteiten krijgt wat voor ons als backend team een extra uitdaging geeft. Ik heb deze week ook een eigen privé project opgezet om in mijn eigen omgeving te experimenteren met de verschillende packages en functionaliteiten die nodig zijn voor dit vak.
 
 ### Feedbackvragen
 1. (Docent) Is mijn verslag tot nu toe goed verwoord en onderbouwd?
