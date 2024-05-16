@@ -42,9 +42,11 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 
 #### Prototypen en uitwerken:
 * Een werkende login in elkaar gezet, waarbij users toegevoegd kunnen worden, en alle data wordt opgeslagen in de data base. Verificatie van een req.session.user om te zorgen dat een session beveiligd blijft.
+
 Package toevoegingen om deze extra te beveiligen:
 * Express-session
 * Bcrypt. 
+
 * Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
 
 #### Evalueren:
