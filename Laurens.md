@@ -1,5 +1,9 @@
 # Verslag per week
 
+## Week 1 & 2
+
+Geen groepjes waren gemaakt. Voornamelijk stof leren en opdrachten maken.
+
 ## Week 3
 
 ### Wat heb ik gedaan deze week per competentie:
@@ -30,7 +34,8 @@ Hiernaast moest ik bij benen met de snelle vaart die Dante achter de login had g
 
 # Feedback & Hulpvragen:
 ## Feedback:
-
+* Is de kwaliteit van mijn verslag goed? 
+* Zit er genoeg onderzoek in mijn product?
 
 ## Hulpvragen:
 * Soms als je iets toevoegt moet je in meerdere bestanden iets aanpassen. Een soort route die je via de code doorloopt. Hoe weet ik nou wanneer ik in welke bestanden iets moet aanpassen?
