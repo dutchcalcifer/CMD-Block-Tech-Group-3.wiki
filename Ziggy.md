@@ -33,4 +33,5 @@ _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocus
 
 ## Hulpvragen
 - Waar ligt de grens tussen wat ik als frontender moet kunnen/weten qua backend en wat ik aan de backenders kan overlaten?
+- Is het misschien handig dat we met z'n allen even kijken naar de requirement list voor de app?
 ## Ontvangen Feedback
