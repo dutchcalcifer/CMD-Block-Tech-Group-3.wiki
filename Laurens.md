@@ -10,17 +10,16 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 -
 
 #### Prototypen en uitwerken
-Deze week was de volledige eenwording van onze boilerplate. De gehele mappen structuur, met uitgeschreven routes voor alle bestanden. Hierbij hebben we gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.
+Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.
 
-Ook had ik ESlint geïinstralleerd voor het helpen om de code te checken. Dit gaf echter ook errors aan wanneer er bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Hierom leken er wat meer errors in te zitten, dan er daadwerkelijk waren. 
+ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
 
 #### Evalueren
 
 #### Samen ontwerpen 
-Er was geen feedback sessie gekomen deze week, dit komt omdat geen van ons allen nog echt in de fase waren waarin we onze individuele componenten konden laten zien, of elkaar feedback geven op gedrag en keuzes.
+Er was geen feedback sessie gekomen deze week.
 
-Samen met Dante hebben wij voornamelijk deze week gekeken naar de boilerplate, de routes en welke stukken code ik hiervan nog niet kende/herkende. Ik heb mijn best gedaan om bijdragen te leveren in errors oplossen, maar voelde me hier nog iets wat te nieuw in de stof om echt invloed te hebben. 
-In deze uitleg sessie heb ik voornamelijk vragen gesteld over de routes, en wanneer er een "redirect" nodig was om informatie door te verwijzen naar een ander bestand. 
+Samen met Dante is de volledige boilerplate opgezet. Mijn focus hierbij was op routes en het gebruik van "redirect". 
 
 ## Week 4
 ### Les 1
@@ -28,4 +27,27 @@ Weer even alles ophalen, na een lang weekend was toch nog het een en ander weg g
 
 Hiernaast moest ik bij benen met de snelle vaart die Dante achter de login had gezet. Hij was al erg ver aan het einde van de les, en gezien ik bezig was geweest met de basis nog leren, duurde het even voordat ik alle code daarvan had begrepen. 
 
+
+# Feedback & Hulpvragen:
+## Feedback:
+
+
+## Hulpvragen:
+* Soms als je iets toevoegt moet je in meerdere bestanden iets aanpassen. Een soort route die je via de code doorloopt. Hoe weet ik nou wanneer ik in welke bestanden iets moet aanpassen?
+
+
+# Technisch onderzoek:
+
+## Onderzoek naar sessions:
+* https://expressjs.com/en/resources/middleware/session.html
+* https://medium.com/@zakiazizi1841992/express-js-session-explained-super-easy-with-example-908d8bc4bef9
+* https://www.youtube.com/watch?v=oYGhoHW7zqI&ab_channel=AnsontheDeveloper
+
+### Wat is nou precies en session, en wanneer gebruik ik een cookie?
+* https://www.baeldung.com/cs/web-sessions#:~:text=In%20the%20context%20of%20web,a%20website%20or%20web%20application.
+* https://stackoverflow.com/questions/23566555/whats-the-difference-between-express-session-and-cookie-session
+* https://stackoverflow.com/questions/68405368/using-max-age-in-cookies-nodejs-using-res-setheader 
+
+### Conclusie: 
+Een session is een manier om data op te slaan wanneer een gebruiker met de site interactie heeft. Een cookie kan geen data in een database opslaan. Daarom is er een session nodig om informatie door te spelen en terug te halen van de database. 
 
