@@ -19,7 +19,15 @@ Wij hebben als groep besproken om de file structure best practises van Node.JS t
 ## Week 4
 ### Product
 
+
 ### Process
+
+
+### Feedbackvragen
+1. 
+
+### Hulpvragen
+1. 
 
 ### Bronnen
 * [ESLint Docs](https://eslint.org/docs/latest/)
