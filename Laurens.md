@@ -11,7 +11,7 @@ De eerste twee weken stonden in het licht van `npm install`, `Node.js` en de bas
 Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houden. In deze week begonnen we met forms gebruiken voor bijvoorbeeld een login. Hierbij aan de pas kwamen, welke variabelen nodig waren, en in welke variabelen dan de username en password werden opgeslagen. Zowel de opdrachten maken, als regel per regel begrijpen wat waarom en wanneer nodig is. Dit was niet makkelijk, maar gezien mijn rol back-end is, moest/wou ik het graag wel leren. 
 
 #### Verbeelden en conceptualiseren 
--
+
 
 #### Prototypen en uitwerken
 * Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.
@@ -31,6 +31,7 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 * [Nodemon](https://nodemon.io/)
 
 ## Week 4
+### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
 * Alles even ophalen na een lang weekend. Ik heb een eigen project opgezet, los van mijn klasgenoten, maar met hun hulp. 
 * Met forms om leren gaan, en github branches toepassen op ons project. 
@@ -38,7 +39,9 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 * ESlint bestudeerd en toegepast op mijn eigen project voor een betere kwaliteit van mijn code. 
 
 #### Verbeelden en conceptualiseren: 
--
+Op het gebied van conceptualiseren hebben gewerkt aan privacy:
+* Het wachtwoord van de user wordt in `hash` opgeslagen in de database ter beveiliging. 
+* Een session aangemaakt zodat interactie met de site alleen voor die user zichtbaar of ter invloed is. 
 
 #### Prototypen en uitwerken:
 * Een werkende login in elkaar gezet, waarbij users toegevoegd kunnen worden, en alle data wordt opgeslagen in de data base. Verificatie van een req.session.user om te zorgen dat een session beveiligd blijft.
@@ -53,6 +56,9 @@ Package toevoegingen om deze extra te beveiligen:
 #### Evalueren:
 
 #### Samen ontwerpen:
+
+### Bronnen:
+
 
 # Feedback & Hulpvragen:
 ## Feedback:
