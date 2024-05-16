@@ -26,3 +26,42 @@ Ik had al snel even een lijst gemaakt van allerlei eisen en liet deze aan Ziggy 
 * [Moodboard](https://cmdmethods.nl/cards/stepping-stones/mood-board)
 * [Persona](https://cmdmethods.nl/cards/stepping-stones/persona)
 * [Requirement list](https://cmdmethods.nl/cards/stepping-stones/requirements-list)
+
+
+# Week 4
+## Product
+Deze week stond erg in het teken van onderzoek doen. Zowel naar de doelgroep als naar het product. Ziggy en ik hebben verschillende sites onderzocht en hebben de bad,good,best practise toegepast. Qua doelgroep hebben we gekeken wat voor mensen onze doelgroep zijn, wat zij willen en waar zij naar zoeken en hoe oud ze zijn. Verder hebben we wat wireframe schetsen gemaakt van uit de bad,good,best practise en zijn we begonnen aan de job stories.
+
+## Proces
+### Doelgroep onderzoek
+Ziggy en ik hebben apart van elkaar de doelgroep onderzoek gedaan. Dit hebben we verder nog niet besproken. Wat ik verder uit mijn onderzoek heb gehaald is dat de leeftijd van de doelgroep varieert tussen 14 en 72. Dat kunnen mannen en vrouwen zijn. Een band kiezen voor muzikanten heeft niks te maken met leeftijd, maar vooral met het samen spelen en beter worden in het spelen van het instrument. De muzikanten weten precies wat ze zoeken qua genre en vragen af en toe om een bepaalde leeftijd, maar vooral de locatie. De wat jongere generatie zoekt vooral een band om meer ervaring op te doen, 20 tot 30 willen al snel een serieuzere band en de doelgroep rond 60 en ouder doen het voor de lol. 
+
+Verder is het vinden van geschikte bandleden voor veel bands of muzikanten een groot probleem. Hoewel het eenvoudig lijkt gezien het aantal mensen dat muziek maakt, is het vaak lastig om muzikanten te vinden die zowel muzikaal vaardig zijn als goed in de band passen. Professionele muzikanten zijn vaak via artiestenbureaus of conservatoria te vinden, maar de meeste bands bestaan uit hobby- of parttime muzikanten, wat de zoektocht moeilijker maakt.
+
+### Bad,good,best practise
+Door deze techniek toe te passen op de gekozen sites hebben we beter inzicht gekregen over welke onderdelen we wel en niet willen gaan gebruiken. We hadden sowieso het idee om een soortgelijke FYP te maken zoals Tiktok, maar dan met een draai. Deze inzichten moeten nog duidelijk besproken en uitgewerkt worden.
+
+### Wireframe schetsen
+Samen hebben we al wat schetsen gemaakt over de verschillende manieren van de FYP, overzichtspagina en het filteren. Zelf had ik nog schermen toegevoegd over het inloggen en registreren. Ik had alvast nagedacht over welke schermen we daarvoor zouden gaan gebruiken en hoe deze eventueel ingedeeld zouden kunnen worden.
+
+### Job stories
+Samen met Ziggy bedachten we een job story over waarom onze doelgroep nieuwe muzikanten wilt leren kennen. Daarna bedachten wij nog zelf twee verschillende job stories. 
+
+Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebruiker makkelijker nieuwe artiesten kan vinden. Een filter met voorgestelde mensen bestaat al, maar leek mij wel een goed idee om te integreren, omdat de gebruiker dan niet al te lang hoeft te zoeken naar de juiste artiest. Dit kan tijd besparen. Mijn andere job story ging over het verifiëren van deze artiesten. Misschien is iemand op de app wel erg goed, maar misschien kan je helemaal niet goed samenspelen. Het zou zonde zijn om dan een band te starten zonder te weten of het wel een goede match is.  
+
+## Bronnen
+* [Apps die muzikanten helpen](https://youbloom.com/6-apps-helping-new-musicians-succeed/)
+* [Netwerken voor muzikanten](https://www.ispytunes.com/post/networking-for-musicians)
+* [Bad,good,best practise](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
+* [Muzikanten bank](https://www.muzikantenbank.eu/advertenties/muzikanten-aangeboden)
+* [Muzikanten zoeken](https://www.popschoolmaastricht.nl/college_muzikantenvinden.php)
+
+## Feedbackvragen
+* Past de persona bij onze doelgroep?
+* Hoeveel schermen gaan we uit eindelijk maken?
+* Wat zijn goede functies voor de gebruiker om hun te helpen bij het vinden van een andere artiest of band?
+
+## Hulpvragen
+* Wat moet Front-end precies maken ten opzichte van Back-end?
+* Tot hoever moeten de functionaliteiten echt bruikbaar zijn? Bijv als we een chatfunctie designen, moet die het ook echt doen?
+* Wanneer kunnen we het beste gaan coderen voor de Front-end?
