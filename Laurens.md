@@ -114,7 +114,11 @@ Een session is een manier om data op te slaan wanneer een gebruiker met de site 
 ### Conclusie:
 
 ## Onderzoek telefoon verificatie: 
-https://www.npmjs.com/package/phone?activeTab=readme
-https://www.twilio.com/en-us/blog/how-to-validate-phone-numbers-in-nodejavascript-with-the-twilio-lookup-api-html?utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=G_PMAX_EMEA_SMS_T1&cq_plac=&cq_net=x&cq_pos=&cq_med=&cq_plt=gp&gad_source=2&gclid=Cj0KCQjwgJyyBhCGARIsAK8LVLM7-CmAWxkHbk-w0Lhpfyjwy3OsxEd3wZQ-dv07WnHiJqLgROfzgNIaAmNREALw_wcB
+* https://www.npmjs.com/package/phone?activeTab=readme
+* https://www.twilio.com/en-us/blog/how-to-validate-phone-numbers-in-nodejavascript-with-the-twilio-lookup-api-html?utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=G_PMAX_EMEA_SMS_T1&cq_plac=&cq_net=x&cq_pos=&cq_med=&cq_plt=gp&gad_source=2&gclid=Cj0KCQjwgJyyBhCGARIsAK8LVLM7-CmAWxkHbk-w0Lhpfyjwy3OsxEd3wZQ-dv07WnHiJqLgROfzgNIaAmNREALw_wcB
+* https://docs.npmjs.com/configuring-two-factor-authentication#configuring-2fa-from-the-command-line
+* https://blog.logrocket.com/implementing-two-factor-authentication-using-speakeasy/
+
+### Conclusie: 
 
 
