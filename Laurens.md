@@ -56,15 +56,19 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 
 Package toevoegingen om deze extra te beveiligen:
 * Express-session
-* Bcrypt. 
+* Bcrypt
 
 #### Evalueren:
 ##### Voor in het vervolg:
 * Dynamische links om posts door te kunnen sturen
 * Kwaliteit van de code. Kan het korter?
 * GET edit & DELETE user moet nog toegevoegd worden
+* User requirement list doornemen
+* Translate & Forgot password onderzoeken
 
 #### Samen ontwerpen:
+* Ontvangen feedback: De werkhouding is goed, actief en open.
+* Algemene feedback: Er moet meer communicatie komen tussen back-end en front-end, om samen op één lijn te komen. 
 
 ### Bronnen:
 * [ESLint Docs](https://eslint.org/docs/latest/)
