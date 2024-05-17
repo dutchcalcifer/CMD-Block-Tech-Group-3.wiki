@@ -61,7 +61,7 @@ Package toevoegingen om deze extra te beveiligen:
 #### Evalueren:
 ##### Voor in het vervolg:
 * Dynamische links om posts door te kunnen sturen
-* Kwaliteit van de code. Kan het korter?
+* Kwaliteit van de code. Kan het korter? Sneller?
 * GET edit & DELETE user moet nog toegevoegd worden
 * User requirement list doornemen
 * Translate & Forgot password onderzoeken
@@ -75,6 +75,10 @@ Package toevoegingen om deze extra te beveiligen:
 * [Bcrypt](https://www.npmjs.com/package/bcrypt)
 * [Express-Session](https://www.npmjs.com/package/express-session)
 * [Dotenv](https://www.npmjs.com/package/dotenv)
+
+## Week 5
+### Wat heb ik gedaan deze week per competentie:
+#### Orienteren en begrijpen:
 
 # Feedback & Hulpvragen:
 ## Feedback:
@@ -100,4 +104,9 @@ Package toevoegingen om deze extra te beveiligen:
 
 ### Conclusie: 
 Een session is een manier om data op te slaan wanneer een gebruiker met de site interactie heeft. Een cookie kan geen data in een database opslaan. Daarom is er een session nodig om informatie door te spelen en terug te halen van de database. 
+
+## Onderzoek naar Translate:
+* https://www.npmjs.com/package/translate
+* https://www.npmjs.com/package/translate-google
+* https://www.workfall.com/learning/blog/how-to-translate-text-using-the-translate-npm-package-and-the-libre-engine/
 
