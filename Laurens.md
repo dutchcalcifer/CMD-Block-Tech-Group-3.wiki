@@ -64,7 +64,7 @@ Package toevoegingen om deze extra te beveiligen:
 * Kwaliteit van de code. Kan het korter? Sneller?
 * GET edit & DELETE user moet nog toegevoegd worden
 * User requirement list doornemen
-* Translate & Forgot password onderzoeken
+* Vertaling & 2-stap telefoon verificatie toevoegen
 
 #### Samen ontwerpen:
 * Ontvangen feedback: De werkhouding is goed, actief en open.
@@ -105,8 +105,16 @@ Package toevoegingen om deze extra te beveiligen:
 ### Conclusie: 
 Een session is een manier om data op te slaan wanneer een gebruiker met de site interactie heeft. Een cookie kan geen data in een database opslaan. Daarom is er een session nodig om informatie door te spelen en terug te halen van de database. 
 
-## Onderzoek naar Translate:
+## Onderzoek naar vertaling:
 * https://www.npmjs.com/package/translate
 * https://www.npmjs.com/package/translate-google
 * https://www.workfall.com/learning/blog/how-to-translate-text-using-the-translate-npm-package-and-the-libre-engine/
+* https://www.npmjs.com/package/@google-cloud/translate
+
+### Conclusie:
+
+## Onderzoek telefoon verificatie: 
+https://www.npmjs.com/package/phone?activeTab=readme
+https://www.twilio.com/en-us/blog/how-to-validate-phone-numbers-in-nodejavascript-with-the-twilio-lookup-api-html?utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=G_PMAX_EMEA_SMS_T1&cq_plac=&cq_net=x&cq_pos=&cq_med=&cq_plt=gp&gad_source=2&gclid=Cj0KCQjwgJyyBhCGARIsAK8LVLM7-CmAWxkHbk-w0Lhpfyjwy3OsxEd3wZQ-dv07WnHiJqLgROfzgNIaAmNREALw_wcB
+
 
