@@ -76,6 +76,7 @@ Package toevoegingen om deze extra te beveiligen:
 ## Feedback:
 * Is de kwaliteit van mijn verslag goed? 
 * Zit er genoeg onderzoek in mijn product?
+* Is er feedback op mijn werkhouding of communicatie?
 
 ## Hulpvragen:
 * Soms als je iets toevoegt moet je in meerdere bestanden iets aanpassen. Een soort route die je via de code doorloopt. Hoe weet ik nou wanneer ik in welke bestanden iets moet aanpassen?
