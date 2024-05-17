@@ -65,3 +65,14 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 ## Hulpvragen
 * Wat moet Front-end precies maken ten opzichte van Back-end?
 * Tot hoever moeten de functionaliteiten echt bruikbaar zijn? Bijv als we een chatfunctie designen, moet die het ook echt doen?
+
+
+# Week 5
+## Product
+
+## Proces
+
+## Bronnen 
+[Typografie muziek project](https://typ.io/tags/music)
+[Typografie tips](https://www.toptal.com/designers/typography/typography-for-mobile-apps)
+[Alternatief Futura](https://www.naomi-maria.com/5-free-alternatives-for-futura-on-google-fonts/) 
