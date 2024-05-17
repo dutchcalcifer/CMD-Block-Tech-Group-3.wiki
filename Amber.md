@@ -73,6 +73,6 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 ## Proces
 
 ## Bronnen 
-[Typografie muziek project](https://typ.io/tags/music)
-[Typografie tips](https://www.toptal.com/designers/typography/typography-for-mobile-apps)
-[Alternatief Futura](https://www.naomi-maria.com/5-free-alternatives-for-futura-on-google-fonts/) 
+* [Typografie muziek project](https://typ.io/tags/music)
+* [Typografie tips](https://www.toptal.com/designers/typography/typography-for-mobile-apps)
+* [Alternatief Futura](https://www.naomi-maria.com/5-free-alternatives-for-futura-on-google-fonts/) 
