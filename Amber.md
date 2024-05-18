@@ -76,3 +76,7 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 * [Typografie muziek project](https://typ.io/tags/music)
 * [Typografie tips](https://www.toptal.com/designers/typography/typography-for-mobile-apps)
 * [Alternatief Futura](https://www.naomi-maria.com/5-free-alternatives-for-futura-on-google-fonts/) 
+* [Knop groottes](https://uxmovement.com/mobile/optimal-size-and-spacing-for-mobile-buttons/)
+* [Iconen grootes](https://blog.icons8.com/articles/choosing-the-right-size-and-format-for-icons/)
+* [Logo inspiratie](https://www.vecteezy.com/vector-art/10569566-creative-music-logo-for-modern-business-company-brand-logo-design-vector-illustration)
+* [Logo templates](https://www.canva.com/logos/templates/music/)
