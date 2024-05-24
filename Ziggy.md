@@ -44,10 +44,10 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 
 ## Proces
 ### Home:
-![Frame home](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/78481b01-05f2-4158-807f-36a85de2f5c5)
+![Frame home](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d52b398b-a4a4-40ef-aab9-23b1f08aa0bb)
 
 ### Solo or band:
-
+![Framesoloofband](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/1ebf9907-ab88-437e-9205-8f1d59b89fff)
 
 
 ## Feedbackvragen
