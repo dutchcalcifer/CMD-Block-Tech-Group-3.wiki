@@ -45,5 +45,5 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ## Proces
 
 ## Feedbackvragen
-
+-
 ## Hulpvragen
