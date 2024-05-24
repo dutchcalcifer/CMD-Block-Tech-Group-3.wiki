@@ -45,5 +45,6 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ## Proces
 
 ## Feedbackvragen
+-Willen wij dat de gebruiker tijdens het aanmaken van zijn account, alvast filters kan instellen? Waarom wel/niet?
 -
 ## Hulpvragen
