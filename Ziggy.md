@@ -49,16 +49,16 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ### Solo or band:
 ![Framesoloofband](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/1ebf9907-ab88-437e-9205-8f1d59b89fff)
 
-### Band of Solo artist naam/pfp
+### Band of Solo artist naam/pfp:
 ![FrameBandSoloInfo](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/014b9657-4917-4d17-9a4d-f97ddb25e645)
 
-### Gender
+### Gender:
 
 
-### Age
+### Age:
 
 
-### Genre/instrument 
+### Genre/instrument: 
 
 
 ### Content toevoegen aan profiel
