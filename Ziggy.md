@@ -45,6 +45,7 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ## Proces
 ### Home:
 ![log in hi-fi](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/0496d466-e1f2-415a-8b7c-0473a1d192e7)
+
 bla bla gyifesuoigyhvegwdsikuhfigbvierukfhgbvierbjlsdk
 
 
