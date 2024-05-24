@@ -43,6 +43,7 @@ Deze week heb ik met Amber verder gewerkt aan de fase "Verbeelden en conceptuali
 Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en Harmonie, Ruimte, Uitlijning, Beweging). Ook hebben we de verschillende states van de schermen ontworpen (404,Completed/submitted, Loading, Error).
 
 ## Proces
+![welltextured (2)](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/7039bb4d-00fb-4204-8962-b97e44f1a98f)
 
 
 ## Feedbackvragen
