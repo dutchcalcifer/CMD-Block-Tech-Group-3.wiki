@@ -44,10 +44,9 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 
 ## Proces
 ### Home:
-bla bla gyifesuoigyhvegwdsikuhfigbvierukfhgbvierbjlsdk
-
 ![Frame home](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/78481b01-05f2-4158-807f-36a85de2f5c5)
 
+### Solo or band:
 
 
 
