@@ -54,7 +54,7 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 * Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
 * Toevoeging van de "development" branch, op deze manier houden we de "main" branch veilig. 
 
-Package toevoegingen om deze extra te beveiligen:
+#####Package toevoegingen om deze extra te beveiligen:
 * Express-session
 * Bcrypt
 
@@ -79,6 +79,24 @@ Package toevoegingen om deze extra te beveiligen:
 ## Week 5
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
+Onderzocht hoe er cookie session aangemaakt kan worden, en de ingevulde data direct wordt verwerkt en toegepast op andere elementen, zoals de gebruikersnaam. 
+
+#### Verbeelden en conceptualiseren: 
+Op het gebied van Privacy & Gebruiksvriendelijkheid:
+* Als een link wordt doorgestuurd, wordt er eerst gecheckt of er een session is aangemaakt. Zo niet moet er ingelogd worden.
+* In het geval er een session is aangemaakt, hoeft er niet constant opnieuw ingelogd te worden, d.m.v. de session linken aan de gebruiker en te checken of deze al bestaat. 
+
+#### Prototype:
+* Zowel EDIT user & DELETE user zijn toegevoegd en geoptimaliseerd.
+* 
+
+#### Evalueren:
+##### Voor in het vervolg:
+* "Multer" onderzoeken en wellicht toevoegen.
+* Kwaliteit van de code. Kan het korter? Sneller?
+* Vertaling mogelijkheden voor de site doornemen
+* 2-stap telefoon verificatie verder onderzoeken
+
 
 # Feedback & Hulpvragen:
 ## Feedback:
@@ -103,7 +121,7 @@ Package toevoegingen om deze extra te beveiligen:
 * https://stackoverflow.com/questions/68405368/using-max-age-in-cookies-nodejs-using-res-setheader 
 
 ### Conclusie: 
-Een session is een manier om data op te slaan wanneer een gebruiker met de site interactie heeft. Een cookie kan geen data in een database opslaan. Daarom is er een session nodig om informatie door te spelen en terug te halen van de database. 
+Een session is een manier om (op korte termijn) data op te slaan wanneer een gebruiker met de site interactie heeft. Een cookie kan geen data in een database opslaan. Daarom is er een session nodig om informatie door te spelen en terug te halen van de database. 
 
 ## Onderzoek naar vertaling:
 * https://www.npmjs.com/package/translate
