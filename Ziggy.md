@@ -39,4 +39,5 @@ _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocus
 
 # Week 5
 ## Product
-Deze week heb ik met Amber verder gewerkt aan de fase "Verbeelden en conceptualiseren". We hebben alle research en bevindingen van week 4 erbij gepakt en deze omgezet naar een concept op f
+Deze week heb ik met Amber verder gewerkt aan de fase "Verbeelden en conceptualiseren". We hebben alle research en bevindingen van week 4 erbij gepakt en deze omgezet naar een concept op Figma. We hebben hifi schermen ontworpen met behulp van veel verschillende ontwerpprincipes (
+Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en Harmonie, Ruimte, Uitlijning, Beweging). Ook hebben we de verschillende states van de schermen ontworpen (404,Completed/submitted, Loading, Error).
