@@ -53,34 +53,44 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ![FrameBandSoloInfo](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/014b9657-4917-4d17-9a4d-f97ddb25e645)
 
 ### Gender:
+![Frame_gender](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/7733b90b-a700-4f63-896d-ece9ed3f10fa)
 
 
 ### Age:
+![Frame_age](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/f93c1192-8311-47f8-8259-c14529eeef05)
 
 
 ### Genre/instrument: 
+![Frame_genre_instrument](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/456021e3-d2a9-4c75-81e7-a8ff33c5bf44)
 
 
-### Content toevoegen aan profiel
+### Content toevoegen aan profiel:
+![Frame_content](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/870382fd-4d6e-4ecb-a538-35d15cbcb5b6)
 
 
-### Tekst toevoegen aan profiel
+### Tekst toevoegen aan profiel:
+![Frame_description](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/5fcaa26b-09c6-49c5-b83b-cd27dbe5d092)
 
 
-### Locatie
+### Locatie:
+![Frame_locatie](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/328b5289-9fd9-4f19-a040-bebd2eeddaed)
 
 
 
-### Home/ For You
+### Home/ For You:
+![Frame home](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/09f0f229-0a43-478c-872c-de0885eaa8f3)
 
 
-### Profiel pagina
+### Profiel pagina:
+![Frame_ProfilePage](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/f5fc77a8-cdcd-4714-ae16-669174d8020d)
 
 
 ### Settings
+![Frame_settings](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/067a38b5-1e87-41c4-8f80-3c29ae037bbb)
 
 
-### States
+### States:
+![Frame_states](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/4d0093b1-6824-4ee4-86c8-4595fa33e85e)
 
 
 ## Feedbackvragen
