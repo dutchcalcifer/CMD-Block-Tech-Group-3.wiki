@@ -52,6 +52,36 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ### Band of Solo artist naam/pfp
 ![FrameBandSoloInfo](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/014b9657-4917-4d17-9a4d-f97ddb25e645)
 
+### Gender
+
+
+### Age
+
+
+### Genre/instrument 
+
+
+### Content toevoegen aan profiel
+
+
+### Tekst toevoegen aan profiel
+
+
+### Locatie
+
+
+
+### Home/ For You
+
+
+### Profiel pagina
+
+
+### Settings
+
+
+### States
+
 
 ## Feedbackvragen
 -Willen wij dat de gebruiker tijdens het aanmaken van zijn account, alvast filters kan instellen? Waarom wel/niet?
