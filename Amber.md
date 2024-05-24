@@ -69,8 +69,24 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 
 # Week 5
 ## Product
+Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze opdrachten te werken. We hebben de pagina's verder uitgewerkt. De lay-out van registratie en al zijn pagina's, wijzigingen in knoppen, uitwerkingen van instellingen en bepaalde states van de pagina's, zoals: Error state, Empty state, 404 en Loading state.
 
 ## Proces
+### Registratie
+Vorige week had ik al wat schetsen gemaakt voor de registratie pagina's en deze week hebben we ze gerealiseerd. Ziggy had ook nog wat schetsen en daaruit hebben we nieuwe knoppen gehaald. We hebben bepaalde pagina's ook uit elkaar moeten halen vanwege de principle: One primary action per page om de hiërarchie erin te houden.
+Verder hebben we onze lay-outs samengevoegd, wat verrassend goed en snel ging. Het is ook goed om soms je eigen idee los te laten als dat van een anders net efficiënter werkt.
+
+### Wijzigingen knoppen
+De wijziging aan knoppen hebben we dus vanuit de registratie pagina van Ziggy. Naar onze mening paste de nieuwe keuze knoppen beter bij de huisstijl dan die ik heb gemaakt. We hebben verschillende versies ervan gemaakt, omdat we niet wilden dat het teveel ging lijken op de "Next" knop als deze aangeklikt is.
+
+### Instellingen
+
+### Pagina states
+
+## Feedbackvragen
+* Wat vinden jullie van de volgorde van het registreren? Moeten sommige pagina's gehusseld worden?
+* Wat vinden jullie van de pagina's van instellingen?
+* Kan er nog wat veranderd worden aan de dark-mode?
 
 ## Bronnen 
 * [Typografie muziek project](https://typ.io/tags/music)
