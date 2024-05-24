@@ -35,3 +35,8 @@ _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocus
 - Waar ligt de grens tussen wat ik als frontender moet kunnen/weten qua backend en wat ik aan de backenders kan overlaten?
 - Is het misschien handig dat we met z'n allen even kijken naar de requirement list voor de app?
 ## Ontvangen Feedback
+
+
+# Week 5
+## Product
+Deze week heb ik met Amber verder gewerkt aan de fase "Verbeelden en conceptualiseren". We hebben alle research en bevindingen van week 4 erbij gepakt en deze omgezet naar een concept op f
