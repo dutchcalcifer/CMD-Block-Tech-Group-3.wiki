@@ -31,6 +31,9 @@ _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocus
 
 - Zitten er functionaliteiten in de "bad, good and best practices" die jullie sowieso in onze app willen terugzien? Waarom wel/niet?
 
+##Feedback antwoorden
+-Ik was helaas afwezig
+
 ## Hulpvragen
 - Waar ligt de grens tussen wat ik als frontender moet kunnen/weten qua backend en wat ik aan de backenders kan overlaten?
 - Is het misschien handig dat we met z'n allen even kijken naar de requirement list voor de app?
@@ -96,4 +99,8 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ## Feedbackvragen
 -Willen wij dat de gebruiker tijdens het aanmaken van zijn account, alvast filters kan instellen? Waarom wel/niet?
 
+##Feedback antwoord
+-Nee, het is handiger om de gebruiker alleen info over zijn/haar eigen acc in te vullen en dan de gebruiker vervolgens navigeren naar de filters wanneer het account is aangemaakt.
+
 ## Hulpvragen
+-Geen
