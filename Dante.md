@@ -40,10 +40,15 @@ Wij hebben gekozen voor Mongoose in plaats van de MongoDB package omdat je met M
 
 ## Week 5
 ### Product
+Deze week heb ik onderzoek gedaan naar het opslaan van foto's. Ik en Laurens hebben de Multer package gevonden. Hiermee kan je
 ### Process
+Ik heb samen met Laurens voor nu ervoor gekozen om de bestanden en bestand namen apart op te slaan. De bestand namen worden in de huidgge database opgeslagen en de bestanden zelf worden door middel van Multer opgeslagen in het project, in de folder uploads. Verder hebben wij een wat fixes uitgevoerd in de session handler om ervoor te zorgen dat tijdens het doorsturen van links niet de session toegankelijk is op de computer van de andere gebruiker.
 ### Feedbackvragen
+1. Geen
 ### Hulpvragen
+1. Geen
 ### Bronnen
+* [Multer] (https://www.npmjs.com/package/multer)
 
 ## Week 6
 ### Product
