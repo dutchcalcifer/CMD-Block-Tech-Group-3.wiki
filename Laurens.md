@@ -79,7 +79,7 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 ## Week 5
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
-Onderzocht hoe er cookie session aangemaakt kan worden, en de ingevulde data direct wordt verwerkt en toegepast op andere elementen, zoals de gebruikersnaam. 
+Onderzocht hoe er cookie session aangemaakt kan worden, en de ingevulde data direct wordt verwerkt en toegepast op andere elementen, zoals de gebruikersnaam. Verder onderzoek gedaan naar 'Translation', 'Two Factor verification' & 'Image uploads'. 
 
 #### Verbeelden en conceptualiseren: 
 Op het gebied van Privacy & Gebruiksvriendelijkheid:
@@ -88,7 +88,7 @@ Op het gebied van Privacy & Gebruiksvriendelijkheid:
 
 #### Prototype:
 * Zowel EDIT user & DELETE user zijn toegevoegd en geoptimaliseerd.
-* 
+* Opstart gemaakt van Multer en file uploading. 
 
 #### Evalueren:
 ##### Voor in het vervolg:
@@ -96,6 +96,11 @@ Op het gebied van Privacy & Gebruiksvriendelijkheid:
 * Kwaliteit van de code. Kan het korter? Sneller?
 * Vertaling mogelijkheden voor de site doornemen
 * 2-stap telefoon verificatie verder onderzoeken
+
+## Week 6:
+We hebben 'Multer' toegevoegd, hiermee kan je nu profiel foto's uploaden, ook voor meerdere members. Dit maakt wel dat we de foto's in onze code moesten opslaan, en niet in de database. Dit willen we niet, dus zijn we verder opzoek gegaan naar een andere 'File storage systems'. Hierbij zijn we langs GridFs gekomen, een door MongoDB ondersteunt storage system voor grote files van boven de 16 MB. 
+
+Reset-password is een package voor die gebruikt kan worden met mail. 
 
 
 # Feedback & Hulpvragen:
@@ -138,5 +143,13 @@ Een session is een manier om (op korte termijn) data op te slaan wanneer een geb
 * https://blog.logrocket.com/implementing-two-factor-authentication-using-speakeasy/
 
 ### Conclusie: 
+Het is erg lastig om dit goed toe te passen. Dit komt om verschillende redenen zoals: phone number check, no SMS support from NPM, phone number auto correction & andere vormen van 2 step verification die we niet willen gebruiken. 
+
+## GridFS & File storage systems:
+* https://bsonspec.org/
+* https://www.mongodb.com/developer/products/mongodb/storing-large-objects-and-files/
+* https://www.mongodb.com/docs/manual/core/inmemory/
+* https://www.mongodb.com/docs/database-tools/mongofiles/#mongodb-binary-bin.mongofiles
+* https://www.mongodb.com/docs/manual/core/gridfs/
 
 
