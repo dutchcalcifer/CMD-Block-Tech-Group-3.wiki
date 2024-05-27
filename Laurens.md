@@ -54,7 +54,7 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 * Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
 * Toevoeging van de "development" branch, op deze manier houden we de "main" branch veilig. 
 
-#####Package toevoegingen om deze extra te beveiligen:
+##### Package toevoegingen om deze extra te beveiligen:
 * Express-session
 * Bcrypt
 
