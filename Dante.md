@@ -9,15 +9,7 @@ Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb d
 * Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cee2eb96-1a2c-4b04-b63c-5c0302734193" height=500px>
-`const express = require('express');
-const app = express();
-
-app.get('/', home).listen(3000);
-
-function home(req, res) {
-    res.send('<h1>Hello world!</h1>')
-}`
-
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/c884092f-11fc-4e11-bb0f-39cc3905605c" height=500px>
 
 ### Process
 Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en versimpelt dit de workflow. Ook is een .gitignore aangemaakt om commit issues in de toekomst te vorkomen.
