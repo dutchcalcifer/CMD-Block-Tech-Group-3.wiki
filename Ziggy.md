@@ -45,9 +45,11 @@ _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocus
 Deze week hebben we verder gewerkt aan de fase "Verbeelden en conceptualiseren". We hebben alle research en bevindingen van week 4 erbij gepakt en deze omgezet naar een concept op Figma. We hebben hifi schermen ontworpen met behulp van veel verschillende ontwerpprincipes (
 Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en Harmonie, Ruimte, Uitlijning, Beweging). Ook hebben we de verschillende states van de schermen ontworpen (404,Completed/submitted, Loading, Error).
 
-## Proces
-Met deze sterke basis hebben we aan een concrete stijl kunnen werken. Zo hebben we gekozen voor een vibrante kleur van de app, ronde vormingen, een moderne, vaak voorkomende manier van content bekijken van anderen. Ook hebben wij de app een passende flow gegeven. Kwa het concept heb ik vooral gekeken naar de leeftijd van de doelgroep, hun doel binnen de app, hun doel buiten de app en welke info zij belangrijk vinden, voordat ze verder in zee gaan met iemand.
+Met deze sterke basis hebben we aan een concrete stijl kunnen werken. Zo hebben we gekozen voor een vibrante kleur van de app, omdat een vibrante kleur vaak in contact word gebracht met muziek. Ronde vormingen, om de app een vriendelijkere casual uitstraling te geven. Een Tiktok achtige homepage, omdat dit een vaak voorkomend model is voor onze doelgroep. 
 
+Kwa het concept hebben we vooral gekeken naar de leeftijd van de doelgroep, hun doel binnen de app, hun doel buiten de app en welke info zij belangrijk vinden, voordat ze verder in zee gaan met iemand. Deze onderwerpen hebben we vertaald naar de registratie van de gebruikers.
+
+## Proces
 ### Home:
 ![Frame home](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d52b398b-a4a4-40ef-aab9-23b1f08aa0bb)
 
