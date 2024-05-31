@@ -1,7 +1,7 @@
 # Week 4
 
 ## Product
-Deze week ben ik vooral samen met Amber bezig geweest met de fase "oriënteren en begrijpen” op het gebied van frontend. Samen hebben we gemaakt: stijlbord, moodboard,  job stories, persona, bad, good and best practices, literatuuronderzoek naar de doelgroep en tot slot onze eerste tijdelijke wireflow.
+Deze week zijn we bezig geweest met de fase "oriënteren en begrijpen” op het gebied van frontend. We hebben gemaakt: stijlbord, moodboard,  job stories, persona, bad, good and best practices, literatuuronderzoek naar de doelgroep en tot slot onze eerste tijdelijke wireflow.
 
 Dit geeft ons de optie om alle keuzes aan het einde van week 4 te finalizen zodat wij in week 5 daadwerkelijk kunnen beginnen met het coderen van het front end gedeelte.
 
