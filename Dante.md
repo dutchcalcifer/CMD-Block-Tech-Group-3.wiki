@@ -61,6 +61,8 @@ Deze week is er onderzoek gedaan naar de Multer package. Multer maakt het mogeli
 ### Process
 Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdate met een tijdelijke nieuwe field om de naam van de foto op te slaan. Vervolgens is een uploads folder aangemaakt in de public directory.
 
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/0331de4a-0f26-48a4-93aa-3cb3d08e8b5d" alt="File Structure" height="300px">
+
 ### Feedbackvragen
 
 ### Hulpvragen
