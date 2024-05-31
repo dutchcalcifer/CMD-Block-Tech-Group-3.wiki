@@ -199,7 +199,7 @@ Hetzelfde gebeurd ook met de previous knop alleen dan word er gecontroleerd of e
 -De progressbar functie stopt niet wanneer er een error plaatsvind en de eerste stap is niet ingekleurd
 
 # Week 7 
-##Product
+## Product
 ## proces
-##Feedbackvragen
-##Hulpvragen
+## Feedbackvragen
+## Hulpvragen
