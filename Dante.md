@@ -19,7 +19,7 @@ Tijdens het opzetten van Node.js en de GitHub repository is besloten om best pra
 
 ## Week 4
 ### Product
-Deze week heb ik onderzoek gedaan naar de verschillende backend functies die nodig zijn voor dit project. Ik heb de volgende bevindingen gedaan:
+Deze week is onderzoek gedaan naar de verschillende backend functies die nodig zijn voor dit project. Ik heb de volgende bevindingen gedaan:
 * ESLint: Helpt met error detectie.
 * Mongoose: Een geavanceerdere versie van de MongoDB package om CRUD functionaliteiten uit te voeren.
 * Bcrypt: Wachtwoord encrypter om gebruikers data zo veilig mogelijk op te slaan en te verwerken.
@@ -29,11 +29,10 @@ Deze week heb ik onderzoek gedaan naar de verschillende backend functies die nod
 ### Process
 Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat met Mongoose robuustere en consistentere code kan worden geschreven. Mongoose kan in het begin van het project voor meer uitdagingen zorgen, maar eenmaal opgezet zorgt dit voor een snellere workflow.
 
-Later in de week is een simpele database model opgezet om CRUD, sessie en encryptie functionaliteiten te testen. 
+Later in de week is een simpele database model opgezet om CRUD, sessie en encryptie functionaliteiten te testen. Aan het einde van de week is het gelukt om alle eerder genoemde functionaliteiten toe te voegen.
 
 ### Feedbackvragen
-1. (Docent) Is mijn verslag tot nu toe goed verwoord en onderbouwd?
-2. (Team) Is er feedback naar mijn werkhouding en of feedback naar mij in het algemeen?
+1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
 
 ### Hulpvragen
 1. Geen
