@@ -144,45 +144,19 @@ Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conce
 
 ## product
 ### Html
-Voor de html heb ik een paar forms gemaakt voor de registratie en de juiste partials gelinked aan de juiste pagina's
+Voor de html heb ik een paar forms gemaakt voor de registratie en een deel van de partials gelinked aan de juiste pagina's
+![Schermafbeelding 2024-05-31 111028](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/5147bb6b-8210-49f7-9578-fba8a67feb81)
 
-`<div id="partials-container">
-      <div class="partial"><%- include ("../partials/soloOrBand") %></div>
-      <div class="partial"><%- include ("../partials/bandSigningUp.ejs") %></div>
-      <div class="partial"><%- include ("../partials/genderSelect.ejs") %></div>
-      <div class="partial"><%- include ("../partials/birthdays.ejs") %></div>
-      <div class="partial"><%- include ("../partials/genreSelect") %></div>
-      <div class="partial"><%- include ("../partials/instrumentSelect") %></div>
-      <div class="partial"><%- include ("../partials/addVideo") %></div>
-      <div class="partial"><%- include ("../partials/addDiscription") %></div>
-      <div class="partial"><%- include ("../partials/addLocation") %></div>
-    </div>`
+
 
 ### Css
 Voor de style heb ik fonts geimporteert, en stijl aan de knoppen en tekstvelden gegeven
 
 ### Javascript
 Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen
+![Schermafbeelding 2024-05-31 110843](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/7223a89e-d03b-449b-bfed-a950bcdc1896)
 
-`**_let currentStep = 0;_**
 
-**_const steps = document.querySelectorAll('.progressbar');_**
-**_const nextButton = document.getElementById('nextBtn');_**
-**_const prevButton = document.getElementById('prevBtn');_**
-
-**_nextButton.addEventListener('click', () => {_**
-    **_if (currentStep < steps.length) {_**
-        **_steps[currentStep].classList.add('active');_**
-        **_currentStep++;_**
-    **_}_**
-**_});_**
-
-**_prevButton.addEventListener('click', () => {_**
-    **_if (currentStep > 0) {_**
-        **_currentStep--;_**
-        **_steps[currentStep].classList.remove('active');_**
-    **_}_**
-**_});_**`
 
 ## Feedbackvragen
 - Ik heb deze week geen feedbackvragen.
