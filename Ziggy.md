@@ -146,12 +146,14 @@ Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conce
 ### Html
 Voor de html heb ik een paar forms gemaakt voor de registratie en een deel van de partials gelinked aan de juiste pagina's
 
-#### Form'
+#### Form
 Voor de forms was het belangrijk dat ik de juiste classes en id's gebruikte zodat deze matched met de backend. Ook heb ik de juiste types voor de invoervelden gebruikt. En tot slot wanneer er files ingevoerd kunnen worden heb ik aangegeven welke files dit mogen zijn met de "accept" tag
 
 ![Schermafbeelding 2024-05-31 111408](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/274df529-ff27-488e-af82-18174eab3a34)
 
 #### Partials
+De partial paginas waren al aangemaakt, het was alleen belangrijk dat we deze goed structureerde in onze mappen en dan in de juiste stappen voor de gebruiker neerzetten
+
 ![Schermafbeelding 2024-05-31 111028](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/5147bb6b-8210-49f7-9578-fba8a67feb81)
 
 
