@@ -181,7 +181,9 @@ Voor het stijlen van de buttons was het alleen nodig dat ik het juiste id aanspr
 Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen
 
 #### progressbar 
+Eerst declareer ik de current step met let omdat dit nummer kan veranderen en daarna de dom elementen met const omdat deze elementen vaststaan in de html. Daarna voeg ik een eventlistener toe aan de knoppen zodat deze interactief worden. Als eerste voor de next knop controleer ik of er nog ruimte is voor het activeren, zo ja, dan geef ik de huidige step van de progressbar een class die ik stijl met css. 
 
+Hetzelfde gebeurd ook met de previous knop alleen dan word er gecontroleerd of er active classes zijn om te verwijderen, zo ja, dan word de class weggehaald.
 
 ![Schermafbeelding 2024-05-31 110843](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/7223a89e-d03b-449b-bfed-a950bcdc1896)
 
