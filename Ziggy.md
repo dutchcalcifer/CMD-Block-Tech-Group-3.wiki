@@ -139,12 +139,24 @@ Kwa het concept hebben we vooral gekeken naar de leeftijd van de doelgroep, hun 
 
 # Week 6
 ## Proces
-Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conceptualiseren) naar het echt maken van ons product (Prototypen en uitwerken). Ik heb me voor het eerst aangesloten bij de backenders en ben begonnen met Html, css en javascript
+Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conceptualiseren) naar het echt maken van ons product ( Prototypen en uitwerken). Ik heb me voor het eerst (buiten veel overleggen om) direct aangesloten bij de backenders en ben begonnen met Html, css en javascript in het project waar zij tot nu toe aan hadden gewerkt.
 
 
 ## product
 ### Html
 Voor de html heb ik een paar forms gemaakt voor de registratie en de juiste partials gelinked aan de juiste pagina's
+
+`<div id="partials-container">
+      <div class="partial"><%- include ("../partials/soloOrBand") %></div>
+      <div class="partial"><%- include ("../partials/bandSigningUp.ejs") %></div>
+      <div class="partial"><%- include ("../partials/genderSelect.ejs") %></div>
+      <div class="partial"><%- include ("../partials/birthdays.ejs") %></div>
+      <div class="partial"><%- include ("../partials/genreSelect") %></div>
+      <div class="partial"><%- include ("../partials/instrumentSelect") %></div>
+      <div class="partial"><%- include ("../partials/addVideo") %></div>
+      <div class="partial"><%- include ("../partials/addDiscription") %></div>
+      <div class="partial"><%- include ("../partials/addLocation") %></div>
+    </div>`
 
 ### Css
 Voor de style heb ik fonts geimporteert, en stijl aan de knoppen en tekstvelden gegeven
