@@ -37,7 +37,6 @@ Later in de week is een simpele database model opgezet om CRUD, sessie en encryp
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
 
 ### Hulpvragen
-1. Geen
 
 ### Bronnen
 * [ESLint Docs](https://eslint.org/docs/latest/)
