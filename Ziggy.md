@@ -106,22 +106,22 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 -Geen
 
 #Week 6
-##Proces
+## Proces
 Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conceptualiseren) naar het echt maken van ons product (Prototypen en uitwerken). Ik heb me voor het eerst aangesloten bij de backenders en ben begonnen met Html, css en javascript
 
 
-##product
-###Html
+## product
+### Html
 Voor de html heb ik een paar forms gemaakt voor de registratie en de juiste partials gelinked aan de juiste pagina's
 
-###Css
+### Css
 Voor de style heb ik fonts geimporteert, en stijl aan de knoppen en tekstvelden gegeven
 
-###Javascript
+### Javascript
 Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen
 
-##Feedbackvragen
+## Feedbackvragen
 - Ik heb deze week geen feedbackvragen.
 
-##Hulpvragen
+## Hulpvragen
 -Moeten de bronnen van de gebruikte iconen en fonts zichtbaar zijn op de website?
