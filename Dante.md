@@ -9,8 +9,8 @@ Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb d
 * Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
 
 <p align="center">
-  <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629" alt="File Structure" width="45%">
-  <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" width="45%">
+    <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629" alt="File Structure" height="500px">
+    <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" height="500px">
 </p>
 
 
