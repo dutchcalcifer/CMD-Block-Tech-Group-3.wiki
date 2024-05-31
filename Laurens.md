@@ -107,15 +107,13 @@ Op het gebied van conceptualiseren hebben gewerkt aan toegankelijkheid en gebrui
 * Verschillende soorten foto's kunnen worden geüpload voor verschillende gebruikers. 
 * Foto's worden opgeslagen in een string in de database.
 
-Foto's opslaan van de gebruiker kan op meerdere manieren. Het kan worden opgeslagen als foto in de database, het kan worden opgeslagen als een string in de database, en het kan opgeslagen worden in de code. Na eerst het laatste gedaan te hebben met Multer:
+Foto's opslaan van de gebruiker kan op meerdere manieren en zijn verschillende packages voor. Het kan worden opgeslagen als foto in de database, het kan worden opgeslagen als een string in de database, en het kan opgeslagen worden in de code. Wij hebben gekozen te gaan met het laatste, omdat het anders erg ingewikkeld werd met de packages. In plaats daarvan zijn we dus gegaan met `Multer`, een middleware speciaal voor het uploaden van foto's naar lokale bestanden.
 
 <img width="623" alt="Screenshot 2024-05-31 at 09 46 04" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/e954096d-cab2-4e78-9d15-addadcc6fcd6" alt="Screenshot van Multer Middleware in onze code">
 
-Zijn we het er over eens geworden dat dit voor een kleine site wel kan, maar niet erg professioneel is, daarom zijn we overgestapt naar een string die in de database wordt opgeslagen. Dit neemt minder ruimte in en is veiliger. 
+<img width="619" alt="Screenshot 2024-05-31 at 09 59 05" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/ec4eeee2-597b-4993-bc7b-edb895ef48ea">
 
-<img width="528" alt="Screenshot 2024-05-31 at 09 47 27" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/83de5554-ce01-4f71-8b71-2996dcb97d07" alt="Hoe in de form de foto word opgeslagen" >
 
-<img width="178" alt="Screenshot 2024-05-31 at 09 48 23" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/17e6d6e8-a111-44d3-879f-d72337265e85" alt="En hoe het type voor de database wordt gedefinieerd">
 
 
 # Feedback & Hulpvragen:
