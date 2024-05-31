@@ -96,3 +96,14 @@ De wijziging aan knoppen hebben we dus vanuit de registratie pagina van Ziggy. N
 * [Iconen grootes](https://blog.icons8.com/articles/choosing-the-right-size-and-format-for-icons/)
 * [Logo inspiratie](https://www.vecteezy.com/vector-art/10569566-creative-music-logo-for-modern-business-company-brand-logo-design-vector-illustration)
 * [Logo templates](https://www.canva.com/logos/templates/music/)
+
+# Week 6
+## Product
+Deze week hebben Ziggy en ik vooral apart gewerkt aan onze HTML en CSS. We hebben de registratie pagina's verdeeld, de eerste helft voor Ziggy en de tweede helft voor mij. We hebben ons als eerste gestort op het skelet en daarna langzaam gaan opbouwen in de CSS. Ik had een opzet van de root gemaakt om gemakkelijk de fonts en de kleuren te gebruiken. En heb ik naast de pagina's maken en vormgeven, gewerkt aan het rouleren van de partials door middel van een terug en verder knop.
+
+## Proces
+### HTML
+
+### CSS
+
+### Javascript
