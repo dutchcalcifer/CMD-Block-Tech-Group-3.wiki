@@ -11,6 +11,8 @@ Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb d
 ### Process
 Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en versimpelt dit de workflow. Ook is een .gitignore aangemaakt om commit issues in de toekomst te vorkomen.
 
+Aan het einde van de week is het gelukt een simpele localhost op te zetten en om succesvol aanpassingen te committen naar GitHub.
+
 ### Bronnen
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
 * [Express](https://expressjs.com/)
