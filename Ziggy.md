@@ -13,8 +13,11 @@ Onze opdrachten van week 4 waren vrij standaard en kostte niet heel veel moeite,
 ![moodboard Ziggy](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/488f20ae-eae7-4fb3-b8ae-4e64ad5a32c1)
 
 
+
+
 _**Job stories**_: Dit zat eigenlijk niet echt meer in ons hoofd dus we hadden teruggekeken naar vorige projecten waardoor we wisten dat we een zin moesten schrijven over de gebruiker waar de punten “situatie, motivatie en doel” van pas komen 
 ![A4 - 3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/bc8f1079-de83-475a-8a89-e9aa939326c6)
+
 
 
 
@@ -23,8 +26,10 @@ _**persona**_: We hebben best wel een wijde doelgroep, dus uiteindelijk hebben w
 
 
 
+
 _**bad, good and best practices**_: We hebben 5 voorbeelden van soortgelijke websites en apps die 1 of meer dezelfde doelen hebben als onze app. We hebben ze daarna verdeeld op functionaliteiten en welke apps en websites het beste ons einddoel representeren.
 ![Bad, good, best practise](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/066d4d29-9f4d-4321-aeed-d544952af353)
+
 
 
 
@@ -33,7 +38,12 @@ _**literatuuronderzoek**_: Om nog dieper in te gaan op onze doelgroep hebben we 
 
 
 
+
 _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocust op de eisen vanuit de opdracht, omdat we nog geen vast concept hebben gekozen. 
+![Wireflow](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/38139597-18e1-4e10-8346-42aa00c29445)
+
+
+
 
 ## Feedbackvragen
 - Vinden jullie dat onze stijlbord en moodboard een duidelijke en consistente visuele stijl communiceren die past bij ons project? Waarom wel/niet?
