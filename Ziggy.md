@@ -195,5 +195,5 @@ Hetzelfde gebeurd ook met de previous knop alleen dan word er gecontroleerd of e
 ## Hulpvragen
 -Moeten de bronnen van de gebruikte iconen en fonts zichtbaar zijn op de website?
 
-##Gekregen feedback
+## Gekregen feedback
 -De progressbar functie stopt niet wanneer er een error plaatsvind en de eerste stap is niet ingekleurd
