@@ -146,7 +146,9 @@ Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conce
 ### Html
 Voor de html heb ik een paar forms gemaakt voor de registratie en een deel van de partials gelinked aan de juiste pagina's
 
-#### Form
+#### Form'
+Voor de forms was het belangrijk dat ik de juiste classes en id's gebruikte zodat deze matched met de backend. Ook heb ik de juiste types voor de invoervelden gebruikt. En tot slot wanneer er files ingevoerd kunnen worden heb ik aangegeven welke files dit mogen zijn met de "accept" tag
+
 ![Schermafbeelding 2024-05-31 111408](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/274df529-ff27-488e-af82-18174eab3a34)
 
 #### Partials
@@ -168,6 +170,7 @@ Ik heb de exacte maten van ons prototype in figma omgezet van px naar em, zodat 
 ![Schermafbeelding 2024-05-31 111819](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/fb06f23e-9a58-41fd-b7a0-ff6a5427cf69)
 
 #### Buttons
+Voor het stijlen van de buttons was het alleen nodig dat ik het juiste id aansprak.
 
 ![Schermafbeelding 2024-05-31 111928](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/093261b0-ec5a-4426-8943-0df3bc4809aa)
 
@@ -176,6 +179,8 @@ Ik heb de exacte maten van ons prototype in figma omgezet van px naar em, zodat 
 Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen
 
 #### progressbar 
+
+
 ![Schermafbeelding 2024-05-31 110843](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/7223a89e-d03b-449b-bfed-a950bcdc1896)
 
 
