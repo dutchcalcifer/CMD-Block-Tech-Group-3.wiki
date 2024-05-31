@@ -76,24 +76,3 @@ Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdat
 ### Feedbackvragen
 ### Hulpvragen
 ### Bronnen
-
-## Week 7
-### Product
-### Process
-### Feedbackvragen
-### Hulpvragen
-### Bronnen
-
-## Week 8
-### Product
-### Process
-### Feedbackvragen
-### Hulpvragen
-### Bronnen
-
-## Week 9
-### Product
-### Process
-### Feedbackvragen
-### Hulpvragen
-### Bronnen
