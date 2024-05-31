@@ -158,12 +158,17 @@ Voor de html heb ik een paar forms gemaakt voor de registratie en een deel van d
 Voor de style heb ik fonts geimporteert, en stijl aan de knoppen en tekstvelden gegeven
 
 #### Fonts
+Ik heb ervoor gekozen om @font-face te gebruiken omdat dit word ondersteund door meerdere browsers en niet afhankelijk is van meerdere externe bronnen zoals bij het simpelweg gebruiken van een font link.
+
 ![Schermafbeelding 2024-05-31 111650](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/63610e85-751c-492f-a08f-edfd62165876)
 
 #### Form tekstveld
+Ik heb de exacte maten van ons prototype in figma omgezet van px naar em, zodat het relatief blijft. Ook heb ik ervoor gekozen om ieder individueel type input te selecteren, zodat als er eentje aangepast moet worden ik deze makkelijk uit de lijst kan halen. Tot slot heb ik svg van onze iconen van figma overgezet naar ons project en deze op de correcte manier gelinkt met het input veld.
+
 ![Schermafbeelding 2024-05-31 111819](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/fb06f23e-9a58-41fd-b7a0-ff6a5427cf69)
 
 #### Buttons
+
 ![Schermafbeelding 2024-05-31 111928](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/093261b0-ec5a-4426-8943-0df3bc4809aa)
 
 
