@@ -146,8 +146,10 @@ Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conce
 ### Html
 Voor de html heb ik een paar forms gemaakt voor de registratie en een deel van de partials gelinked aan de juiste pagina's
 
+####Form
 ![Schermafbeelding 2024-05-31 111408](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/274df529-ff27-488e-af82-18174eab3a34)
 
+####Partials
 ![Schermafbeelding 2024-05-31 111028](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/5147bb6b-8210-49f7-9578-fba8a67feb81)
 
 
@@ -155,6 +157,7 @@ Voor de html heb ik een paar forms gemaakt voor de registratie en een deel van d
 ### Css
 Voor de style heb ik fonts geimporteert, en stijl aan de knoppen en tekstvelden gegeven
 
+####Fonts
 ![Schermafbeelding 2024-05-31 111650](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/63610e85-751c-492f-a08f-edfd62165876)
 
 ![Schermafbeelding 2024-05-31 111819](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/fb06f23e-9a58-41fd-b7a0-ff6a5427cf69)
