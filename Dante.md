@@ -13,6 +13,7 @@ Tijdens het opzetten van Node.js en de GitHub repository is besloten om best pra
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629" alt="File Structure" height="400px">
 
+
 Aan het einde van de week is het gelukt een simpele localhost op te zetten en om succesvol aanpassingen te committen naar GitHub.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" height="200px">
