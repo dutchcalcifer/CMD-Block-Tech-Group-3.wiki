@@ -14,12 +14,23 @@ Onze opdrachten van week 4 waren vrij standaard en kostte niet heel veel moeite,
 
 
 _**Job stories**_: Dit zat eigenlijk niet echt meer in ons hoofd dus we hadden teruggekeken naar vorige projecten waardoor we wisten dat we een zin moesten schrijven over de gebruiker waar de punten “situatie, motivatie en doel” van pas komen 
+![A4 - 3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/bc8f1079-de83-475a-8a89-e9aa939326c6)
+
+
 
 _**persona**_: We hebben best wel een wijde doelgroep, dus uiteindelijk hebben we gekozen voor iemand precies in het midden, niet te oud maar ook niet te jong (35) . Onderwerpen die we belangrijk vonden om te beschrijven waren (over mij, personaliteit, frustraties, gedrag en motivatie), omdat we met deze onderwerpen een goede balans konden schetsen over wat onze doelgroep drijft, waar ze tegenaan lopen, en wat hen motiveert, dus hoe ze om zullen gaan met onze app.
+![Persona](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/e8004acf-b425-4a11-a2db-1bd48b869a8c)
+
+
 
 _**bad, good and best practices**_: We hebben 5 voorbeelden van soortgelijke websites en apps die 1 of meer dezelfde doelen hebben als onze app. We hebben ze daarna verdeeld op functionaliteiten en welke apps en websites het beste ons einddoel representeren.
+![Bad, good, best practise](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/066d4d29-9f4d-4321-aeed-d544952af353)
+
+
 
 _**literatuuronderzoek**_: Om nog dieper in te gaan op onze doelgroep hebben we artikelen en forums opgezocht over de struggles die zij nu ervaren m.b.t het vinden van een band.
+![Group 134](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d4eceaba-13ca-4bdd-a2fe-219f17cfe8a2)
+
 
 
 _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocust op de eisen vanuit de opdracht, omdat we nog geen vast concept hebben gekozen. 
