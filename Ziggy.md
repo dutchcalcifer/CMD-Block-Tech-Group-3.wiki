@@ -40,6 +40,7 @@ _**literatuuronderzoek**_: Om nog dieper in te gaan op onze doelgroep hebben we 
 
 
 _**wireflow**_: We hadden eigenlijk een hele neutrale flow gemaakt, meer gefocust op de eisen vanuit de opdracht, omdat we nog geen vast concept hebben gekozen. 
+
 ![Wireflow](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/38139597-18e1-4e10-8346-42aa00c29445)
 
 
