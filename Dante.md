@@ -56,13 +56,15 @@ Later in de week is een simpele database model opgezet om CRUD, sessie en encryp
 
 ## Week 5
 ### Product
-Deze week heb ik onderzoek gedaan naar het opslaan van foto's. Ik en Laurens hebben de Multer package gevonden. Hiermee kan je
+Deze week is er onderzoek gedaan naar de Multer package. Multer maakt het mogelijk om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project bied Multer alle functionaliteiten die wij nodig hebben, maar in de toekomst kan Multer gecombineerd worden met packages die file storage op externe databases toestaat.
+
 ### Process
-Ik heb samen met Laurens voor nu ervoor gekozen om de bestanden en bestand namen apart op te slaan. De bestand namen worden in de huidgge database opgeslagen en de bestanden zelf worden door middel van Multer opgeslagen in het project, in de folder uploads. Verder hebben wij een wat fixes uitgevoerd in de session handler om ervoor te zorgen dat tijdens het doorsturen van links niet de session toegankelijk is op de computer van de andere gebruiker.
+Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdate met een tijdelijke nieuwe field om de naam van de foto op te slaan. Vervolgens is een uploads folder aangemaakt in de public directory.
+
 ### Feedbackvragen
-1. Geen
+
 ### Hulpvragen
-1. Geen
+
 ### Bronnen
 * [Multer] (https://www.npmjs.com/package/multer)
 
