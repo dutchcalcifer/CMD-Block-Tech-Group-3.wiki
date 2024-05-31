@@ -7,8 +7,16 @@ Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb d
 * Express: Voegt backend functionaliteiten toe, zoals localhost, url encoding en routing. Express is ook een dependency voor andere packages zoals Express-sessions.
 * EJS: Voegt EJS en views toe. EJS is een laag boven de frontend wat backend communicatie en het bouwen van lijsten makkelijker maakt.
 * Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cee2eb96-1a2c-4b04-b63c-5c0302734193" height=500px>
 
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cee2eb96-1a2c-4b04-b63c-5c0302734193" height=500px>
+`const express = require('express');
+const app = express();
+
+app.get('/', home).listen(3000);
+
+function home(req, res) {
+    res.send('<h1>Hello world!</h1>')
+}`
 
 
 ### Process
