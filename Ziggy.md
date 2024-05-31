@@ -47,7 +47,7 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 
 Met deze sterke basis hebben we aan een concrete stijl kunnen werken. Zo hebben we gekozen voor een vibrante kleur van de app, omdat een vibrante kleur vaak in contact word gebracht met muziek. Ronde vormingen, om de app een vriendelijkere casual uitstraling te geven. Een Tiktok achtige homepage, omdat dit een vaak voorkomend model is voor onze doelgroep. 
 
-Kwa het concept hebben we vooral gekeken naar de leeftijd van de doelgroep, hun doel binnen de app, hun doel buiten de app en welke info zij belangrijk vinden, voordat ze verder in zee gaan met iemand. Deze onderwerpen hebben we vertaald naar de registratie van de gebruikers.
+Kwa het concept hebben we vooral gekeken naar de leeftijd van de doelgroep, hun doel binnen de app, hun doel buiten de app en welke info zij belangrijk vinden, voordat ze verder in zee gaan met iemand. Deze onderwerpen hebben we vertaald naar de registratie info die de gebruikers invullen.
 
 ## Proces
 ### Home:
