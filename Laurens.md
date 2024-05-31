@@ -139,6 +139,9 @@ Deze week was een mindere week in het licht van productiviteit in de back-end, g
 
 #### Samen ontwerpen
 
+### Bronnen:
+* [Multer](https://www.npmjs.com/package/multer)
+
 ## Week 6:
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
@@ -179,13 +182,16 @@ Maar, met onze ogen gericht op verbeteringen zijn extra mogelijkheden als SMS ve
 
 #### Samen ontwerpen:
 
+### Bronnen
+
+
 Reset-password is een package voor die gebruikt kan worden met mail. 
 
 
 
 
 # Feedback & Hulpvragen:
-## Feedback:
+## Feedback vragen:
 * Is de kwaliteit van mijn verslag goed? 
 * Zit er genoeg onderzoek in mijn product?
 * Is er feedback op mijn werkhouding of communicatie?
