@@ -107,7 +107,7 @@ Op het gebied van conceptualiseren hebben gewerkt aan toegankelijkheid en gebrui
 * Verschillende soorten foto's kunnen worden geüpload voor verschillende gebruikers. 
 * Foto's worden opgeslagen in een string in de database.
 
-Foto's opslaan van de gebruiker kan op meerdere manieren en zijn verschillende packages voor. Het kan worden opgeslagen als foto in de database, het kan worden opgeslagen als een string in de database, en het kan opgeslagen worden in de code. Wij hebben gekozen te gaan met het laatste, omdat het anders erg ingewikkeld werd met de packages. In plaats daarvan zijn we dus gegaan met `Multer`, een middleware speciaal voor het uploaden van foto's naar lokale bestanden.
+Foto's opslaan van de gebruiker kan op meerdere manieren en zijn verschillende packages voor. Het kan worden opgeslagen als foto in de database, het kan worden opgeslagen als een string in de database, en het kan opgeslagen worden in de code. Wij hebben gekozen te gaan met het laatste, omdat het anders erg ingewikkeld werd met de packages. In plaats daarvan zijn we dus gegaan met `Multer`, een middleware speciaal voor het uploaden van foto's naar de code en opslaan in de bestanden.
 
 <img width="623" alt="Screenshot 2024-05-31 at 09 46 04" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/e954096d-cab2-4e78-9d15-addadcc6fcd6" alt="Screenshot van Multer Middleware in onze code">
 
