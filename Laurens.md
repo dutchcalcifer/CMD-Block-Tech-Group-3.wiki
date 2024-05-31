@@ -14,16 +14,22 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 
 
 #### Prototypen en uitwerken
-* Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.
+
+* Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.</li>
 
 <img width="237" alt="Screenshot 2024-05-31 at 10 04 46" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/b681fe9d-5a7c-4a9c-b7c3-5161c7ed51eb">
 
+***
+
+
 * ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
+
 
 #### Evalueren
 ##### Wat hebben we:
 * De website start op, en is verbonden met de database, waaruit data ook opgevraagd kan worden.
 * Mappenstructuur is overzichtelijk en werkt met routes. 
+***
 ##### Wat moet er nog komen:
 * Werkende login
 * Beveiliging & Privacy
