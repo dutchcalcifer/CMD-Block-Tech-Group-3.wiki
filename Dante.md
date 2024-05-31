@@ -7,8 +7,9 @@ Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb d
 * Express: Voegt backend functionaliteiten toe, zoals localhost, url encoding en routing. Express is ook een dependency voor andere packages zoals Express-sessions.
 * EJS: Voegt EJS en views toe. EJS is een laag boven de frontend wat backend communicatie en het bouwen van lijsten makkelijker maakt.
 * Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
-![File Structure](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629)
-![app.js](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da)
+
+![File Structure](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629){: style="height:83px"}
+![app.js](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da){: style="height:83px"}
 
 ### Process
 Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en versimpelt dit de workflow. Ook is een .gitignore aangemaakt om commit issues in de toekomst te vorkomen.
