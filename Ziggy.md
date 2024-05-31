@@ -160,14 +160,17 @@ Voor de style heb ik fonts geimporteert, en stijl aan de knoppen en tekstvelden 
 #### Fonts
 ![Schermafbeelding 2024-05-31 111650](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/63610e85-751c-492f-a08f-edfd62165876)
 
+#### Form tekstveld
 ![Schermafbeelding 2024-05-31 111819](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/fb06f23e-9a58-41fd-b7a0-ff6a5427cf69)
 
+#### Buttons
 ![Schermafbeelding 2024-05-31 111928](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/093261b0-ec5a-4426-8943-0df3bc4809aa)
 
 
 ### Javascript
 Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen
 
+#### progressbar 
 ![Schermafbeelding 2024-05-31 110843](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/7223a89e-d03b-449b-bfed-a950bcdc1896)
 
 
