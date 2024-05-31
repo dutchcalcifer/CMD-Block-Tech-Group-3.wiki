@@ -2,7 +2,7 @@
 
 ## Week 1 & 2
 
-De eerste twee weken stonden in het licht van `npm install`, `Node.js` en de basis van back-end met HTTPS requests. Hierbij hebben we wat opdrachten gemaakt. 
+De eerste twee weken stonden in het licht van `npm install`, `Node.js` en de basis van back-end met HTTPS requests. Hierbij hebben we wat opdrachten gemaakt en kennis gemaakt met het opzetten van een NPM project. 
 
 ## Week 3
 
@@ -12,17 +12,22 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 
 ***
 
-#### Verbeelden en conceptualiseren 
+#### Verbeelden en conceptualiseren:
+Voor het concept moest veel gebeuren in onze eerste samen komen als team. Hier hebben we onderanderen gesproken over:
+* Het algemene concept van de website bed. Dit hebben we samen als team gedaan, gezien een leuk onderwerp veel motivatie met zich kan meebrengen. We zijn uiteindelijk gekomen met Band Buddy, een app om mensen te vinden voor je band, of een band te vinden om mee te spelen.
+* Een basis neerzetten voor het project in de back-end.
 
 ***
 
 #### Prototypen en uitwerken
-
+In de back-end hebben we verschillende dingen gedaan deze week:
 * Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.</li>
 
 <img width="237" alt="Screenshot 2024-05-31 at 10 04 46" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/b681fe9d-5a7c-4a9c-b7c3-5161c7ed51eb">
 
-* ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
+* ESlint geïinstralleerd voor een automatische code check. Iets wat later op het programma stond, maar we voor ons zelf toch al verwerkt hebben. Dit geeft echter ook errors onnodige errors aan, zoals wanneer bepaalde argumenten werden gedefineerd, maar (nog) niet gebruikt werden. Dit gaan wij nog verwerken en oplossen.
+
+* Express toegevoegd als framework. Dit voegt onderanderen een localhost, url-encoded en routes toe voor ons om mee te werken, maar daarnaast mogelijkheid tot nog veel meer packages om mee te werken die later ook goed van pas kunnen komen. 
 
 ***
 
@@ -31,15 +36,16 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 * De website start op, en is verbonden met de database, waaruit data ook opgevraagd kan worden.
 * Mappenstructuur is overzichtelijk en werkt met routes. 
 
-##### Wat moet er nog komen:
-* Werkende login
-* Beveiliging & Privacy
+##### Wat doen we volgende week:
+* Een werkende login met wachtwoord
+* Create, Edit, Read & Delete van een account
+* Hoe garanderen we veiligheid en privacy voor de gebruiker
 
 ***
 
 #### Samen ontwerpen 
-* Er was geen feedback sessie gekomen deze week.
-* Samen met Dante is de volledige boilerplate opgezet. Mijn focus hierbij was op routes en het gebruik van "redirect". 
+* Er was geen feedback sessie gekomen deze week, we hadden nog niet genoeg en waren allemaal daarom dus nog druk bezig.
+* Samen met Dante is de volledige boilerplate opgezet. Mijn focus hierbij was op routes en het gebruik van "redirect" gezien dit ook erg nieuw waas voor mij. 
 
 ### Bronnen
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
@@ -50,16 +56,17 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 ## Week 4
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
-* Alles even ophalen na een lang weekend. Ik heb een eigen project opgezet, los van mijn klasgenoten, maar met hun hulp. 
-* Met forms om leren gaan, en git strategieën. 
-* Express-sessions bestuderen, begrijpen en toepassen voor ons project om de website zowel een betere functionaliteit als beveiliging te geven.  
-* ESlint bestudeerd en toegepast op mijn eigen project voor een betere kwaliteit van mijn code. 
+De week heb ik veel geleerd en m'n best gedaan onderzoek te doen naar verschillende packages en andere belangrijke delen van dit vak:
+* Met forms om leren gaan, inclusief methodes & actions, en hoe deze belangrijk zijn voor ons. 
+* Git strategieën verder onderzoeken na deze geleerd te hebben van Danny de Vries. 
+* Express-sessions bestuderen en begrijpen voor ons project om de website zowel een betere functionaliteit als beveiliging te geven.  
+* ESlint bestudeerd en getest op mijn eigen project voor een betere kwaliteit van mijn code. 
 
 ***
 
 #### Verbeelden en conceptualiseren: 
-Op het gebied van conceptualiseren hebben gewerkt aan privacy:
-* Het wachtwoord van de user wordt in `hash` opgeslagen in de database ter beveiliging. Dit was de meest voor de hand liggende manier met Bcrypt, wat ook aangeraden was door de docenten.
+Op het gebied van conceptualiseren hebben gewerkt aan privacy en veiligheid:
+* Het wachtwoord van de user wordt in `hash` opgeslagen in de database ter beveiliging. Niet alleen voor mensen van buitenaf die het account proberen te hacken, maar ook in de database zodat wij daar geen misbruik van zouden kunnen maken. Dit was de meest voor de hand liggende manier met Bcrypt, wat ook aangeraden was door de docenten.
 * Een session kan nu worden aangemaakt met `express-session` zodat interactie met de site alleen voor die user zichtbaar of ter invloed is. 
 <img width="242" alt="Screenshot 2024-05-31 at 10 24 06" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/90c431b1-bc2c-4703-a70c-6b042c0e4a31">
 
@@ -90,6 +97,7 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 #### Samen ontwerpen:
 * Ontvangen feedback: De werkhouding is goed, actief en open.
 * Algemene feedback: Er moet meer communicatie komen tussen back-end en front-end, om samen op één lijn te komen. 
+* Ik heb een eigen project opgezet, los van mijn klasgenoten, maar met hun hulp waar ik nog veel van heb kunnen leren. 
 
 ### Bronnen:
 * [ESLint Docs](https://eslint.org/docs/latest/)
@@ -100,20 +108,23 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 ## Week 5
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
-Onderzocht hoe er cookie session aangemaakt kan worden, en de ingevulde data direct wordt verwerkt en toegepast op andere elementen, zoals de gebruikersnaam. Verder onderzoek gedaan naar 'Translation', 'Two Factor verification' & 'Image uploads'. 
+Ik heb onderzocht hoe er cookie session aangemaakt kan worden, en de ingevulde data direct wordt verwerkt en toegepast op andere elementen, zoals de gebruikersnaam. Ook hierbij het verschil in `express-session` tussen een Cookie session en een gewone Session. 
+Hiernaast verder onderzoek gedaan naar 'Translation', 'Two Factor verification' & 'Image uploads'. 
 
 ***
 
 #### Verbeelden en conceptualiseren: 
-Op het gebied van Privacy & Gebruiksvriendelijkheid:
-* Als een link wordt doorgestuurd, wordt er eerst gecheckt of er een session is aangemaakt. Zo niet moet er ingelogd worden.
-* In het geval er een session is aangemaakt, hoeft er niet constant opnieuw ingelogd te worden, d.m.v. de session linken aan de gebruiker en te checken of deze al bestaat. 
+Op het gebied van Privacy & Gebruiksvriendelijkheid hebben wij gedaan deze week:
+* Als iemand inlogt en de link doorstuurt naar iemand anders en deze opent, wordt er eerst gecheckt of er een session is aangemaakt. Zo niet moet er eerst ingelogd worden.
+* In het geval er een session is aangemaakt, hoeft er niet constant opnieuw ingelogd te worden, d.m.v. de session te linken aan de gebruiker en te checken of deze al bestaat. 
 
 ***
 
 #### Prototype:
+Deze week was een mindere week in het licht van productiviteit in de back-end, gezien we behoorlijk ver vooruit aan het lopen waren, maar toch hebben we nog het een en ander gedaan:
 * Zowel EDIT user & DELETE user zijn toegevoegd en geoptimaliseerd.
-* Opstart gemaakt van Multer en file uploading. 
+* Een gebruiker kan nu uitloggen en hierbij zijn session vernietigen. 
+* Er is een opstart gemaakt van Multer en file uploading. We hebben hierbij gekozen voor `Multer`, omdat deze in de bronnen stond van de les, echter zijn we wel van plan nog onderzoek te doen.
 
 ***
 
@@ -129,9 +140,13 @@ Op het gebied van Privacy & Gebruiksvriendelijkheid:
 #### Samen ontwerpen
 
 ## Week 6:
-We hebben 'Multer' toegevoegd, hiermee kan je nu profiel foto's uploaden, ook voor meerdere members. Dit maakt wel dat we de foto's in onze code moesten opslaan, en niet in de database. Dit willen we niet, dus zijn we verder opzoek gegaan naar een andere 'File storage systems'. Hierbij zijn we langs GridFs gekomen, een door MongoDB ondersteunt storage system voor grote files van boven de 16 MB. 
+### Wat heb ik gedaan deze week per competentie:
+#### Orienteren en begrijpen:
+We hebben onderzoek gedaan naar `Multer` en andere manieren om foto's op te slaan in de database. In ons onderzoek zijn we langs de volgende informatie en conclusies gekomen: 
+Er zijn 3 manieren waarop we de foto's kunnen opslaan. We kunnen de foto opslaan naar de database, we kunnen een string in de database opslaan die is gelinkt met de foto en we kunnen de foto opslaan in de code. Dat laatste is wat `Multer` doet, dit maakt wel dat we dus de foto's in onze code moeten opslaan, en niet in de database. Dit willen we eigenlijk niet, dus zijn we verder opzoek gegaan naar een andere 'File storage systems'. Hierbij zijn we langs GridFs gekomen, een door MongoDB ondersteunt storage system voor grote files van boven de 16 MB. 
+Echter hebben we besloten dit voor later te bewaren, gezien dit goed genoeg is voor nu. 
 
-Reset-password is een package voor die gebruikt kan worden met mail. 
+***
 
 #### Verbeelden en conceptualiseren: 
 Op het gebied van conceptualiseren hebben gewerkt aan toegankelijkheid en gebruiksvriendelijkheid:
@@ -143,6 +158,28 @@ Foto's opslaan van de gebruiker kan op meerdere manieren en zijn verschillende p
 <img width="623" alt="Screenshot 2024-05-31 at 09 46 04" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/e954096d-cab2-4e78-9d15-addadcc6fcd6" alt="Screenshot van Multer Middleware in onze code">
 
 <img width="619" alt="Screenshot 2024-05-31 at 09 59 05" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/ec4eeee2-597b-4993-bc7b-edb895ef48ea">
+
+***
+
+#### Prototype:
+Er is voornamelijk veel progressie geweest in de front-end, waarin wij als de back-end grotendeels alleen communicatie hebben geleverd om het inlog formulier zo kwalitatief hoog te houden, en de User Model goed overeen te laten komen met het formulier. 
+Echter zijn we ook een paar errors tegengekomen, die uiteindelijk duidelijk werden gemaakt door dat er geen wachtwoord of mail werd opgevraagd, terwijl deze wel verplicht waren. 
+
+***
+
+#### Evalueren:
+Er zijn nog een paar kleine dingen die toegepast moeten worden uit belang van de gebruiker:
+* Wachtwoord resetten
+* Wachtwoord vergeten, en verificatie per mail.
+
+Naast deze kleine dingen is alles wat er nog moet komen een "finishing touch". Echter lijkt het mij handig om eerst ervoor te zorgen dat alles goed werkt en dat alle errors uit de code zijn verwerkt. 
+Maar, met onze ogen gericht op verbeteringen zijn extra mogelijkheden als SMS verificatie, of de vertaling van de website gebaseerd op iemands taal voorkeur nog altijd van belang en zal ik ook verder onderzoek naar blijven doen. 
+
+***
+
+#### Samen ontwerpen:
+
+Reset-password is een package voor die gebruikt kan worden met mail. 
 
 
 
