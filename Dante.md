@@ -72,6 +72,7 @@ Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdat
 
 ## Week 6
 ### Product
+Deze week is er onderzoek gedaan naar het hosten van 
 ### Process
 ### Feedbackvragen
 ### Hulpvragen
