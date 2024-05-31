@@ -13,6 +13,43 @@ Tijdens het opzetten van Node.js en de GitHub repository is besloten om best pra
 
 Aan het einde van de week is het gelukt een simpele localhost op te zetten en om succesvol aanpassingen te committen naar GitHub.
 
+### Foto's en Code
+`// import modules, routes and middleware
+const express = require("express");
+const mongoose = require("mongoose");
+const path = require("path");
+const dotenv = require("dotenv").config();
+const routes = require("./src/routes/route.js");
+const urlencodedMiddleware = require("./src/middleware/urlencoded.middleware.js");
+const app = express();
+
+// set static files folder
+app.use(express.static(path.join(__dirname, "public")));
+
+// set view engine
+app.set("view engine", "ejs");
+// set view engine folder
+app.set("views", path.join(__dirname, "src/views"));
+
+// middleware
+app.use(urlencodedMiddleware);
+
+// routes
+app.use("/", routes);
+
+// db connection
+mongoose
+  .connect(process.env.URI)
+  .then(() => {
+    app.listen(process.env.PORT, () => {
+      console.log("Node running on port", process.env.PORT);
+    });
+  })
+  .catch((error) => {
+    console.error("Connection error:", error);
+    process.exit(1);
+  });`
+
 ### Bronnen
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
 * [Express](https://expressjs.com/)
