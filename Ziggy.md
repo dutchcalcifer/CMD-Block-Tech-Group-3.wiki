@@ -105,7 +105,7 @@ Balans, Contrast, Herhaling, Ritme, Schaal en Proportie, Hiërarchie, Eenheid en
 ## Hulpvragen
 -Geen
 
-#Week 6
+# Week 6
 ## Proces
 Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conceptualiseren) naar het echt maken van ons product (Prototypen en uitwerken). Ik heb me voor het eerst aangesloten bij de backenders en ben begonnen met Html, css en javascript
 
