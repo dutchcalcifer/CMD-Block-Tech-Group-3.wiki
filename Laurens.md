@@ -10,8 +10,11 @@ De eerste twee weken stonden in het licht van `npm install`, `Node.js` en de bas
 #### Orienteren en begrijpen:
 Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houden. In deze week begonnen we met forms gebruiken voor bijvoorbeeld een login. Hierbij aan de pas kwamen, welke variabelen nodig waren, en in welke variabelen dan de username en password werden opgeslagen. Zowel de opdrachten maken, als regel per regel begrijpen wat waarom en wanneer nodig is. Dit was niet makkelijk, maar gezien mijn rol back-end is, moest/wou ik het graag wel leren. 
 
+***
+
 #### Verbeelden en conceptualiseren 
 
+***
 
 #### Prototypen en uitwerken
 
@@ -19,20 +22,20 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 
 <img width="237" alt="Screenshot 2024-05-31 at 10 04 46" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/b681fe9d-5a7c-4a9c-b7c3-5161c7ed51eb">
 
-***
-
-
 * ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
 
+***
 
 #### Evalueren
 ##### Wat hebben we:
 * De website start op, en is verbonden met de database, waaruit data ook opgevraagd kan worden.
 * Mappenstructuur is overzichtelijk en werkt met routes. 
-***
+
 ##### Wat moet er nog komen:
 * Werkende login
 * Beveiliging & Privacy
+
+***
 
 #### Samen ontwerpen 
 * Er was geen feedback sessie gekomen deze week.
@@ -52,11 +55,15 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 * Express-sessions bestuderen, begrijpen en toepassen voor ons project om de website zowel een betere functionaliteit als beveiliging te geven.  
 * ESlint bestudeerd en toegepast op mijn eigen project voor een betere kwaliteit van mijn code. 
 
+***
+
 #### Verbeelden en conceptualiseren: 
 Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 * Het wachtwoord van de user wordt in `hash` opgeslagen in de database ter beveiliging. Dit was de meest voor de hand liggende manier met Bcrypt, wat ook aangeraden was door de docenten.
 * Een session kan nu worden aangemaakt met `express-session` zodat interactie met de site alleen voor die user zichtbaar of ter invloed is. 
 <img width="242" alt="Screenshot 2024-05-31 at 10 24 06" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/90c431b1-bc2c-4703-a70c-6b042c0e4a31">
+
+***
 
 #### Prototypen en uitwerken:
 * Een werkende login in elkaar gezet met `express-session` middleware, waarbij users toegevoegd kunnen worden, en alle data wordt opgeslagen in de data base. Daarbij een verificatie van een req.session.user om te zorgen dat een session beveiligd blijft en als de link gekopieerd wordt en opnieuw ingevuld wordt er eerst een check is of er een session al is aangemaakt. Zo niet wordt je geredirect naar de homepage.
@@ -68,6 +75,8 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 * Bcrypt toegevoegd en verwerkt in de code.
 <img width="941" alt="Screenshot 2024-05-31 at 10 26 07" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/3e11e646-5980-4253-b2b3-f3903ac77115">
 
+***
+
 #### Evalueren:
 ##### Voor in het vervolg:
 * Dynamische links om posts door te kunnen sturen
@@ -75,6 +84,8 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 * GET edit & DELETE user moet nog toegevoegd worden
 * User requirement list doornemen
 * Vertaling & 2-stap telefoon verificatie toevoegen
+
+***
 
 #### Samen ontwerpen:
 * Ontvangen feedback: De werkhouding is goed, actief en open.
@@ -91,14 +102,20 @@ Op het gebied van conceptualiseren hebben gewerkt aan privacy:
 #### Orienteren en begrijpen:
 Onderzocht hoe er cookie session aangemaakt kan worden, en de ingevulde data direct wordt verwerkt en toegepast op andere elementen, zoals de gebruikersnaam. Verder onderzoek gedaan naar 'Translation', 'Two Factor verification' & 'Image uploads'. 
 
+***
+
 #### Verbeelden en conceptualiseren: 
 Op het gebied van Privacy & Gebruiksvriendelijkheid:
 * Als een link wordt doorgestuurd, wordt er eerst gecheckt of er een session is aangemaakt. Zo niet moet er ingelogd worden.
 * In het geval er een session is aangemaakt, hoeft er niet constant opnieuw ingelogd te worden, d.m.v. de session linken aan de gebruiker en te checken of deze al bestaat. 
 
+***
+
 #### Prototype:
 * Zowel EDIT user & DELETE user zijn toegevoegd en geoptimaliseerd.
 * Opstart gemaakt van Multer en file uploading. 
+
+***
 
 #### Evalueren:
 ##### Voor in het vervolg:
@@ -106,6 +123,10 @@ Op het gebied van Privacy & Gebruiksvriendelijkheid:
 * Kwaliteit van de code. Kan het korter? Sneller?
 * Vertaling mogelijkheden voor de site doornemen
 * 2-stap telefoon verificatie verder onderzoeken
+
+***
+
+#### Samen ontwerpen
 
 ## Week 6:
 We hebben 'Multer' toegevoegd, hiermee kan je nu profiel foto's uploaden, ook voor meerdere members. Dit maakt wel dat we de foto's in onze code moesten opslaan, en niet in de database. Dit willen we niet, dus zijn we verder opzoek gegaan naar een andere 'File storage systems'. Hierbij zijn we langs GridFs gekomen, een door MongoDB ondersteunt storage system voor grote files van boven de 16 MB. 
