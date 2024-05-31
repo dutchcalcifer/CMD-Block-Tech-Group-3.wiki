@@ -1,14 +1,15 @@
 # Verslag per week
 
-## Week 1 / 2
-In de eerste twee weken van het vak waren er nog geen groepjes gemaakt. Deze weken stonden voornamelijk in het teken van de basiskennis begrijpen van Node.js en om wat basis opdrachten te maken.
-
 ## Week 3
 ### Product
-Deze week heb ik en Laurens (backend team) Onderzocht hoe Node.JS en packages werken. Wij hebben hiervoor de documentatie van; Node.JS, Express, EJS en Nodemon bestudeert. Node.JS is een package manager en houd al onze packages bij. Express is de plugin die alle backend functionaliteiten uitvoert. EJS is de view manager. Dit is een laag die boven de frontend komt om makkelijker markup en lijsten te schrijven. Nodemon is een server side plugin die de server opnieuw opstart als er aanpassingen worden gemaakt in de code.
+Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb documentatie doorgelezen over Node en verschillende NPM packages en ik heb de volgende bevindingen gedaan:
+* Node.JS: Een "package manager" en is het skelet van ons project.
+* Express: Voegt backend functionaliteiten toe, zoals localhost, url encoding en routing. Express is ook een dependency voor andere packages zoals Express-sessions.
+* EJS: Voegt EJS en views toe. EJS is een laag boven de frontend wat backend communicatie en het bouwen van lijsten makkelijker maakt.
+* Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
 
 ### Process
-Wij hebben als groep besproken om de file structure best practises van Node.JS te volgen. Wij gaan aparte bestanden maken voor onze models, routes, controllers en middleware. Dit is in het begin lastiger om op te zetten vergeleken met alles in een bestand zetten, maar later in het project maakt deze file structure het ons makkelijker om in te werken.
+Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en versimpelt dit de workflow. Ook is een .gitignore aangemaakt om commit issues in de toekomst te vorkomen.
 
 ### Bronnen
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
