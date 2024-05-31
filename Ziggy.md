@@ -164,25 +164,25 @@ Voor de style heb ik fonts geimporteert, en stijl aan de knoppen en tekstvelden 
 ### Javascript
 Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen
 
-`let currentStep = 0;
+`**_let currentStep = 0;_**
 
-const steps = document.querySelectorAll('.progressbar');
-const nextButton = document.getElementById('nextBtn');
-const prevButton = document.getElementById('prevBtn');
+**_const steps = document.querySelectorAll('.progressbar');_**
+**_const nextButton = document.getElementById('nextBtn');_**
+**_const prevButton = document.getElementById('prevBtn');_**
 
-nextButton.addEventListener('click', () => {
-    if (currentStep < steps.length) {
-        steps[currentStep].classList.add('active');
-        currentStep++;
-    }
-});
+**_nextButton.addEventListener('click', () => {_**
+    **_if (currentStep < steps.length) {_**
+        **_steps[currentStep].classList.add('active');_**
+        **_currentStep++;_**
+    **_}_**
+**_});_**
 
-prevButton.addEventListener('click', () => {
-    if (currentStep > 0) {
-        currentStep--;
-        steps[currentStep].classList.remove('active');
-    }
-});`
+**_prevButton.addEventListener('click', () => {_**
+    **_if (currentStep > 0) {_**
+        **_currentStep--;_**
+        **_steps[currentStep].classList.remove('active');_**
+    **_}_**
+**_});_**`
 
 ## Feedbackvragen
 - Ik heb deze week geen feedbackvragen.
