@@ -10,6 +10,8 @@ Onze opdrachten van week 4 waren vrij standaard en kostte niet heel veel moeite,
 
 ### Proces keuzes
 **_Stijl/moodboard_**: Tijdens het maken keken we vooral naar voorbeelden van apps die muziek bevatten. Maar ook keken we naar apps waar mensen zelf diensten kunnen aanbieden zoals fiverr.
+![moodboard Ziggy](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/488f20ae-eae7-4fb3-b8ae-4e64ad5a32c1)
+
 
 _**Job stories**_: Dit zat eigenlijk niet echt meer in ons hoofd dus we hadden teruggekeken naar vorige projecten waardoor we wisten dat we een zin moesten schrijven over de gebruiker waar de punten “situatie, motivatie en doel” van pas komen 
 
