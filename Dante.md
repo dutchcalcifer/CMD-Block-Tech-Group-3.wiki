@@ -7,48 +7,12 @@ Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb d
 * Express: Voegt backend functionaliteiten toe, zoals localhost, url encoding en routing. Express is ook een dependency voor andere packages zoals Express-sessions.
 * EJS: Voegt EJS en views toe. EJS is een laag boven de frontend wat backend communicatie en het bouwen van lijsten makkelijker maakt.
 * Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
+![Screenshot 2024-05-31 at 11 50 35](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/5d01461a-9e68-4454-abb0-118cd1ea2ab4)
 
 ### Process
 Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en versimpelt dit de workflow. Ook is een .gitignore aangemaakt om commit issues in de toekomst te vorkomen.
 
 Aan het einde van de week is het gelukt een simpele localhost op te zetten en om succesvol aanpassingen te committen naar GitHub.
-
-### Foto's en Code
-`// import modules, routes and middleware
-const express = require("express");
-const mongoose = require("mongoose");
-const path = require("path");
-const dotenv = require("dotenv").config();
-const routes = require("./src/routes/route.js");
-const urlencodedMiddleware = require("./src/middleware/urlencoded.middleware.js");
-const app = express();
-
-// set static files folder
-app.use(express.static(path.join(__dirname, "public")));
-
-// set view engine
-app.set("view engine", "ejs");
-// set view engine folder
-app.set("views", path.join(__dirname, "src/views"));
-
-// middleware
-app.use(urlencodedMiddleware);
-
-// routes
-app.use("/", routes);
-
-// db connection
-mongoose
-  .connect(process.env.URI)
-  .then(() => {
-    app.listen(process.env.PORT, () => {
-      console.log("Node running on port", process.env.PORT);
-    });
-  })
-  .catch((error) => {
-    console.error("Connection error:", error);
-    process.exit(1);
-  });`
 
 ### Bronnen
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
