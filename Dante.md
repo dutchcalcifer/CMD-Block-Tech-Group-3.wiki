@@ -19,10 +19,17 @@ Tijdens het opzetten van Node.js en de GitHub repository is besloten om best pra
 
 ## Week 4
 ### Product
-Deze week zijn wij als backend team dieper in de verschillende NPM packages gedoken. Wij hebben geëxperimenteerd en de documentatie doorgelezen van; ESLint, Mongoose, Bcrypt, Express-Session, Dotenv en MongoDB. ESLint is een code formatter net zoals Prettier maar speciaal gericht op EJS. Mongoose is een package waarmee wij CRUD requests kunnen uitvoeren in onze applicatie. Bcrypt is een encryptie package waarmee wij wachtwoorden kunnen encrypten door middel van hasing en salting. Express-Session is een package waarmee wij gebruikers sessies kunnen aanmaken wanneer een gebruiker inlogt. Dotenv is een package wat ons de mogelijkheid geeft om makkelijk `.env` bestanden te maken om database connecties overzichtelijker te maken. MongoDB is de database waar wij dit project gebruik van gaan maken.
+Deze week heb ik onderzoek gedaan naar de verschillende backend functies die nodig zijn voor dit project. Ik heb de volgende bevindingen gedaan:
+* ESLint: Helpt met error detectie.
+* Mongoose: Een geavanceerdere versie van de MongoDB package om CRUD functionaliteiten uit te voeren.
+* Bcrypt: Wachtwoord encrypter om gebruikers data zo veilig mogelijk op te slaan en te verwerken.
+* Express-session: Voegt sessie functionaliteiten toe. Maakt inloggen mogelijk en voegt router parameters toe.
+* Dotenv: Voegt de mogelijk toe om project variabelen in een apart bestand te zetten.
 
 ### Process
-Wij hebben gekozen voor Mongoose in plaats van de MongoDB package omdat je met Mongoose meer en geavanceerdere CRUD functionaliteiten krijgt wat voor ons als backend team een extra uitdaging geeft. Ik heb deze week ook een eigen privé project opgezet om in mijn eigen omgeving te experimenteren met de verschillende packages en functionaliteiten die nodig zijn voor dit vak.
+Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat met Mongoose robuustere en consistentere code kan worden geschreven. Mongoose kan in het begin van het project voor meer uitdagingen zorgen, maar eenmaal opgezet zorgt dit voor een snellere workflow.
+
+Later in de week is een simpele database model opgezet om CRUD, sessie en encryptie functionaliteiten te testen. 
 
 ### Feedbackvragen
 1. (Docent) Is mijn verslag tot nu toe goed verwoord en onderbouwd?
