@@ -15,7 +15,7 @@ Tijdens het opzetten van Node.js en de GitHub repository is besloten om best pra
 
 Aan het einde van de week is het gelukt een simpele localhost op te zetten en om succesvol aanpassingen te committen naar GitHub.
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" height="200px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" height="150px">
 
 ### Bronnen
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
