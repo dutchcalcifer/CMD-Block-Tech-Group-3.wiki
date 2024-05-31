@@ -35,7 +35,7 @@ Deze week is onderzoek gedaan naar de verschillende backend functies die nodig z
 ### Process
 Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat met Mongoose robuustere en consistentere code kan worden geschreven. Mongoose kan in het begin van het project voor meer uitdagingen zorgen, maar eenmaal opgezet zorgt dit voor een snellere workflow.
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/18389992-59ef-4216-910f-a7c9597c96ff" alt="File Structure" height="300px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/18389992-59ef-4216-910f-a7c9597c96ff" alt="File Structure" height="500px"><br>
 
 Later in de week is een simpele database model opgezet om CRUD, sessie en encryptie functionaliteiten te testen. Aan het einde van de week is het gelukt om alle eerder genoemde functionaliteiten toe te voegen.
 
