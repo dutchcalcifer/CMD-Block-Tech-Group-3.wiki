@@ -16,6 +16,8 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 #### Prototypen en uitwerken
 * Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.
 
+<img width="237" alt="Screenshot 2024-05-31 at 10 04 46" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/b681fe9d-5a7c-4a9c-b7c3-5161c7ed51eb">
+
 * ESlint geïinstralleerd voor code te checken. Dit geeft ook errors onnodige errors aan als wanneer bepaalde argumenten werden gedefineerd, maar niet gebruikt werden. Dit gaan wij nog verwerken.
 
 #### Evalueren
@@ -46,17 +48,19 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 
 #### Verbeelden en conceptualiseren: 
 Op het gebied van conceptualiseren hebben gewerkt aan privacy:
-* Het wachtwoord van de user wordt in `hash` opgeslagen in de database ter beveiliging. 
-* Een session aangemaakt zodat interactie met de site alleen voor die user zichtbaar of ter invloed is. 
+* Het wachtwoord van de user wordt in `hash` opgeslagen in de database ter beveiliging. Dit was de meest voor de hand liggende manier met Bcrypt, wat ook aangeraden was door de docenten.
+* Een session kan nu worden aangemaakt met `express-session` zodat interactie met de site alleen voor die user zichtbaar of ter invloed is. 
+<img width="242" alt="Screenshot 2024-05-31 at 10 24 06" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/90c431b1-bc2c-4703-a70c-6b042c0e4a31">
 
 #### Prototypen en uitwerken:
-* Een werkende login in elkaar gezet, waarbij users toegevoegd kunnen worden, en alle data wordt opgeslagen in de data base. Verificatie van een req.session.user om te zorgen dat een session beveiligd blijft.
-* Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
-* Toevoeging van de "development" branch, op deze manier houden we de "main" branch veilig. 
+* Een werkende login in elkaar gezet met `express-session` middleware, waarbij users toegevoegd kunnen worden, en alle data wordt opgeslagen in de data base. Daarbij een verificatie van een req.session.user om te zorgen dat een session beveiligd blijft en als de link gekopieerd wordt en opnieuw ingevuld wordt er eerst een check is of er een session al is aangemaakt. Zo niet wordt je geredirect naar de homepage.
 
-##### Package toevoegingen om deze extra te beveiligen:
-* Express-session
-* Bcrypt
+<img width="567" alt="Screenshot 2024-05-31 at 10 17 18" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/83b1f31c-84f1-457a-a3ef-a9abcf5018e4">
+
+* Error fix van dubbele redirect d.m.v. vermindering in `else` statements en toevoeging van `catch(error)` 
+* Toevoeging van de "development" branch, op deze manier houden we de "main" branch veilig en kan er wel doorgewerkt worden. 
+* Bcrypt toegevoegd en verwerkt in de code.
+<img width="941" alt="Screenshot 2024-05-31 at 10 26 07" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/3e11e646-5980-4253-b2b3-f3903ac77115">
 
 #### Evalueren:
 ##### Voor in het vervolg:
