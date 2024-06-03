@@ -2,14 +2,16 @@
 
 ## Week 3
 ### Product
-Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb documentatie doorgelezen over Node en verschillende NPM packages en ik heb de volgende bevindingen gedaan:
-* Node.js: Een "package manager" en is het skelet van ons project.
+Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb documentatie doorgelezen over Node en verschillende NPM packages. Ik heb de volgende bevindingen gedaan:
+* Node.js: Een "package manager" en is het skelet van het project.
 * Express: Voegt backend functionaliteiten toe, zoals localhost, url encoding en routing. Express is ook een dependency voor andere packages zoals Express-sessions.
-* EJS: Voegt EJS en views toe. EJS is een laag boven de frontend wat backend communicatie en het bouwen van lijsten makkelijker maakt.
+* EJS: Voegt EJS en views toe. EJS is een laag boven de frontend HTML wat backend communicatie en het bouwen van lijsten makkelijker maakt. Bestanden krijgen nu de naam titel.ejs in plaats van titel.html.
 * Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
 
+Ik heb onderzoek gedaan naar de beste manieren hoe je een Node project kan opzetten en indelen. Door mijn eerdere werk ervaring met Laravel en Symphony heb ik al basis kennis van de werking van package managers en server side programming. Ik heb me verdiept in de file structure van Node en hoe ik de best practices zou kunnen volgen tijdens dit project.
+
 ### Process
-Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en versimpelt dit de workflow. Ook is een .gitignore aangemaakt om commit issues in de toekomst te vorkomen.
+Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en versimpelt dit de workflow in de lange duur. Ook is een .gitignore aangemaakt om commit issues in de toekomst te voorkomen.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629" alt="File Structure" height="400px"><br>
 
