@@ -20,7 +20,7 @@ Aan het einde van de week is het gelukt een simpele localhost op te zetten en om
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" height="150px">
 
 ### Bronnen
-* [Node.JS File Structure] (https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
+* [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
 * [Express](https://expressjs.com/)
 * [EJS](https://ejs.co/)
