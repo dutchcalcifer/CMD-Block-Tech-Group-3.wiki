@@ -24,15 +24,10 @@ In de back-end hebben we verschillende dingen gedaan deze week:
 * Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.</li>
 <img width="237" alt="Screenshot 2024-05-31 at 10 04 46" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/b681fe9d-5a7c-4a9c-b7c3-5161c7ed51eb">
 
-<img width="803" alt="Screenshot 2024-06-03 at 14 29 25" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/a3813fcf-dd1f-42ca-be7f-b0fdc5cd5f6f">
-
-
 * ESlint geïinstralleerd voor een automatische code check. Iets wat later op het programma stond, maar we voor ons zelf toch al verwerkt hebben. Dit geeft echter ook errors onnodige errors aan, zoals wanneer bepaalde argumenten werden gedefineerd, maar (nog) niet gebruikt werden. Dit gaan wij nog verwerken en oplossen.
 
 * Express toegevoegd als framework. Dit voegt onderanderen een localhost, url-encoded en routes toe voor ons om mee te werken, maar daarnaast mogelijkheid tot nog veel meer packages om mee te werken die later ook goed van pas kunnen komen. 
 <img width="449" alt="Screenshot 2024-06-03 at 14 30 43" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/1d5d6285-d8f6-43ec-8457-c5ebc9d1b831">
-
-
 
 ***
 
@@ -143,6 +138,12 @@ Deze week was een mindere week in het licht van productiviteit in de back-end, g
 ***
 
 #### Samen ontwerpen
+De samenwerking bestond voornamelijk voor mij uit werken met Dante en samen hebben we de volgende dingen gedaan:
+* We hebben de CRUD opgelost/toegevoegd
+* Errors bekeken en poging gedaan om ze allemaal op te lossen
+* Kijken naar alle benodigdheden voor de back-end en deze vervullen
+
+We hebben geen echte feedback gegeven deze week, omdat we allemaal erg gefocust waren op het project zelf.
 
 ### Bronnen:
 * [Multer](https://www.npmjs.com/package/multer)
@@ -180,14 +181,28 @@ Er zijn nog een paar kleine dingen die toegepast moeten worden uit belang van de
 * Wachtwoord resetten
 * Wachtwoord vergeten, en verificatie per mail.
 
-Naast deze kleine dingen is alles wat er nog moet komen een "finishing touch". Echter lijkt het mij handig om eerst ervoor te zorgen dat alles goed werkt en dat alle errors uit de code zijn verwerkt. 
+Naast deze kleine dingen is alles wat er nog moet komen een "finishing touch" aan de back-end. Echter lijkt het mij handig om eerst ervoor te zorgen dat alles goed werkt en dat alle errors uit de code zijn verwerkt. 
 Maar, met onze ogen gericht op verbeteringen zijn extra mogelijkheden als SMS verificatie, of de vertaling van de website gebaseerd op iemands taal voorkeur nog altijd van belang en zal ik ook verder onderzoek naar blijven doen. 
 
 ***
 
 #### Samen ontwerpen:
+* Deze week is er veel samengewerkt tussen de back-end en de front-end. Samen hebben we met het team gekeken naar het registratie formulier en hoe deze verbonden is met de back-end en de data wordt opgeslagen in de database.
+* Ook hebben we elkaar geholpen met de wiki, waarin we elkaar ondersteuning hebben gegeven in de formulatie 
+
+De feedback sessie van deze week bestond voornamelijk uit het kijken naar elkaars Wiki. Hierin heb ik wat suggesties gegeven in een poging hun te helpen hun wiki te verbeteren. 
 
 ### Bronnen
+
+## Week 6:
+### Wat heb ik gedaan deze week per competentie:
+#### Orienteren en begrijpen:
+Samen hebben we deze week gekeken naar alle benodigdheden. Ik heb geprobeerd dit wat te pushen, omdat we niet erg bekend leken te zijn met elkaars focuspunten. Hieruit hebben we een klein gesprek gehad waar de volgende verbetering/toevoegingspunten zijn gekomen:
+<img width="548" alt="Screenshot 2024-06-03 at 13 56 55" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/4232dc6f-e470-4edf-9da4-61a9cd1f96f3">
+
+***
+
+#### Verbeelden en conceptualiseren: 
 
 
 Reset-password is een package voor die gebruikt kan worden met mail. 
