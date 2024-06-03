@@ -198,6 +198,7 @@ De feedback sessie van deze week bestond voornamelijk uit het kijken naar elkaar
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
 Samen hebben we deze week gekeken naar alle benodigdheden. Ik heb geprobeerd dit wat te pushen, omdat we niet erg bekend leken te zijn met elkaars focuspunten. Hieruit hebben we een klein gesprek gehad waar de volgende verbetering/toevoegingspunten zijn gekomen:
+
 <img width="548" alt="Screenshot 2024-06-03 at 13 56 55" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/4232dc6f-e470-4edf-9da4-61a9cd1f96f3">
 
 ***
