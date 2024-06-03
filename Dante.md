@@ -28,12 +28,14 @@ Aan het einde van de week is het gelukt een simpele localhost op te zetten en om
 
 ## Week 4
 ### Product
-Deze week is onderzoek gedaan naar de verschillende backend functies die nodig zijn voor dit project. Ik heb de volgende bevindingen gedaan:
+Deze week heb ik onderzoek gedaan naar de verschillende backend packages die nodig zijn voor dit project. Ik heb de volgende bevindingen gedaan:
 * ESLint: Helpt met error detectie.
 * Mongoose: Een geavanceerdere versie van de MongoDB package om CRUD functionaliteiten uit te voeren.
 * Bcrypt: Wachtwoord encrypter om gebruikers data zo veilig mogelijk op te slaan en te verwerken.
 * Express-session: Voegt sessie functionaliteiten toe. Maakt inloggen mogelijk en voegt router parameters toe.
 * Dotenv: Voegt de mogelijk toe om project variabelen in een apart bestand te zetten.
+
+Om mijn eigen kennis van Node te verbeteren heb ik een eigen project opgezet waar ik paralel probeer mee te werken tijdens dit project. Als functionaliteiten worden verdeeld door het team probeer ik die ook zelf te leren in mijn eigen project.
 
 ### Process
 Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat met Mongoose robuustere en consistentere code kan worden geschreven. Mongoose kan in het begin van het project voor meer uitdagingen zorgen, maar eenmaal opgezet zorgt dit voor een snellere workflow.
@@ -50,6 +52,7 @@ Later in de week is een simpele database model opgezet om CRUD, sessie en encryp
 ### Hulpvragen
 
 ### Bronnen
+* [CRUD Guide](https://youtu.be/_7UQPve99r4?si=GOr2up59CLoTlQBo)
 * [ESLint Docs](https://eslint.org/docs/latest/)
 * [Mongoose Docs](https://mongoosejs.com/docs/)
 * [Bcrypt](https://www.npmjs.com/package/bcrypt)
