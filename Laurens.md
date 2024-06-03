@@ -38,7 +38,7 @@ In de back-end hebben we verschillende dingen gedaan deze week:
 
 ##### Wat doen we volgende week:
 * Een werkende login met wachtwoord
-* Create, Edit, Read & Delete van een account
+* Create, Edit, Read & Delete van een account in de back-end verwerken
 * Hoe garanderen we veiligheid en privacy voor de gebruiker
 
 ***
@@ -121,10 +121,10 @@ Op het gebied van Privacy & Gebruiksvriendelijkheid hebben wij gedaan deze week:
 ***
 
 #### Prototype:
-Deze week was een mindere week in het licht van productiviteit in de back-end, gezien we behoorlijk ver vooruit aan het lopen waren, maar toch hebben we nog het een en ander gedaan:
+Deze week was een mindere week in het licht van productiviteit in de back-end, gezien we behoorlijk ver vooruit aan het lopen waren, en we tijd moesten geven aan de front-end om op een lijn te komen. Toch hebben we nog het een en ander gedaan:
 * Zowel EDIT user & DELETE user zijn toegevoegd en geoptimaliseerd.
 * Een gebruiker kan nu uitloggen en hierbij zijn session vernietigen. 
-* Er is een opstart gemaakt van Multer en file uploading. We hebben hierbij gekozen voor `Multer`, omdat deze in de bronnen stond van de les, echter zijn we wel van plan nog onderzoek te doen.
+* Er is een opstart gemaakt van `Multer` en file uploading. We hebben hierbij gekozen voor `Multer`, omdat deze in de bronnen stond van de les, echter zijn we wel van plan nog onderzoek te doen.
 
 ***
 
@@ -259,5 +259,8 @@ Het is erg lastig om dit goed toe te passen. Dit komt om verschillende redenen z
 * https://www.mongodb.com/docs/manual/core/inmemory/
 * https://www.mongodb.com/docs/database-tools/mongofiles/#mongodb-binary-bin.mongofiles
 * https://www.mongodb.com/docs/manual/core/gridfs/
+
+### Conclusie: 
+Al is een online File Storage beter, zowel voor beveiliging, als voor kwaliteit van de server, de enige goede manier om dit te verkrijgen is door een betaalde server te creëeren. Dit is iets wat we niet gaan doen voor een school project, dus houden we het toch maar op `Multer`. 
 
 
