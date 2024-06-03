@@ -194,7 +194,7 @@ De feedback sessie van deze week bestond voornamelijk uit het kijken naar elkaar
 
 ### Bronnen
 
-## Week 6:
+## Week 7:
 ### Wat heb ik gedaan deze week per competentie:
 #### Orienteren en begrijpen:
 Samen hebben we deze week gekeken naar alle benodigdheden. Ik heb geprobeerd dit wat te pushen, omdat we niet erg bekend leken te zijn met elkaars focuspunten. Hieruit hebben we een klein gesprek gehad waar de volgende verbetering/toevoegingspunten zijn gekomen:
