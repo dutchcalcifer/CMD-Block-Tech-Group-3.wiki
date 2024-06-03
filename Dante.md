@@ -62,7 +62,11 @@ Later in de week is een simpele database model opgezet om CRUD, sessie en encryp
 
 ## Week 5
 ### Product
-Deze week is er onderzoek gedaan naar de Multer package. Multer maakt het mogelijk om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project bied Multer alle functionaliteiten die wij nodig hebben, maar in de toekomst kan Multer gecombineerd worden met packages die file storage op externe databases toestaat.
+Deze week heb ik onderzoek gedaan naar de Multer package. Multer maakt het mogelijk om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project bied Multer alle functionaliteiten die wij nodig hebben, maar in de toekomst kan Multer gecombineerd worden met packages die file storage op externe databases toestaat.
+
+Multer kan je instellen om alle data op te slaan in je project path. Dit is voor de scale van dit project voldoende maar ik wilde toch mogelijkheden onderzoeken om bestanden op een externe database op te slaan. De voordelen van data extern opslaan is een verbetering in de security van user files, back-up's en de mogelijkheid om alle data makkelijk overal op te halen om vervolgens te laten op de website.
+
+Ik gebruik voor mijn eigen websites de static hoster Vercel. Om Node projecten te ondersteunen heb ik een nieuwe website gevonden genaamd Render. Met Render kan je Node projecten makkelijk deployen en managen. Het enige nadeel is een gebrek aan gratis opslag. Voor file storage moet je betalen, wat ik voor dit project niet wil doen.
 
 ### Process
 Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdate met een tijdelijke nieuwe field om de naam van de foto op te slaan. Vervolgens is een uploads folder aangemaakt in de public directory.
@@ -78,7 +82,7 @@ Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdat
 
 ## Week 6
 ### Product
-Deze week is er onderzoek gedaan naar het hosten van 
+Deze week heb ik verder onderzoek gedaan naar hosting. 
 ### Process
 ### Feedbackvragen
 ### Hulpvragen
