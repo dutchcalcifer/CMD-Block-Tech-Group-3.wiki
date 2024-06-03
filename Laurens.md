@@ -14,20 +14,25 @@ Ik heb voornamelijk geprobeerd alle uitgelegde code te begrijpen en bij te houde
 
 #### Verbeelden en conceptualiseren:
 Voor het concept moest veel gebeuren in onze eerste samen komen als team. Hier hebben we onderanderen gesproken over:
-* Het algemene concept van de website bed. Dit hebben we samen als team gedaan, gezien een leuk onderwerp veel motivatie met zich kan meebrengen. We zijn uiteindelijk gekomen met Band Buddy, een app om mensen te vinden voor je band, of een band te vinden om mee te spelen.
-* Een basis neerzetten voor het project in de back-end.
+* Het algemene concept van de website bedacht. Dit hebben we samen als team gedaan, gezien een leuk onderwerp veel motivatie met zich kan meebrengen. We zijn uiteindelijk gekomen met Band Buddy, een app om mensen te vinden voor je band, of een band te vinden om mee te spelen.
+* Een basis neerzetten voor het project in de back-end, en we samen op een lijn waren.
 
 ***
 
 #### Prototypen en uitwerken
 In de back-end hebben we verschillende dingen gedaan deze week:
 * Boilerplate: De gehele mappen structuur, met uitgeschreven routes. We hebben gekozen voor het splitsen van deze bestanden, in plaats van alles in de app.js te gooien. Hierdoor waren er misschien wel meer regels aan code, maar was de mappenstructuur overzichtelijker.</li>
-
 <img width="237" alt="Screenshot 2024-05-31 at 10 04 46" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/b681fe9d-5a7c-4a9c-b7c3-5161c7ed51eb">
+
+<img width="803" alt="Screenshot 2024-06-03 at 14 29 25" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/a3813fcf-dd1f-42ca-be7f-b0fdc5cd5f6f">
+
 
 * ESlint geïinstralleerd voor een automatische code check. Iets wat later op het programma stond, maar we voor ons zelf toch al verwerkt hebben. Dit geeft echter ook errors onnodige errors aan, zoals wanneer bepaalde argumenten werden gedefineerd, maar (nog) niet gebruikt werden. Dit gaan wij nog verwerken en oplossen.
 
 * Express toegevoegd als framework. Dit voegt onderanderen een localhost, url-encoded en routes toe voor ons om mee te werken, maar daarnaast mogelijkheid tot nog veel meer packages om mee te werken die later ook goed van pas kunnen komen. 
+<img width="449" alt="Screenshot 2024-06-03 at 14 30 43" src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/124315220/1d5d6285-d8f6-43ec-8457-c5ebc9d1b831">
+
+
 
 ***
 
