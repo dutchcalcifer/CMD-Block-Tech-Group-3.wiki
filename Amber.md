@@ -10,15 +10,21 @@ Node js en .json blijven er nieuw voor mij en ik merk dat het wat langer duurt o
 ### Persona
 Ziggy en ik hebben goed nagedacht over wat voor soort doelgroep onze app zouden gebruiken. We hebben hierbij nagedacht over hoe oud deze persoon is, een beschrijving, frustraties, gedrag, personaliteit en motivatie. Allemaal onderdelen waar we rekening mee kunnen houden tijdens het ontwerpen van de app.
 We waren het snel met elkaar eens en hebben hier goed samengewerkt.
+![Persona](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/d700856a-6e48-43f0-8fac-44e6195ef16d)
 
 ### Wireflow
-Hier hebben we een korte schets gemaakt voor onszelf hoe het inlog -en registratieproces eruit ziet, maar ook de overzichtspagina. Dit gaan we gebruiken als houdvast voor de volgorde van de schermen. 
+Hier hebben we een korte schets gemaakt voor onszelf hoe het inlog -en registratieproces eruit ziet, maar ook de overzichtspagina. Dit gaan we gebruiken als houdvast voor de volgorde van de schermen.
+![Wireflow1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6a537e66-3e5d-48ac-a60a-2291c8fb0732)
 
 ### Styleboard/moodboard
 Ziggy en ik hebben onze eigen styleboard en moodboard om vervolgens bepaalde interacties en kleuren uit te halen, die wij goed kunnen gebruiken voor het project. We hebben veel inspiratie op gedaan en nieuwe inzichten gekregen.
+Dit was die van ons samen:
+![Styleboard1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/9de5f519-b7ac-471c-9480-4d97ce9c6434)
+Wat erg opvalt is dat het kleurenpalet best wel erg verschilt. Ik heb meer apps met darkmode en Ziggy met lightmode. Dat wordt een beetje kiezen waar we voor gaan. Wel hebben we beide paars erin, dat zou eventueel een kleur kunnen zijn waar we mee doorgaan. Ook wordt het duidelijk dat we een sans-serif lettertype gaan gebruiken en knoppen met ronde vormen. Het is nog even zien hoe het registratie proces en de filters eruit kunnen zien. Hopelijk kunnen we een sound illustratie gebruiken, dat vind ik er wel bij passen.
 
 ### Requirements list
 Ik had al snel even een lijst gemaakt van allerlei eisen en liet deze aan Ziggy zien. Deze zagen er goed uit, maar we moeten ze voor de zekerheid even laten checken bij de rest van de groep om te kijken of ze haalbaar zijn.
+![Requirement list](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ac44031b-f7c8-4f87-9951-f0125f5a5252)
 
 ## Bronnen
 * [Formulier](https://developer.mozilla.org/en-US/docs/Learn/Forms/Your_first_form)
@@ -37,17 +43,21 @@ Deze week stond erg in het teken van onderzoek doen. Zowel naar de doelgroep als
 Ziggy en ik hebben apart van elkaar de doelgroep onderzoek gedaan. Dit hebben we verder nog niet besproken. Wat ik verder uit mijn onderzoek heb gehaald is dat de leeftijd van de doelgroep varieert tussen 14 en 72. Dat kunnen mannen en vrouwen zijn. Een band kiezen voor muzikanten heeft niks te maken met leeftijd, maar vooral met het samen spelen en beter worden in het spelen van het instrument. De muzikanten weten precies wat ze zoeken qua genre en vragen af en toe om een bepaalde leeftijd, maar vooral de locatie. De wat jongere generatie zoekt vooral een band om meer ervaring op te doen, 20 tot 30 willen al snel een serieuzere band en de doelgroep rond 60 en ouder doen het voor de lol. 
 
 Verder is het vinden van geschikte bandleden voor veel bands of muzikanten een groot probleem. Hoewel het eenvoudig lijkt gezien het aantal mensen dat muziek maakt, is het vaak lastig om muzikanten te vinden die zowel muzikaal vaardig zijn als goed in de band passen. Professionele muzikanten zijn vaak via artiestenbureaus of conservatoria te vinden, maar de meeste bands bestaan uit hobby- of parttime muzikanten, wat de zoektocht moeilijker maakt.
+![Onderzoek-doelgroep](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c1647ab6-55de-4d85-878e-a5b14370e269)
 
 ### Bad,good,best practise
-Door deze techniek toe te passen op de gekozen sites hebben we beter inzicht gekregen over welke onderdelen we wel en niet willen gaan gebruiken. We hadden sowieso het idee om een soortgelijke FYP te maken zoals Tiktok, maar dan met een draai. Deze inzichten moeten nog duidelijk besproken en uitgewerkt worden.
+Door deze techniek toe te passen op de gekozen sites hebben we beter inzicht gekregen over welke onderdelen we wel en niet willen gaan gebruiken. We hadden sowieso het idee om een soortgelijke FYP te maken zoals Tiktok, maar dan met een draai. Deze inzichten moeten nog duidelijk besproken en uitgewerkt worden. 
+![Bad, good, best practise](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/446dda51-4891-4371-bbc1-d735293ad4bc)
 
 ### Wireframe schetsen
 Samen hebben we al wat schetsen gemaakt over de verschillende manieren van de FYP, overzichtspagina en het filteren. Zelf had ik nog schermen toegevoegd over het inloggen en registreren. Ik had alvast nagedacht over welke schermen we daarvoor zouden gaan gebruiken en hoe deze eventueel ingedeeld zouden kunnen worden.
+![Wireframe1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/a856fce9-0728-42d2-a877-c55463fa0f44)
 
 ### Job stories
 Samen met Ziggy bedachten we een job story over waarom onze doelgroep nieuwe muzikanten wilt leren kennen. Daarna bedachten wij nog zelf twee verschillende job stories. 
 
 Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebruiker makkelijker nieuwe artiesten kan vinden. Een filter met voorgestelde mensen bestaat al, maar leek mij wel een goed idee om te integreren, omdat de gebruiker dan niet al te lang hoeft te zoeken naar de juiste artiest. Dit kan tijd besparen. Mijn andere job story ging over het verifiëren van deze artiesten. Misschien is iemand op de app wel erg goed, maar misschien kan je helemaal niet goed samenspelen. Het zou zonde zijn om dan een band te starten zonder te weten of het wel een goede match is.  
+![Job-stories](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/f5870f1e-cf58-42b3-ab37-ccb20cc354c9)
 
 ## Bronnen
 * [Apps die muzikanten helpen](https://youbloom.com/6-apps-helping-new-musicians-succeed/)
@@ -77,11 +87,15 @@ Vorige week had ik al wat schetsen gemaakt voor de registratie pagina's en deze 
 Verder hebben we onze lay-outs samengevoegd, wat verrassend goed en snel ging. Het is ook goed om soms je eigen idee los te laten als dat van een anders net efficiënter werkt.
 
 ### Wijzigingen knoppen
-De wijziging aan knoppen hebben we dus vanuit de registratie pagina van Ziggy. Naar onze mening paste de nieuwe keuze knoppen beter bij de huisstijl dan die ik heb gemaakt. We hebben verschillende versies ervan gemaakt, omdat we niet wilden dat het teveel ging lijken op de "Next" knop als deze aangeklikt is.
+De wijziging aan knoppen hebben we dus vanuit de registratie pagina van Ziggy. Naar onze mening paste de nieuwe keuze knoppen beter bij de huisstijl dan die ik heb gemaakt. We hebben verschillende versies ervan gemaakt, omdat we niet wilden dat het teveel ging lijken op de "Next" knop als deze aangeklikt is.  
 
 ### Instellingen
 
 ### Pagina states
+
+### Nieuw styleboard 
+Door de verschillende wijzigingen van deze week hebben we opnieuw naar onze styleboards/moodboards gekeken en de aanpassingen toegepast. Nu hebben we een compleet styleboard met onze elementen en de nieuwe aangepaste elementen:
+![Styleboard2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/a031417c-d438-41ed-b90e-58c1db83413f)
 
 ## Feedbackvragen
 * Wat vinden jullie van de volgorde van het registreren? Moeten sommige pagina's gehusseld worden?
@@ -107,3 +121,12 @@ Deze week hebben Ziggy en ik vooral apart gewerkt aan onze HTML en CSS. We hebbe
 ### CSS
 
 ### Javascript
+
+# Week 7
+## Product
+We hebben hierna nog maar 1 week, dus we hebben flink doorgewerkt. Ik ben bezig geweest met het maken van de profiel en settings pagina. Het lukt om de informatie uit de registratie te halen en deze ook te updaten. De settings gebruiken werkt nog niet, er is slechts aan de vormgeving gewerkt. Aankomende week wordt deze werkend gemaakt. Ziggy is verder bezig geweest met de foryou page. Ook informatie oproepen, de searchbar en de filters maken.
+
+## Proces
+
+# Week 8
+Bijna....
