@@ -10,6 +10,7 @@ Node js en .json blijven er nieuw voor mij en ik merk dat het wat langer duurt o
 ### Persona
 Ziggy en ik hebben goed nagedacht over wat voor soort doelgroep onze app zouden gebruiken. We hebben hierbij nagedacht over hoe oud deze persoon is, een beschrijving, frustraties, gedrag, personaliteit en motivatie. Allemaal onderdelen waar we rekening mee kunnen houden tijdens het ontwerpen van de app.
 We waren het snel met elkaar eens en hebben hier goed samengewerkt.
+
 ![Persona](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/d700856a-6e48-43f0-8fac-44e6195ef16d)
 
 ### Wireflow
