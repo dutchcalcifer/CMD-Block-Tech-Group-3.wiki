@@ -22,7 +22,7 @@ Hier hebben we een korte schets gemaakt voor onszelf hoe het inlog -en registrat
 Ziggy en ik hebben onze eigen styleboard en moodboard om vervolgens bepaalde interacties en kleuren uit te halen, die wij goed kunnen gebruiken voor het project. We hebben veel inspiratie op gedaan en nieuwe inzichten gekregen.
 Dit was die van ons samen:
 
-![Styleboard1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/9de5f519-b7ac-471c-9480-4d97ce9c6434)
+![Moodboard](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/399cd5c8-3400-48a1-925d-a9ac83327d40)
 
 Wat erg opvalt is dat het kleurenpalet best wel erg verschilt. Ik heb meer apps met darkmode en Ziggy met lightmode. Dat wordt een beetje kiezen waar we voor gaan. Wel hebben we beide paars erin, dat zou eventueel een kleur kunnen zijn waar we mee doorgaan. Ook wordt het duidelijk dat we een sans-serif lettertype gaan gebruiken en knoppen met ronde vormen. Het is nog even zien hoe het registratie proces en de filters eruit kunnen zien. Hopelijk kunnen we een sound illustratie gebruiken, dat vind ik er wel bij passen.
 
