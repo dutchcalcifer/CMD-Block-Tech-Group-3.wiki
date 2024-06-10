@@ -138,11 +138,11 @@ Kwa het concept hebben we vooral gekeken naar de leeftijd van de doelgroep, hun 
 -Geen
 
 # Week 6
-## Proces
+## Product
 Deze week ben ik als frontender overgestapt van het designen (Verbeelden & conceptualiseren) naar het echt maken van ons product ( Prototypen en uitwerken). Ik heb me voor het eerst (buiten veel overleggen om) direct aangesloten bij de backenders en ben begonnen met Html, css en javascript in het project waar zij tot nu toe aan hadden gewerkt.
 
 
-## product
+## Proces
 ### Html
 Voor de html heb ik een paar forms gemaakt voor de registratie en een deel van de partials gelinked aan de juiste pagina's
 
@@ -200,6 +200,21 @@ Hetzelfde gebeurd ook met de previous knop alleen dan word er gecontroleerd of e
 
 # Week 7 
 ## Product
+Deze week zijn wij als frontenders dieper gedoken in de functionaliteiten van de hoofdpagina's (For you, Profile, Settings). Persoonlijk ben ik aan de slag gegaan met de for you page, techniekene die ik daar hebt gebruikt zijn: Html + Dynamische data ophalen, Css, Javascript. Dit is de een na laatste week, dus het doel is om de hoofdfuncties af te krijgen en dan volgende week alles netjes te maken en de puntjes op de i zetten.
+
 ## proces
+### Html + Dynamische data ophalen
+Begin deze week heb ik de html opgezet voor de for you page, ik had geen idee hoe ik dynamische data daadwerkelijk kon weergeven, dus heb ik hulp gevraagd aan mijn teamgenoten. Dante had de tijd genomen om mij in zijn vrije tijd een uitbundige uitleg te geven over hoe dit in zijn werk gaat. Hierdoor kon ik verder zonder problemen.
+
+Hier is een voorbeeld van een stukje dynamische data + een foreach om meerdere genres per gebruiker naast erlkaar te weergeven
+![Schermafbeelding 2024-06-10 113452](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/a48c3f16-8fcd-48c4-aeeb-47000d0cca01)
+
+
+### Css
+
+### Javascript
+
+
+
 ## Feedbackvragen
 ## Hulpvragen
