@@ -224,7 +224,9 @@ Tot slot heb ik een filter pop up gemaakt die in je beeld schuift wanneer je op 
 Overigens is er niet echt iteratie mogelijk, omdat wij de eerste paar weken een sterk design hebben ontworpen in figma en wij dit design strikt volgen.
 
 ### Javascript
+Ik denk dat ik 75% van mijn tijd heb besteed aan javascript functionaliteiten deze week. Ik heb gewerkt aan:
 
+#### test
 
 
 ## Feedbackvragen
