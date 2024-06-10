@@ -278,7 +278,19 @@ Ik begon met de basis search functie:
 
 Nu ik een basis search functie had ging ik ermee aan de slag en kijken hoe ik het meer toegankelijk kon maken voor de gebruiker. 
 Stap 1 was om een empty state te maken en duidelijk maken dat er geen resulaten zijn gevonden.:
+![Schermafbeelding 2024-06-10 231246](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/b7177fab-862d-4e2d-8803-f73d69d525ae)
+
+
+Een extra functie die je vaak ziet terugkomen bij social media apps is wanneer je het zoekveld leegmaakt en weg klikt, deze automatisch weer alles laat zien. In mijn geval moest ik eerst de balk leegmaken en enter klikken om weer alle resultaten te zien, dus dit heb ik aangepast met deze functie:
+![Schermafbeelding 2024-06-10 233059](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/2b8a8998-e5b0-4b5f-b221-6f6f50c025db)
+
+
+
+daarna ging ik weer kijken wat er nodig was voor de gebruiksvriendelijkheid. Uit eerder onderzoek van dit project was te zien dat als je klaar bent met zoeken, je weer terugkeert naar waar je eerst was. Dus had ik een functie toegevoegd die je scrollpositie voor het zoeken opslaat en je daar weer naartoe brengt als je klaar bent met zoeken:
+![Schermafbeelding 2024-06-11 000534](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/dabd043a-5573-4831-a63e-c3f806fb9502)
 
 
 ## Feedbackvragen
+Ik was deze week niet aanwezig bij de feedback omdat ik ziek was, maar wij hebben de feedbacksessie opnieuw gehouden in het weekend.
+- 
 ## Hulpvragen
