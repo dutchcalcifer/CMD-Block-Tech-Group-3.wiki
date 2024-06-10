@@ -293,5 +293,7 @@ daarna ging ik weer kijken wat er nodig was voor de gebruiksvriendelijkheid. Uit
 ## Feedbackvragen
 
 Ik was deze week niet aanwezig bij de feedback omdat ik ziek was, maar wij hebben de feedbacksessie opnieuw gehouden in het weekend.
-- 
+
+
+
 ## Hulpvragen
