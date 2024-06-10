@@ -270,5 +270,8 @@ Tot slot voor accessibility geef ik weer of er filters actief zijn of niet, door
 ![Schermafbeelding 2024-06-10 204908](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/b05ba1b5-4cc1-4b51-8609-8a7b325c7d37)
 
 
+#### Werkende zoekfunctie
+
+
 ## Feedbackvragen
 ## Hulpvragen
