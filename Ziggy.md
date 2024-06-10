@@ -211,6 +211,17 @@ Hier is een voorbeeld van een stukje dynamische data + een foreach om meerdere g
 
 
 ### Css
+De css spreekt eigenlijk voor zich, hier heb ik niet heel veel moeite mee gehad, omdat ik hier al best wel bekend mee ben. De grootste struggle was om alle data te groeperen als een kaartje en deze voor de desbetreffende video te plaatsen en dan alles kunnen sliden om naar de volgende pagina te gaan.
+![Schermafbeelding 2024-06-10 114716](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/9f4036e1-3b3f-45bb-8f6a-cf719dd51340)
+
+Ook heb ik css gemaakt voor een uitklappende search par wanneer je hier op klikt.
+![Schermafbeelding 2024-06-10 115017](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/cc821e3b-ac52-4278-bdbd-629035eea98f)
+
+
+Tot slot heb ik een filter pop up gemaakt die in je beeld schuift wanneer je op de knop drukt
+![Schermafbeelding 2024-06-10 114937](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/81553b15-a8e3-4a34-a1f2-765fae2613b4)
+
+Overigens is er niet echt iteratie mogelijk, omdat wij de eerste paar weken een sterk design hebben ontworpen in figma en wij dit design strikt volgen.
 
 ### Javascript
 
