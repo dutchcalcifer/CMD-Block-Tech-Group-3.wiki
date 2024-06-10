@@ -209,6 +209,9 @@ Begin deze week heb ik de html opgezet voor de for you page, ik had geen idee ho
 Hier is een voorbeeld van een stukje dynamische data + een foreach om meerdere genres per gebruiker naast erlkaar te weergeven
 ![Schermafbeelding 2024-06-10 113452](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/a48c3f16-8fcd-48c4-aeeb-47000d0cca01)
 
+![Schermafbeelding 2024-06-10 115534](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/fd09b455-2564-4226-a0f4-e42198b38815)
+
+
 
 ### Css
 De css spreekt eigenlijk voor zich, hier heb ik niet heel veel moeite mee gehad, omdat ik hier al best wel bekend mee ben. De grootste struggle was om alle data te groeperen als een kaartje en deze voor de desbetreffende video te plaatsen en dan alles kunnen sliden om naar de volgende pagina te gaan.
@@ -224,10 +227,14 @@ Tot slot heb ik een filter pop up gemaakt die in je beeld schuift wanneer je op 
 Overigens is er niet echt iteratie mogelijk, omdat wij de eerste paar weken een sterk design hebben ontworpen in figma en wij dit design strikt volgen.
 
 ### Javascript
-Ik denk dat ik 75% van mijn tijd heb besteed aan javascript functionaliteiten deze week. Ik heb gewerkt aan:
+Ik denk dat ik 75% van mijn tijd heb besteed aan javascript functionaliteiten deze week, het is belangrijk dat alles details goed werken aangezien dit de main page is van de app. Ik heb gewerkt aan:
 
-#### test
+#### Pauze functie voor de video's
+Ik was begonnen  met een pauze functie voor de video's, dit sprak best wel voor zich en ging goed. Ik had een eventlistener op alle video's gezet en wanneer je klikt zal de video gepauzeerd worden
+![Schermafbeelding 2024-06-10 115809](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/66c5dd53-83ec-4051-bd76-cc839778b502)
 
+Na een tijdje kwam ik erachter dat video's blijven doorspelen wanneer je verder scrolled naar de volgende video. Het koste mij een paar uur om een functie te schrijven die video's pauzeerd als ze uit de viewport zijn, maar het werkte telkens niet. Toen bedacht ik dat ik ook gewoon de video makkelijk kon pauzeren wanneer gedetecteerd word dat ik verder scrol naar de volgende video.
+![Schermafbeelding 2024-06-10 115848](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/9618f9c2-fab2-4d0d-804d-2b91d8fd3a14)
 
 ## Feedbackvragen
 ## Hulpvragen
