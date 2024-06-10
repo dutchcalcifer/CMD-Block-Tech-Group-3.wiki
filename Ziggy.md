@@ -263,7 +263,8 @@ Ik begon met een werkende filteroptie maken voor de members:
 kortgezegd word er een array gemaakt van de geselecteerde checkboxes en er word gecheckt of er een match is met de members op de for you page. Alle geen matches worden hidden.
 
 Nu wou ik dit ook toepassen op de genres en dat lukte niet helemaal, dus heb ik chatgpt erbij gepkat en ben ik tot dit resultaat gekomen:
-![Schermafbeelding 2024-06-10 204545](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/9516976d-7c13-477d-ad0c-38263028368f)
+![Schermafbeelding 2024-06-10 224602](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/279ddb00-ced9-4323-b64a-ef919cb3284f)
+
 Ook ben ik verder gegaan en ervoor gezorgd dat wanneer je 1 genre en 1 member aantal hebben, deze op hetzelfde profile moeten staan, dus de filters kunnen elkaar niet overschrijven.
 
 Tot slot voor accessibility geef ik weer of er filters actief zijn of niet, door de filter knop paars te maken. 
