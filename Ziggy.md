@@ -231,10 +231,23 @@ Ik denk dat ik 75% van mijn tijd heb besteed aan javascript functionaliteiten de
 
 #### Pauze functie voor de video's
 Ik was begonnen  met een pauze functie voor de video's, dit sprak best wel voor zich en ging goed. Ik had een eventlistener op alle video's gezet en wanneer je klikt zal de video gepauzeerd worden
+
 ![Schermafbeelding 2024-06-10 115809](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/66c5dd53-83ec-4051-bd76-cc839778b502)
 
 Na een tijdje kwam ik erachter dat video's blijven doorspelen wanneer je verder scrolled naar de volgende video. Het koste mij een paar uur om een functie te schrijven die video's pauzeerd als ze uit de viewport zijn, maar het werkte telkens niet. Toen bedacht ik dat ik ook gewoon de video makkelijk kon pauzeren wanneer gedetecteerd word dat ik verder scrol naar de volgende video.
+
 ![Schermafbeelding 2024-06-10 115848](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/9618f9c2-fab2-4d0d-804d-2b91d8fd3a14)
+
+
+#### Filter pop up on click
+Ik begon met het design maken in html en css, en vervolgens hoefde ik er alleen maar voor te zorgen dat de juiste height waardes werken toegepast wanneer ik op de desbetrevende knoppen druk.
+
+![Schermafbeelding 2024-06-10 121208](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/21843521-a082-4903-9ed2-495db8ecee4e)
+![Schermafbeelding 2024-06-10 121019](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/436724af-804f-4488-90aa-6732371e4696)
+![Schermafbeelding 2024-06-10 121038](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/f6ed632c-e35f-4f4b-b8e9-45e5d6ad8812)
+
+
+
 
 ## Feedbackvragen
 ## Hulpvragen
