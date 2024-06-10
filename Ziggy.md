@@ -271,6 +271,12 @@ Tot slot voor accessibility geef ik weer of er filters actief zijn of niet, door
 
 
 #### Werkende zoekfunctie
+Bij deze functie heb ik eigenlijk het meest geitereerd en heb ik het stap voor stap aangepakt.
+Ik begon met de basis search functie:
+![Schermafbeelding 2024-06-10 222959](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d6a99dea-1774-4e7b-b3a4-bb8d57f3d2c4)
+
+Nu ik een basis search functie had ging ik ermee aan de slag en kijken hoe ik het meer toegankelijk kon maken voor de gebruiker. 
+Stap 1 was om een empty state te maken en duidelijk maken dat er geen resulaten zijn gevonden.:
 
 
 ## Feedbackvragen
