@@ -291,9 +291,9 @@ daarna ging ik weer kijken wat er nodig was voor de gebruiksvriendelijkheid. Uit
 
 
 ## Feedbackvragen
-
 Ik was deze week niet aanwezig bij de feedback omdat ik ziek was, maar wij hebben de feedbacksessie opnieuw gehouden in het weekend.
 
 
-
 ## Hulpvragen
+1. Kan er een nieuwe route worden gemaakt om het profiel van een gebruiker (niet eigen acc) te zien?
+2. Het lukt mij niet om een geuploade video van een gebruiker te weergeven, hoe zou ik dit kunenn doen?
