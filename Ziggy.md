@@ -303,3 +303,8 @@ Ik was deze week niet aanwezig bij de feedback omdat ik ziek was, maar wij hebbe
 ## Hulpvragen
 1. Kan er een nieuwe route worden gemaakt om het profiel van een gebruiker (niet eigen acc) te zien?
 2. Het lukt mij niet om een geuploade video van een gebruiker te weergeven, hoe zou ik dit kunenn doen?
+
+# Week 8
+## Process
+## Product
+## Afronding/ Evaluatie?
