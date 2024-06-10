@@ -128,6 +128,11 @@ Kwa het concept hebben we vooral gekeken naar de leeftijd van de doelgroep, hun 
 ![Frame_states](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/4d0093b1-6824-4ee4-86c8-4595fa33e85e)
 
 
+### Stylesheet:
+![Component](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/c5fbeca5-a9cb-4e86-880f-cd91d91c4d3c)
+
+
+
 ## Feedbackvragen
 -Willen wij dat de gebruiker tijdens het aanmaken van zijn account, alvast filters kan instellen? Waarom wel/niet?
 
