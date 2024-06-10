@@ -249,7 +249,7 @@ Ik begon met het design maken in html en css, en vervolgens hoefde ik er alleen 
 #### Filter buttons styling
 Eerder in dit project zag ik dat we deze knoppen al hadden gemaakt, maar om ze te stijlen hadden we er een button omheen gezet. Ik dacht dat het makkelijker kon dus heb ik ervoor georgd wanneer je een input aanvinkt, de desbetreffende label een donkere rand krijgt.
 
-Ik heb hier hulp bij gehad van Bron:Chatgpt
+Ik geef eerst de lijst met checkboxes aan en voor elke checkbox wanneer deze aangevinkt is pakt hij de matchende label index en maakt de border een andere kleur. Als het niet meer checked is gaat de kleur terug naar normaal
 ![Schermafbeelding 2024-06-10 121622](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d7acc685-5cd9-4008-bb0c-99c90193dd08)
 ![Schermafbeelding 2024-06-10 121951](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/db68b368-529d-4abe-bfa8-5ff4d0f48e82)
 ![Schermafbeelding 2024-06-10 122235](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d0959be7-99d0-44c8-9853-853abc4b0604)
