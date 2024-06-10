@@ -292,7 +292,8 @@ daarna ging ik weer kijken wat er nodig was voor de gebruiksvriendelijkheid. Uit
 
 ## Feedbackvragen
 Ik was deze week niet aanwezig bij de feedback omdat ik ziek was, maar wij hebben de feedbacksessie opnieuw gehouden in het weekend.
-
+1. Ik heb de stijl van de homepage aangepast, aangeziek het oude design mij niet goed lukte. Wat vinden jullie van het nieuwe design?
+2. De zoekfunctie zoekt alleen op naam van een band, is dit goed, of moet er gezocht worden op meer dan alleen de bandnaam?
 
 ## Hulpvragen
 1. Kan er een nieuwe route worden gemaakt om het profiel van een gebruiker (niet eigen acc) te zien?
