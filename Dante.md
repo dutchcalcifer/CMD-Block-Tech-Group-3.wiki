@@ -46,7 +46,7 @@ Deze week is er gewerkt om een database op te zetten en deze te verbinden met on
 
 Later in de week hebben wij een opzet gemaakt voor ons database model. Het mooie aan MongoDB is dat wij onze schema's makkelijk kunnen aanpassen in ons project zonder de database helemaal opnieuw te moeten maken zoals met SQL. Uiteindelijk is het mij gelukt om simpele CRUD functionaliteiten toe te voegen aan het project. Wij hebben hiervoor simpele form's gemaakt. Later in het project worden deze forms vervangen door de uiteindelijke designs gemaakt door de frontenders.
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/0f55d62e-51d0-4a1d-8002-beb43e43cc3e" alt="File Structure" height="600px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/0f55d62e-51d0-4a1d-8002-beb43e43cc3e" alt="File Structure" height="800px">
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/b7ede9fc-f756-4bf4-af58-6aed59def5f6" alt="File Structure" height="800px"><br>
 
 ### Feedbackvragen
