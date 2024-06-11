@@ -91,3 +91,17 @@ Het is mij gelukt om de website te draaien op Render. Alles werkt na het registr
 ### Feedbackvragen
 ### Hulpvragen
 ### Bronnen
+
+## Week 7
+### Product
+### Process
+### Feedbackvragen
+### Hulpvragen
+### Bronnen
+
+## Week 8
+### Product
+### Process
+### Feedbackvragen
+### Hulpvragen
+### Bronnen
