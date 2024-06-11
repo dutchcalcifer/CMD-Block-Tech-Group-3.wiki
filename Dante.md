@@ -43,6 +43,7 @@ Verder heb ik mij deze week verder verdiept in de verschillende NPM packages waa
 Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat ik eerder in de week oefeningen heb gekeken en gemaakt over Mongoose. Deze ervaring heb ik vervolgens kunnen toepassen in ons project. Ook heb ik gelezen dat Mongoose robuustere functies heeft qua CRUD functionaliteiten en mijn team vond het niet erg om met deze moeilijkere package te werken.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/18389992-59ef-4216-910f-a7c9597c96ff" alt="File Structure" height="300px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/b7ede9fc-f756-4bf4-af58-6aed59def5f6" alt="File Structure" height="300px"><br>
 
 Later in de week hebben wij een opzet gemaakt voor ons database model. Het mooie aan MongoDB is dat wij onze schema's makkelijk kunnen aanpassen in ons project zonder de database helemaal opnieuw te moeten maken zoals met SQL. Uiteindelijk is het mij gelukt om simpele CRUD functionaliteiten toe te voegen aan het project. Wij hebben hiervoor simpele form's gemaakt. Later in het project worden deze forms vervangen door de uiteindelijke designs gemaakt door de frontenders.
 
