@@ -30,14 +30,14 @@ Aan het einde van de week is het gelukt een simpele localhost op te zetten en om
 
 ## Week 4
 ### Product
-Deze week heb ik onderzoek gedaan naar de verschillende backend packages die nodig zijn voor dit project. Ik heb de volgende bevindingen gedaan:
-* ESLint: Helpt met error detectie.
-* Mongoose: Een geavanceerdere versie van de MongoDB package om CRUD functionaliteiten uit te voeren.
-* Bcrypt: Wachtwoord encrypter om gebruikers data zo veilig mogelijk op te slaan en te verwerken.
-* Express-session: Voegt sessie functionaliteiten toe. Maakt inloggen mogelijk en voegt router parameters toe.
-* Dotenv: Voegt de mogelijk toe om project variabelen in een apart bestand te zetten.
-
 Om mijn eigen kennis van Node te verbeteren heb ik een eigen project opgezet waar ik paralel probeer mee te werken tijdens dit project. Als functionaliteiten worden verdeeld door het team probeer ik die ook zelf te leren in mijn eigen project.
+
+Verder heb ik mij deze week verder verdiept in de verschillende NPM packages waarmee wij gaan werken tijdens dit project. Over de volgende packages heb ik onderzoek naar gedaan:
+* ESLint: Helpt met error detectie in de JavaScript code.
+* Mongoose: Een geavanceerdere versie van de MongoDB package om CRUD functionaliteiten uit te voeren.
+* Bcrypt: Wachtwoord encrypter om gebruikers data zo veilig mogelijk op te slaan en te verwerken. Maakt gebruik van hashing en salting.
+* Express-session: Voegt sessie functionaliteiten toe in de form van cookies. Maakt inloggen mogelijk door een gebruikers sessie aan te maken, en de optie om die te manipuleren en te verwijderen.
+* Dotenv: Voegt de mogelijk toe om project variabelen in een apart bestand te zetten. Is handig voor de veiligheid en is een best practise wanneer je bijvoorbeeld database variabelen wilt opslaan.
 
 ### Process
 Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat met Mongoose robuustere en consistentere code kan worden geschreven. Mongoose kan in het begin van het project voor meer uitdagingen zorgen, maar eenmaal opgezet zorgt dit voor een snellere workflow.
