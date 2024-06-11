@@ -44,7 +44,7 @@ Deze week is er gewerkt om een database op te zetten en deze te verbinden met on
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/18389992-59ef-4216-910f-a7c9597c96ff" alt="File Structure" height="300px"><br>
 
-Later in de week is een simpele database model opgezet om CRUD, sessie en encryptie functionaliteiten te testen. Aan het einde van de week is het gelukt om alle eerder genoemde functionaliteiten toe te voegen.
+Later in de week hebben wij een opzet gemaakt voor ons database model. Het mooie aan MongoDB is dat wij onze schema's makkelijk kunnen aanpassen in ons project zonder de database helemaal opnieuw te moeten maken zoals met SQL. sessie en encryptie functionaliteiten te testen. Aan het einde van de week is het gelukt om alle eerder genoemde functionaliteiten toe te voegen.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/0f55d62e-51d0-4a1d-8002-beb43e43cc3e" alt="File Structure" height="600px">
 
