@@ -3,10 +3,10 @@
 ## Week 3
 ### Product
 Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb documentatie doorgelezen over Node en verschillende NPM packages. Uit mijn onderzoek heb de volgende bevindingen gedaan:
-* Node.js: Een "package manager", en is het skelet van het project.
+* Node.js: Een "package manager", en is het skelet van het project. Alle verschillende NPM packages die wij gaan gebruiken deze weken worden door Node bijgehouden.
 * Express: Voegt backend functionaliteiten toe, zoals localhost, url encoding en routing. Express is ook een dependency voor andere packages zoals Express-sessions.
 * EJS: Voegt de EJS taal en views toe. EJS is een taal boven de frontend HTML wat backend communicatie en het bouwen van lijsten makkelijker maakt. Bestanden krijgen nu de naam titel.ejs in plaats van titel.html. Er is ook een Visual Studio Code plugin om programmeren in EJS makkelijker te maken.
-* Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code.
+* Nodemon: Versnelt de development workflow door het project automatisch opnieuw op te starten na aanpassingen in de code. Nodemon, vergeleken met de eerder genoemde packages, is alleen bedoeld tijdens development. Nodemon moet niet actief zijn als het project daadwerkelijk is gedeployed.
 
 Ik heb onderzoek gedaan naar de beste manieren hoe je een Node project kan opzetten en indelen. Door mijn eerdere werk ervaring met Laravel en Symphony had ik al basis kennis van de werking van package managers en server side programming. Ik heb me verdiept in de file structure van Node en hoe ik de best practices zou kunnen volgen tijdens dit project.
 
