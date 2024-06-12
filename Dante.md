@@ -170,7 +170,12 @@ Om de VPS te testen heb ik een Node-project geïnstalleerd en alles werkt via lo
 In de toekomst wil ik certificaten toevoegen en een domein koppelen aan de VPS. Maar voor nu en voor de scope van dit project zie ik mijn werk als voldoende.
 
 ## Process
-Deze week heb ik voornamelijk de frontenders geholpen met alle backend functionaliteiten correct programmeren. Ook moesten wij alle routes aanmaken voor de verschillende pagina's, zoals de foryou page, settings, profile, register en de login en logout routes en fucntionaliteiten.
+Deze week heb ik voornamelijk geholpen bij het correct programmeren van alle backend functionaliteiten.De frontenders zijn bezig geweest met alle views programmeren, en wij hebben gewerkt aan het aanmaken van routes voor die verschillende pagina's, waaronder de "foryou" pagina, instellingen, profiel, registratie en de inlog- en uitlogroutes.
+1. Backend functionaliteiten:
+   * Met de informatie van de frontenders heb ik nieuwe routes en controller functies aangemaakt voor de verschillende views.
+   * De nieuwe controller aanpassingen zijn voornamelijk CRUD updates en bug fixes.
+   * Route aanpassingen zijn gemaakt om verschillende pagina's alleen toegankelijk te maken wanneer een gebruiker is ingelogd.
+
 ## Feedbackvragen
 ## Hulpvragen
 ## Bronnen
