@@ -127,6 +127,7 @@ Dit zijn de resultaten ervan:
 
 #### Soort band
 Je kan jezelf opgeven als band of als single artiest. Op basis van deze keuze ligt het eraan of je dan 1 naam hoeft in te voeren of de hele band.
+
 ![Frame_sort](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/1996535c-411b-4746-84f0-f878df0cab41)
 
 #### Naam
