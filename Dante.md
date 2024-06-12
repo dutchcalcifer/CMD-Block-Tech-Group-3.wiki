@@ -113,9 +113,11 @@ Database connectie
 
 # Week 5
 ## Product
-Deze week heb ik onderzoek gedaan naar de Multer package. Multer maakt het mogelijk om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project bied Multer alle functionaliteiten die wij nodig hebben, maar in de toekomst kan Multer gecombineerd worden met packages die file storage op externe databases toestaat.
+Deze week heb ik onderzoek gedaan naar de Multer package. Multer biedt de mogelijkheid om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project voorziet Multer in alle functionaliteiten die we nodig hebben. Echter, in de toekomst biedt Multer ook de flexibiliteit om te worden gecombineerd met packages die file storage op externe databases mogelijk maakt.
 
-Multer kan je instellen om alle data op te slaan in je project path. Dit is voor de scale van dit project voldoende maar ik wilde toch mogelijkheden onderzoeken om bestanden op een externe database op te slaan. De voordelen van data extern opslaan is een verbetering in de security van user files, back-up's en de mogelijkheid om alle data makkelijk overal op te halen om vervolgens te laten op de website.
+Multer is een veelgebruikte package in Node project voor het verwerken van bestanden, zoals afbeeldingen en video's, die worden geüpload via formulieren op webpagina's. Het stelt ons in staat om deze bestanden te ontvangen, te verwerken en op te slaan op onze server. De beste manier om data op te slaan voor het scope van dit project is om de bestanden zelf op een aparte folder in ons project op te slaan, en om de titel van dat bestand op te slaan in onze MongoDB database.
+
+Deze week wilde ik ook onderzoek doen om ons Node project extern te hosten en die vervolgens te koppelen aan een eigen domein. Ik heb een paar websites gevonden, zoals Vercel, Render of Cyclic die hosting opties bied. Het is mij ook gellukt om ons project via Render te laten werken op mijn domein. Echter kwam ik snel een probleem tegen. Aangezien wij al onze Multer media opslaan in ons project zelf is het voor Render niet mogelijk om fotos en media op te slaan zonder een eigen opslag plek te hebben. Render bied een persistent storage drive aan, maar die start op 7 euro voor 250gb, wat buiten de scope van dit project valt. In de komende weken wil ik verder kijken voor betere opties om ons project te hosten.
 
 ## Process
 Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdate met een tijdelijke nieuwe field om de naam van de foto op te slaan. Vervolgens is een uploads folder aangemaakt in de public directory.
