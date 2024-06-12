@@ -117,7 +117,11 @@ Deze week heb ik onderzoek gedaan naar de Multer package. Multer biedt de mogeli
 
 Multer is een veelgebruikte package in Node project voor het verwerken van bestanden, zoals afbeeldingen en video's, die worden geüpload via formulieren op webpagina's. Het stelt ons in staat om deze bestanden te ontvangen, te verwerken en op te slaan op onze server. De beste manier om data op te slaan voor het scope van dit project is om de bestanden zelf op een aparte folder in ons project op te slaan, en om de titel van dat bestand op te slaan in onze MongoDB database.
 
-Deze week wilde ik ook onderzoek doen om ons Node project extern te hosten en die vervolgens te koppelen aan een eigen domein. Ik heb een paar websites gevonden, zoals Vercel, Render of Cyclic die hosting opties bied. Het is mij ook gellukt om ons project via Render te laten werken op mijn domein. Echter kwam ik snel een probleem tegen. Aangezien wij al onze Multer media opslaan in ons project zelf is het voor Render niet mogelijk om fotos en media op te slaan zonder een eigen opslag plek te hebben. Render bied een persistent storage drive aan, maar die start op 7 euro voor 250gb, wat buiten de scope van dit project valt. In de komende weken wil ik verder kijken voor betere opties om ons project te hosten.
+Deze week heb ik ook onderzoek gedaan naar het extern hosten van ons Node project en die vervolgens te koppelen aan een eigen domein. Ik heb verschillende websites gevonden die hostingopties bieden, zoals Vercel, Render en Cyclic. Het is me gelukt om ons project via Render te laten werken op mijn eigen domein.
+
+Echter, al snel stuitte ik op een probleem. Aangezien we al onze Multer media opslaan in ons project zelf, is het voor Render niet mogelijk om foto's en media op te slaan zonder eigen opslag te hebben. Render biedt wel een persistent storage drive aan, maar deze begint bij 7 euro voor 250 GB, wat buiten de scope van dit project valt.
+
+In de komende weken wil ik verder onderzoek doen naar hosting van Node projecten.
 
 ## Process
 Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdate met een tijdelijke nieuwe field om de naam van de foto op te slaan. Vervolgens is een uploads folder aangemaakt in de public directory.
