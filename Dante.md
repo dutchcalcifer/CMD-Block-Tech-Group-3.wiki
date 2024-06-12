@@ -176,9 +176,16 @@ Deze week heb ik voornamelijk geholpen bij het correct programmeren van alle bac
    * De nieuwe controller aanpassingen zijn voornamelijk CRUD updates en bug fixes.
    * Route aanpassingen zijn gemaakt om verschillende pagina's alleen toegankelijk te maken wanneer een gebruiker is ingelogd.
 
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fe277155-4c2b-40f4-9daa-a7c8a3fd7c13" alt="File Structure" height="400px"><br>
+
 ## Feedbackvragen
+1. Geen
+
 ## Hulpvragen
+1. Geen
+
 ## Bronnen
+1. Geen
 
 # Week 7
 ## Product
