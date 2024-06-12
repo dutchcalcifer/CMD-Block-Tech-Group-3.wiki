@@ -137,9 +137,15 @@ Deze week hebben we gewerkt aan de integratie van Multer in ons project. Hier vo
 
 Aan het einde van de week zijn we erin geslaagd om media succesvol op te slaan en weer te geven in onze applicatie.
 
+Multer middleware
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/7ca51acd-51ff-4590-95ae-29edb19166d7" alt="File Structure" height="500px"><br>
+
 ## Feedbackvragen
+1. Geen
 
 ## Hulpvragen
+1. Geen
 
 ## Bronnen
 * [Multer] (https://www.npmjs.com/package/multer)
