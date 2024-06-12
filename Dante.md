@@ -26,6 +26,12 @@ De stappen die we hebben ondernomen zijn als volgt:
 2. Configureren van GitHub:
    * We hebben een .gitignore bestand aangemaakt om te voorkomen dat ongewenste mappen, zoals node_modules, worden gecommit.
    * GitHub biedt templates voor verschillende frameworks en package managers, inclusief Node.js, wat ons heeft geholpen bij het snel opzetten van de repository.
+3. Opzetten van een lokale server:
+   * Aan het einde van de week is het gelukt om een simpele localhost op te zetten.
+   * We hebben de server getest door een simpele route toe te voegen en deze succesvol in de browser te bekijken.
+4. Versiebeheer met Git:
+   * We hebben succesvol onze eerste aanpassingen gecommit naar GitHub.
+   * We hebben een development branch aangemaakt om aanpassingen beter bij te houden.
 
 ## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
