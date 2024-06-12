@@ -58,12 +58,12 @@ Localhost test
 
 # Week 4
 ## Product
-Om mijn eigen kennis van Node te verbeteren heb ik een eigen project opgezet waar ik paralel probeer mee te werken tijdens dit project. Als functionaliteiten worden verdeeld door het team probeer ik die ook zelf te leren in mijn eigen project. Hiermee leer ik zelf extra functionaliteiten en kan ik mijn teamleden helpen als hun met problemen zitten.
+Om mijn kennis van Node.js te verbeteren, heb ik een eigen project opgezet dat parallel loopt met ons teamproject. Hierdoor kan ik zelf de verschillende functionaliteiten leren en toe passen terwijl ze door het team worden verdeeld. Hierdoor kan ik niet alleen mijn eigen vaardigheden uitbreiden, maar ook mijn teamleden beter ondersteunen wanneer zij tegen problemen aanlopen.
 
-Verder heb ik mij deze week verder verdiept in de verschillende NPM packages waarmee wij gaan werken tijdens dit project. Over de volgende packages heb ik onderzoek naar gedaan:
-* ESLint: Helpt met error detectie in de JavaScript code.
-* Mongoose: Een geavanceerdere versie van de MongoDB package om CRUD functionaliteiten uit te voeren.
-* Bcrypt: Wachtwoord encrypter om gebruikers data zo veilig mogelijk op te slaan en te verwerken. Bcrypt maakt gebruik van hashing en salting.
+Deze week heb ik me verder verdiept in de verschillende NPM packages waarmee we tijdens dit project gaan werken. Ik heb onderzoek gedaan naar de volgende packages en hun functionaliteiten:
+* ESLint: ESLint helpt bij het detecteren van fouten in JavaScript-code en zorgt ervoor dat de code consistent en volgens de best practices wordt geschreven. Het voorkomt veelvoorkomende programmeerfouten en verbetert de leesbaarheid van de code.
+* Mongoose: Mongoose is een geavanceerdere versie van de MongoDB NPM package en biedt een eenvoudigere functies voor het uitvoeren van CRUD (Create, Read, Update, Delete). Het ondersteunt schema-gebaseerde datavalidatie en modeldefinities, wat helpt bij het structureren van de applicatie.
+* Bcrypt: Bcrypt is een wachtwoord encryptie package die gebruikersdata zo veilig mogelijk opslaat en verwerkt. Het maakt gebruik van hashing en salting om wachtwoorden te beveiligen, waardoor ze moeilijker te kraken zijn. Dit is essentieel voor gebruikers veiligheid.
 * Express-session: Voegt sessie functionaliteiten toe in de form van cookies. Maakt inloggen mogelijk door een gebruikers sessie aan te maken, en de optie om die te manipuleren en te verwijderen.
 * Dotenv: Voegt de mogelijk toe om project variabelen in een apart bestand te zetten. Is handig voor de veiligheid en is een best practise wanneer je bijvoorbeeld database variabelen wilt opslaan.
 
