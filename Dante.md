@@ -17,15 +17,13 @@ Net als Symfony en Laravel, heeft Node.js een best practice file structure. Het 
 Met deze opzet kun je de code beter structureren en onderhoudsvriendelijker maken.
 
 ## Process
-Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en kan dit de workflow verbeteren.
+Tijdens het opzetten van Node.js en de GitHub repository hebben we als groep besloten om best practices qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten, zoals controllers, models, routers en middleware, wordt het project overzichtelijker en kan dit de workflow verbeteren.
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629" alt="File Structure" height="400px"><br>
-
-Ook is een .gitignore aangemaakt om commit issues in de toekomst te voorkomen. GitHub heeft van zichzelf templates voor verschillende frameworks en package managers, inclusief Node.
-
-Aan het einde van de week is het gelukt een simpele localhost op te zetten en om succesvol aanpassingen te committen naar GitHub.
-
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" height="150px">
+De stappen die we hebben ondernomen zijn als volgt:
+1. Structureren van de projectmap:
+   * We hebben aparte mappen aangemaakt voor controllers, models, routers en middleware.
+   * Deze structuur zorgt ervoor dat de verantwoordelijkheden duidelijk gescheiden zijn en de code beter onderhoudbaar is.
+2. * 
 
 ## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
