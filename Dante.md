@@ -94,7 +94,7 @@ Gedeelte van de user model
 
 Database connectie
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/90281e6a-2bf1-472f-b57b-114d743728a2" alt="database connection" height="700px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/90281e6a-2bf1-472f-b57b-114d743728a2" alt="database connection" height="300px"><br>
 
 ## Feedbackvragen
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
