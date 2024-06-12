@@ -195,14 +195,32 @@ Update gebruiker functie
 
 # Week 7
 ## Product
+Deze week heb ik vooramelijk onderzoek
+
 ## Process
+Deze week zijn grote delen van de applicatie afgemaakt en gingen wij als team overleggen hoe wij het project willen afronden. Paar functionaliteiten zoals de email verificatie en de wachtwoord reset kunnen wij niet meer inbouwen in onze applicatie. Maar Laurens is wel bezig geweest deze functionaliteiten testen en proberen in te bouwen. Ook zijn er aanpassingen gemaakt aan de routing en controllers qua Multer file verwerking. Paar weken geleden toen de backend werd geprogrammeerd voor de Multer files is niet goed nagedacht hoe een gebruiker makkelijk nieuwe files kan toevoegen en verwijderen. Dit heeft er tot geleid dat er een nieuwe controller fucntie moest komen voor het uploaden en verwijderen van files.
+
 ## Feedbackvragen
+
+
 ## Hulpvragen
+1. Geen
+
 ## Bronnen
+1. Geen
 
 # Week 8
 ## Product
+
+
 ## Process
+
+
 ## Feedbackvragen
+
+
 ## Hulpvragen
+1. Geen
+
 ## Bronnen
+1. Geen
