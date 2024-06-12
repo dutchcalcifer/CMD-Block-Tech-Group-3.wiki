@@ -198,10 +198,48 @@ Deze week hebben Ziggy en ik vooral apart gewerkt aan onze HTML en CSS. We hebbe
 
 ## Proces
 ### HTML
+Gezamelijk hebben de partials aangemaakt voor de verschillende pagina's in registratie. Ik mijn helft vanaf genres en Ziggy vanaf inloggen. Voor de registratie pagina zelf hoefte er niet veel te gebeuren. Dante had deze al opgezet, wij hoeften alleen de juiste code van de partials erin te zetten en de 'previous', 'next' en submit button in te doen. 
+Registratie is de form en voor de partials hoeften wij alleen wat losse HTML toe te voegen. Er werd gebruik gemaakt van labels en input, zodat de gebruiker de informatie vervolgens in kan voeren. Daarbij moest gelet worden op de juiste 'name' zoals het in de database staan, anders gaat het niet werken. Voor de beschrijving was er al meteen een maximum gesteld aan woorden dat getypt mag worden. Dat heeft te maken met de design dat Ziggy en ik hebben opgesteld en anders zou het verschillende elementen verschuiven.
+
+Registreer pagina
+
+![registration-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/d0b5714c-f929-4708-a231-ff32b3360cb2)
+ter)
+
+Beschrijving toevoegen
+
+![addDescription-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/881fd9f6-d9c3-46dc-a9a1-13e2bc7cc42c)
+
+Video toevoegen
+
+![addVideo-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/5281fdab-ffca-4fba-9149-1a65f02f2ccd)
+
+Genre toevoegen
+
+![addGenre-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/5f472b2c-d2fe-4585-978b-d66a5a524604)
+
 
 ### CSS
+Voor nu wilden wij ons eerst focussen op de techniek en minder op de vormgeving meteen. Als de content en de knoppen eerst goed staan en het werkt, dan zijn wij al heel ver. Wat ik wel meteen had gedaan alvast als voorbereiding is het maken van de root. Kijken welke kleuren wij gaan gebruiken voor de knoppen en tekstvelden, het font erin zetten en de bijbehorende schaduw. Het is belangrijk voor mij dat de css netjes is en dat er geen duplicate code is, anders wordt het zo rommelig.
+
+Root
+
+![root-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/b9d4a18d-fd90-48b6-8291-48b124a42132)
+
+Nette CSS
+
+![nettecss-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/84e9899a-dfc4-4299-a2f6-ea39e08e0add)
 
 ### Javascript
+Voor nu was ik mij aan het focussen dat de partials gerouleerd worden als je op de 'next' en 'previous' knoppen klikt. Als er op "next" wordt geklikt, kijkt de code eerst even of alle velden ingevuld zijn. Zo ja, dan wordt de volgende stap getoond. Als er op "previous" wordt geklikt, dan krijg je de vorige pagina te zien. Hierdoor wordt steeds één stap tegelijk getoond en worden de verplichte velden gecontroleerd voordat de gebruiker verder kan.
+
+![registerKnoppen-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/961e65b8-5496-4708-a746-0f67c28ac177)
+
+![registerKnoppen-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/57eb2b98-2041-4d8b-9bde-9c008f5c2f20)
+
+![registerKnoppen-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/624f67db-379f-4fbf-ae97-c7882b727aed)
+
+![registerKnoppen-4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/1f1316cb-e43b-43b3-9f41-93dbb9f305e5)
 
 ## Bronnen
 Geen
