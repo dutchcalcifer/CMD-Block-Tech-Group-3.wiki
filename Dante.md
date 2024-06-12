@@ -24,7 +24,8 @@ De stappen die we hebben ondernomen zijn als volgt:
    * We hebben aparte mappen aangemaakt voor controllers, models, routers en middleware.
    * Deze structuur zorgt ervoor dat de verantwoordelijkheden duidelijk gescheiden zijn en de code beter onderhoudbaar is.
 2. Configureren van GitHub:
-   * We hebben een .gitignore bestand aangemaakt om te voorkomen dat ongewenste bestanden, zoals node_modules, worden gecommit.
+   * We hebben een .gitignore bestand aangemaakt om te voorkomen dat ongewenste mappen, zoals node_modules, worden gecommit.
+   * GitHub biedt templates voor verschillende frameworks en package managers, inclusief Node.js, wat ons heeft geholpen bij het snel opzetten van de repository.
 
 ## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
