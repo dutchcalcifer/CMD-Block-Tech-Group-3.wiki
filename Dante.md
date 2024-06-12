@@ -33,6 +33,10 @@ De stappen die we hebben ondernomen zijn als volgt:
    * We hebben succesvol onze eerste aanpassingen gecommit naar GitHub.
    * We hebben een development branch aangemaakt om aanpassingen beter bij te houden.
 
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/a531274e-b456-4965-b539-60dd5e49457a" alt="File Structure" height="500px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/c4f4c0c0-90ea-46de-a4aa-e0af25a71092" alt="File Structure" height="500px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/9965a322-2b83-4d02-a2d9-8b96078c797f" alt="File Structure" height="500px">
+
 ## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
