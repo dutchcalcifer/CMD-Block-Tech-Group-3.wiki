@@ -1,7 +1,5 @@
-# Verslag per week
-
-## Week 3
-### Product
+# Week 3
+## Product
 Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb documentatie doorgelezen over Node en verschillende NPM packages. Uit mijn onderzoek heb de volgende bevindingen gedaan:
 * Node.js: Een "package manager", en is het skelet van het project. Alle verschillende NPM packages die wij gaan gebruiken deze weken worden door Node bijgehouden.
 * Express: Voegt backend functionaliteiten toe, zoals localhost, url encoding en routing. Express is ook een dependency voor andere packages zoals Express-sessions.
@@ -10,7 +8,7 @@ Deze week heb ik mij gericht op de werking van Node.js en NPM packages. Ik heb d
 
 Ik heb onderzoek gedaan naar de beste manieren hoe je een Node project kan opzetten en indelen. Door mijn eerdere werk ervaring met Laravel en Symphony had ik al basis kennis van de werking van package managers en server side programming. Ik heb me verdiept in de file structure van Node en hoe ik de best practices zou kunnen volgen tijdens dit project. Node, net zoals Symphony en Laravel, heeft een best practice file structure. Alleen bij Node word deze file structure niet automatisch ingedeeld, de developer moet zelf alle bestanden aanmaken en instellen. In Node kan je functies zoals database connecties, routing, controllers en middleware splitsen. In het routing bestand komen alleen de routes van de frontend naar de controller functies of ejs bestanden. In de router word geen data verwerkt, maar word wel doorgestuurd. Het controller bestand bevat alle functies zoals CRUD (Create, Read, Update, Delete). Middleware bestanden bevatten code die tussen de frontend en de backend zit. Een voorbeeld van een middleware functie is het parsen van de frontend from data om die vervolgens makkelijk te kunnen verwerken in de backend.
 
-### Process
+## Process
 Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en kan dit de workflow verbeteren.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/215b8ab5-bb8f-4b3e-9122-dbc31c554629" alt="File Structure" height="400px"><br>
@@ -21,15 +19,15 @@ Aan het einde van de week is het gelukt een simpele localhost op te zetten en om
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fb188018-4e37-46bf-80fb-385ec99006da" alt="app.js" height="150px">
 
-### Bronnen
+## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
 * [Node.JS Docs](https://nodejs.org/docs/latest/api/)
 * [Express](https://expressjs.com/)
 * [EJS](https://ejs.co/)
 * [Nodemon](https://nodemon.io/)
 
-## Week 4
-### Product
+# Week 4
+## Product
 Om mijn eigen kennis van Node te verbeteren heb ik een eigen project opgezet waar ik paralel probeer mee te werken tijdens dit project. Als functionaliteiten worden verdeeld door het team probeer ik die ook zelf te leren in mijn eigen project. Hiermee leer ik zelf extra functionaliteiten en kan ik mijn teamleden helpen als hun met problemen zitten.
 
 Verder heb ik mij deze week verder verdiept in de verschillende NPM packages waarmee wij gaan werken tijdens dit project. Over de volgende packages heb ik onderzoek naar gedaan:
@@ -39,7 +37,7 @@ Verder heb ik mij deze week verder verdiept in de verschillende NPM packages waa
 * Express-session: Voegt sessie functionaliteiten toe in de form van cookies. Maakt inloggen mogelijk door een gebruikers sessie aan te maken, en de optie om die te manipuleren en te verwijderen.
 * Dotenv: Voegt de mogelijk toe om project variabelen in een apart bestand te zetten. Is handig voor de veiligheid en is een best practise wanneer je bijvoorbeeld database variabelen wilt opslaan.
 
-### Process
+## Process
 Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat ik eerder in de week oefeningen heb gekeken en gemaakt over Mongoose. Deze ervaring heb ik vervolgens kunnen toepassen in ons project. Ook heb ik gelezen dat Mongoose robuustere functies heeft qua CRUD functionaliteiten en mijn team vond het niet erg om met deze moeilijkere package te werken.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/18389992-59ef-4216-910f-a7c9597c96ff" alt="File Structure" height="300px"><br>
@@ -49,7 +47,7 @@ Later in de week hebben wij een opzet gemaakt voor ons database model. Het mooie
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/0f55d62e-51d0-4a1d-8002-beb43e43cc3e" alt="File Structure" height="800px">
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/b7ede9fc-f756-4bf4-af58-6aed59def5f6" alt="File Structure" height="800px"><br>
 
-### Feedbackvragen
+## Feedbackvragen
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
 
 ### Hulpvragen
