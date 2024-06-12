@@ -68,9 +68,13 @@ Deze week heb ik me verder verdiept in de verschillende NPM packages waarmee we 
 * Dotenv: Dotenv biedt de mogelijkheid om projectvariabelen in een apart bestand (.env) op te slaan. Dit verbetert de veiligheid door gevoelige informatie, zoals database variabelen, buiten de source code te houden. Het wordt beschouwd als een best practice voor het beheren van configuratiegegevens.
 
 ## Process
-Deze week is er gewerkt om een database op te zetten en deze te verbinden met ons project. Onze database variabelen hebben wij opgeslagen in onze .env. Tegelijk is er onderzoek gedaan naar de verschillende CRUD functionaliteiten. Uiteindelijk is besloten om Mongoose over de MongoDB te gebruiken. Deze keuze is gemaakt doordat ik eerder in de week oefeningen heb gekeken en gemaakt over Mongoose. Deze ervaring heb ik vervolgens kunnen toepassen in ons project. Ook heb ik gelezen dat Mongoose robuustere functies heeft qua CRUD functionaliteiten en mijn team vond het niet erg om met deze moeilijkere package te werken.
-
-Later in de week hebben wij een opzet gemaakt voor ons database model. Het mooie aan MongoDB is dat wij onze schema's makkelijk kunnen aanpassen in ons project zonder de database helemaal opnieuw te moeten maken zoals met SQL. Uiteindelijk is het mij gelukt om simpele CRUD functionaliteiten toe te voegen aan het project. Wij hebben hiervoor simpele form's gemaakt. Later in het project worden deze forms vervangen door de uiteindelijke designs gemaakt door de frontenders.
+Deze week hebben we gewerkt aan het opzetten van een database en deze te verbinden met ons project. Hieronder volgen de stappen die we hebben genomen:
+1: Database-configuratie:
+   * We hebben onze databasevariabelen opgeslagen in ons .env bestand om de veiligheid te verbeteren en om de best practices te volgen.
+2: Onderzoek naar CRUD-functionaliteiten:
+   * Tegelijkertijd hebben we onderzoek gedaan naar de verschillende CRUD-functionaliteiten die we nodig hebben voor ons project.
+   * Na het bekijken en maken van oefeningen over Mongoose hebben we besloten om Mongoose boven MongoDB te verkiezen voor onze database-interacties.
+   * De keuze voor Mongoose werd gemaakt op basis van de robuustere CRUD-functionaliteiten die het biedt, en de ervaring die ik eerder in de week heb opgedaan met oefeningen over Mongoose.
 
 ## Feedbackvragen
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
