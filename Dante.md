@@ -33,10 +33,21 @@ De stappen die we hebben ondernomen zijn als volgt:
    * We hebben succesvol onze eerste aanpassingen gecommit naar GitHub.
    * We hebben een development branch aangemaakt om aanpassingen beter bij te houden.
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/a531274e-b456-4965-b539-60dd5e49457a" alt="File Structure" height="500px">
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/c4f4c0c0-90ea-46de-a4aa-e0af25a71092" alt="File Structure" height="700px">
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/9965a322-2b83-4d02-a2d9-8b96078c797f" alt="File Structure" height="500px">
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/b819eed3-3381-457c-a1b2-47782f5d321b" alt="File Structure" height="300px">
+File structure
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/a531274e-b456-4965-b539-60dd5e49457a" alt="File Structure" height="500px"><br>
+
+Klein stukje van de .gitignore
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/c4f4c0c0-90ea-46de-a4aa-e0af25a71092" alt="File Structure" height="700px"><br>
+
+De eerste paar commits
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/9965a322-2b83-4d02-a2d9-8b96078c797f" alt="File Structure" height="600px"><br>
+
+Localhost test
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/b819eed3-3381-457c-a1b2-47782f5d321b" alt="File Structure" height="200px">
 
 ## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
