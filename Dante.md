@@ -23,7 +23,8 @@ De stappen die we hebben ondernomen zijn als volgt:
 1. Structureren van de projectmap:
    * We hebben aparte mappen aangemaakt voor controllers, models, routers en middleware.
    * Deze structuur zorgt ervoor dat de verantwoordelijkheden duidelijk gescheiden zijn en de code beter onderhoudbaar is.
-2. * 
+2. Configureren van GitHub:
+   * We hebben een .gitignore bestand aangemaakt om te voorkomen dat ongewenste bestanden, zoals node_modules, worden gecommit.
 
 ## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
