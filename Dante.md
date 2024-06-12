@@ -176,7 +176,13 @@ Deze week heb ik voornamelijk geholpen bij het correct programmeren van alle bac
    * De nieuwe controller aanpassingen zijn voornamelijk CRUD updates en bug fixes.
    * Route aanpassingen zijn gemaakt om verschillende pagina's alleen toegankelijk te maken wanneer een gebruiker is ingelogd.
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/fe277155-4c2b-40f4-9daa-a7c8a3fd7c13" alt="File Structure" height="400px"><br>
+Gedeelte van de routes
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/08974363-82ec-40c6-b1ce-9209ec2a9694" alt="File Structure" height="700px"><br>
+
+Update gebruiker functie
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/6a551803-1bf2-4c49-ac7b-12c59e43a49d" alt="File Structure" height="700px"><br>
 
 ## Feedbackvragen
 1. Geen
