@@ -139,12 +139,12 @@ Aan het einde van de week zijn we erin geslaagd om media succesvol op te slaan e
 
 Multer middleware
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/7ca51acd-51ff-4590-95ae-29edb19166d7" alt="File Structure" height="300px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/7ca51acd-51ff-4590-95ae-29edb19166d7" alt="File Structure" height="400px"><br>
 
 Aanpassingen in user schema/model
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/1cbe381a-3ddd-4895-b6d5-22895054760f" alt="File Structure" height="300px">
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cfea8c45-dafa-4197-b158-b64c5fdf8eb8" alt="File Structure" height="300px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/1cbe381a-3ddd-4895-b6d5-22895054760f" alt="File Structure" height="150px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cfea8c45-dafa-4197-b158-b64c5fdf8eb8" alt="File Structure" height="150px">
 
 ## Feedbackvragen
 1. Geen
