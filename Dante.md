@@ -135,6 +135,8 @@ Deze week hebben we gewerkt aan de integratie van Multer in ons project. Hier vo
 4. Aanpassingen aan de CRUD-functionaliteit:
    * We hebben de CRUD-code aangepast om de geüploade media te kunnen verwerken.
 
+Aan het einde van de week zijn we erin geslaagd om media succesvol op te slaan en weer te geven in onze applicatie.
+
 ## Feedbackvragen
 
 ## Hulpvragen
