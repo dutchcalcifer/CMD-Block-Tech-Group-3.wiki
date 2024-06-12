@@ -198,7 +198,16 @@ Update gebruiker functie
 Deze week heb ik vooramelijk onderzoek
 
 ## Process
-Deze week zijn grote delen van de applicatie afgemaakt en gingen wij als team overleggen hoe wij het project willen afronden. Paar functionaliteiten zoals de email verificatie en de wachtwoord reset kunnen wij niet meer inbouwen in onze applicatie. Maar Laurens is wel bezig geweest deze functionaliteiten testen en proberen in te bouwen. Ook zijn er aanpassingen gemaakt aan de routing en controllers qua Multer file verwerking. Paar weken geleden toen de backend werd geprogrammeerd voor de Multer files is niet goed nagedacht hoe een gebruiker makkelijk nieuwe files kan toevoegen en verwijderen. Dit heeft er tot geleid dat er een nieuwe controller fucntie moest komen voor het uploaden en verwijderen van files.
+Deze week hebben we grote delen van de applicatie afgerond en als team besproken hoe we het project willen afsluiten. Hieronder volgt een overzicht van de belangrijkste stappen en aanpassingen die we hebben gedaan:
+1. Overleg over projectafronding:
+   * We hebben als team overlegd hoe we het project willen afronden en welke functionaliteiten we nog kunnen implementeren binnen de resterende tijd.
+2. Email verificatie en wachtwoord reset:
+   * Hoewel we niet voldoende tijd hebben om de functionaliteiten voor email verificatie en wachtwoord reset volledig in de applicatie in te bouwen, probeert Laurens deze functionaliteiten te testen en te integreren in een eigen branch.
+3. Aanpassingen aan routing en controllers:
+   * We hebben wijzigingen aangebracht in de routing en controllers met betrekking tot de verwerking van Multer-bestanden.
+   * Tijdens de eerdere implementatie van de backend voor Multer-bestanden werd niet goed nagedacht over hoe gebruikers eenvoudig nieuwe bestanden kunnen toevoegen en verwijderen. Hierdoor heb ik deze week nieuwe routes en controller functies aangemaakt en geprogrammeerd.
+4. Ondersteuning van frontenders:
+   * Ik heb de frontenders geholpen met het correct programmeren van de verschillende formulieren in de applicatie.
 
 ## Feedbackvragen
 
