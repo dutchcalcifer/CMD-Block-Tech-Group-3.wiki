@@ -101,16 +101,18 @@ Het ligt vooral bij de groep tot hoever de Front-enders en Back-enders code schr
 
 # Week 5
 ## Product
-Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze opdrachten te werken. Ik een opzet van een styleboard gemaakt vanuit onze eigen styleboards uit week 3. Ziggy had toen meteen wat schetsen in HiFi gemaakt, hebben we daar wat inspiratie uitgehaald om vervolgens de rest van registreren in HiFi te zetten. We hebben de lay-out van registratie en al haar pagina's gemaakt, knoppen en bepaalde states van de pagina's, zoals: Error state, Empty state, 404 en Loading state. 
+Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze opdrachten te werken. Ik een opzet van een styleboard gemaakt vanuit onze eigen styleboards uit week 3 en heb ik daarbij een logo gemaakt. Ziggy had toen meteen wat schetsen in HiFi gemaakt, hebben we daar wat inspiratie uitgehaald om vervolgens de rest van registreren in HiFi te zetten. We hebben de lay-out van registratie en al haar pagina's gemaakt, knoppen en bepaalde states van de pagina's, zoals: Error state, Empty state, 404 en Loading state. 
 
 ## Proces
 ### Opzet styleboard
 Ik heb gekeken naar onze styleboards en het onderzoek om een eerste opzet te maken. Paars was dus wel onze hoofdkleur, zocht ik iconen met een frisse style, deed ik onderzoek naar typografie en knoppen en wilde ik illustraties toevoegen. Tijdens mijn onderzoek naar de typografie en knoppen, heb ik gekeken naar hoe groot deze moeten zijn op een telefoonscherm. Daar wilde ik wel rekening mee houden.
+Voor het logo wilde ik een duidelijk beeld van waar Band buddy voor staat: muziek maken. En van muziek komen bepaalde golven, dus wilde ik een logo maken met beeld. Alleen wat tekst vond ik zelf niet duidelijk en krachtig genoeg. Dus voegde ik wat speelde muziek golven toe aan het logo.
 
 ![Styleboard1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/10a7018d-ade8-4795-9e89-cca0c83c9f69)
 
 ### Registratie
 Vorige week had ik al wat schetsen gemaakt voor de registratie pagina's en deze week hebben we ze gerealiseerd. Hierbij heb ik erg gelet op One primary action per page en heb ik gebruik gemaakt van iconen. Dat is toch makkelijker lezen en het geeft de gebruiker overzicht over de stappen.
+Bij Ziggy zag ik al hoe hij de invulvelden had gemaakt en ik wist niet helemaal of dat wel duidelijk genoeg vond. Ik had al een keer eerder iets gelezen over dat soort velden dus ging ik weer opzoek. Ik vond [deze](https://blog.prototypr.io/text-field-redesign-d3f15c00daec) link en paste een kleur toe aan de invoervelden. Om er toch voor te zorgen dat de gebruiker goed begrijpt dat ze interactief zijn zonder Ziggy's ontwerp volledig te veranderen, want het design vond ik er goed uitzien.  
 
 ![Amber hifi](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/723d1958-8794-4b78-83fd-6e5c19c778d7)
 
@@ -153,10 +155,12 @@ Je kan jezelf opgeven als band of als single artiest. Op basis van deze keuze li
 
 #### Profiel
 Deze staat niet in de schetsen, maar dit ik heb gestyled toen ik in call was met Ziggy. Toen waren we al deze versies aan het maken/verbeteren. Alle informatie moest van het registreren komen en dat heb ik op deze manier gedaan:
+
 ![Frame_ProfilePage](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c5a51b79-4d7d-45d0-87e5-7488de94c5d7)
 
 #### Settings
 Ook deze staat niet in de schetsen en heb ik samen met Ziggy gestyled. We dachten na over wat belangrijk is om aan te passen en wilden een darkmode erbij maken.
+
 ![Frame_settings](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/9242a19e-b3d6-401a-90e4-7bfd59c77654)
 
 ### Wijzigingen knoppen
@@ -183,6 +187,7 @@ Geen
 * [Alternatief Futura](https://www.naomi-maria.com/5-free-alternatives-for-futura-on-google-fonts/) 
 * [Knop groottes](https://uxmovement.com/mobile/optimal-size-and-spacing-for-mobile-buttons/)
 * [Iconen grootes](https://blog.icons8.com/articles/choosing-the-right-size-and-format-for-icons/)
+* [Beste invoervelden](https://blog.prototypr.io/text-field-redesign-d3f15c00daec)
 * [Logo inspiratie](https://www.vecteezy.com/vector-art/10569566-creative-music-logo-for-modern-business-company-brand-logo-design-vector-illustration)
 * [Logo templates](https://www.canva.com/logos/templates/music/)
 
