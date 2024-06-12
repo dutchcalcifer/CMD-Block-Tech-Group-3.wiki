@@ -124,9 +124,16 @@ Echter, al snel stuitte ik op een probleem. Aangezien we al onze Multer media op
 In de komende weken wil ik verder onderzoek doen naar hosting van Node projecten.
 
 ## Process
-Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdate met een tijdelijke nieuwe field om de naam van de foto op te slaan. Vervolgens is een uploads folder aangemaakt in de public directory.
-
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/0331de4a-0f26-48a4-93aa-3cb3d08e8b5d" alt="File Structure" height="300px">
+Deze week hebben we gewerkt aan de integratie van Multer in ons project. Hier volgt een overzicht van de stappen die we hebben genomen:
+1. Aanmaken van een middleware voor bestandsuploads:
+   * We hebben een middleware aangemaakt die een specifieke map in de /public/uploads directory gebruikt als opslag voor alle geüploade media.
+2. Aanpassingen aan het gebruikersschema/model:
+   * We hebben aanpassingen gemaakt aan ons gebruikersschema/model om de bestandsnaam van geüploade media op te slaan, zodat deze kunnen worden gekoppeld aan de bijbehorende gebruikers.
+3. Aanpassingen aan de formulieren:
+   * De frontenders hebben de formulieren aangepast om multipart/form-data toe te staan, wat nodig is voor het uploaden van bestanden.
+   * Dit zorgt ervoor dat de verzonden data in de backend wordt verdeeld over twee variabelen: req.body voor alle string data en req.files voor alle geüploade bestanden.
+4. Aanpassingen aan de CRUD-functionaliteit:
+   * We hebben de CRUD-code aangepast om de geüploade media te kunnen verwerken.
 
 ## Feedbackvragen
 
