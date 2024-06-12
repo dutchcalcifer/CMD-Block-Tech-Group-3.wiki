@@ -101,19 +101,66 @@ Het ligt vooral bij de groep tot hoever de Front-enders en Back-enders code schr
 
 # Week 5
 ## Product
-Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze opdrachten te werken. We hebben de pagina's verder uitgewerkt. De lay-out van registratie en al haar pagina's, wijzigingen in knoppen, uitwerkingen van instellingen en bepaalde states van de pagina's, zoals: Error state, Empty state, 404 en Loading state.
+Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze opdrachten te werken. Ik een opzet van een styleboard gemaakt vanuit onze eigen styleboards uit week 3. Ziggy had toen meteen wat schetsen in HiFi gemaakt, hebben we daar wat inspiratie uitgehaald om vervolgens de rest van registreren in HiFi te zetten. We hebben de lay-out van registratie en al haar pagina's gemaakt, knoppen en bepaalde states van de pagina's, zoals: Error state, Empty state, 404 en Loading state. 
 
 ## Proces
+### Opzet styleboard
+Ik heb gekeken naar onze styleboards en het onderzoek om een eerste opzet te maken. Paars was dus wel onze hoofdkleur, zocht ik iconen met een frisse style, deed ik onderzoek naar typografie en knoppen en wilde ik illustraties toevoegen. Tijdens mijn onderzoek naar de typografie en knoppen, heb ik gekeken naar hoe groot deze moeten zijn op een telefoonscherm. Daar wilde ik wel rekening mee houden.
+
+![Styleboard1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/10a7018d-ade8-4795-9e89-cca0c83c9f69)
+
 ### Registratie
-Vorige week had ik al wat schetsen gemaakt voor de registratie pagina's en deze week hebben we ze gerealiseerd. Ziggy had ook nog wat schetsen en daaruit hebben we nieuwe knoppen gehaald. We hebben bepaalde pagina's ook uit elkaar moeten halen vanwege de principle: One primary action per page om de hiërarchie erin te houden.
-Verder hebben we onze lay-outs samengevoegd, wat verrassend goed en snel ging. Het is ook goed om soms je eigen idee los te laten als dat van een anders net efficiënter werkt.
+Vorige week had ik al wat schetsen gemaakt voor de registratie pagina's en deze week hebben we ze gerealiseerd. Hierbij heb ik erg gelet op One primary action per page en heb ik gebruik gemaakt van iconen. Dat is toch makkelijker lezen en het geeft de gebruiker overzicht over de stappen.
+
+![Amber hifi](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/723d1958-8794-4b78-83fd-6e5c19c778d7)
+
+Ziggy had ook nog wat schetsen en daaruit hebben we nieuwe knoppen gehaald. We hebben bepaalde pagina's ook uit elkaar moeten halen vanwege de principle: One primary action per page om de hiërarchie erin te houden. Verder hebben we onze lay-outs samengevoegd, wat verrassend goed en snel ging. Het is ook goed om soms je eigen idee los te laten als dat van een anders net efficiënter werkt.
+
+![Ziggy hifi](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/297b2b25-e9c1-4814-90e9-1fa8991767fa)
+
+Dit zijn de resultaten ervan:
+
+#### Log in
+![Frame_login](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/da55d6eb-035f-4123-a0a1-f1dd1b08a1c3)
+
+#### Soort band
+Je kan jezelf opgeven als band of als single artiest. Op basis van deze keuze ligt het eraan of je dan 1 naam hoeft in te voeren of de hele band.
+![Frame_sort](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/1996535c-411b-4746-84f0-f878df0cab41)
+
+#### Naam
+![Frame_name](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/8a9bf5e2-95dd-45fe-b686-458cbed548e6)
+
+#### Gender
+![Frame_gender](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bcb314ea-0cb4-4df9-bceb-6d0d33a79a1f)
+
+#### Leeftijd
+![Frame_age](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/958389ed-9708-49cb-b670-a24254714b32)
+
+#### Genre en instrument
+![Frame_genre_instrument](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/4e39a932-2bd6-4d5a-8ae3-68ae9e3b1273)
+
+#### Video toevoegen
+![Frame_content](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/f4e2ac1f-7cb6-4d3f-a715-776580e9801b)
+
+#### Beschrijving
+![Frame_description](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/2019771c-5207-4151-bdbf-5d618b679b94)
+
+#### Locatie
+![Frame_locatie](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ed99906a-6bf3-4283-9375-9ca2a7dba31b)
+
+#### Home pagina
+![Frame_home](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/e3dd85a5-32a6-4941-8f7c-7ce30eb01764)
+
+#### Profiel
+Deze staat niet in de schetsen, maar dit ik heb gestyled toen ik in call was met Ziggy. Toen waren we al deze versies aan het maken/verbeteren. Alle informatie moest van het registreren komen en dat heb ik op deze manier gedaan:
+![Frame_ProfilePage](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c5a51b79-4d7d-45d0-87e5-7488de94c5d7)
+
+#### Settings
+Ook deze staat niet in de schetsen en heb ik samen met Ziggy gestyled. We dachten na over wat belangrijk is om aan te passen en wilden een darkmode erbij maken.
+![Frame_settings](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/9242a19e-b3d6-401a-90e4-7bfd59c77654)
 
 ### Wijzigingen knoppen
 De wijziging aan knoppen hebben we dus vanuit de registratie pagina van Ziggy. Naar onze mening paste de nieuwe keuze knoppen beter bij de huisstijl dan die ik heb gemaakt. We hebben verschillende versies ervan gemaakt, omdat we niet wilden dat het teveel ging lijken op de "Next" knop als deze aangeklikt is.  
-
-### Instellingen
-
-### Pagina states
 
 ### Nieuw styleboard 
 Door de verschillende wijzigingen van deze week hebben we opnieuw naar onze styleboards/moodboards gekeken en de aanpassingen toegepast. Nu hebben we een compleet styleboard met onze elementen en de nieuwe aangepaste elementen:
@@ -122,8 +169,13 @@ Door de verschillende wijzigingen van deze week hebben we opnieuw naar onze styl
 
 ## Feedbackvragen
 * Wat vinden jullie van de volgorde van het registreren? Moeten sommige pagina's gehusseld worden?
-* Wat vinden jullie van de pagina's van instellingen?
 * Kan er nog wat veranderd worden aan de dark-mode?
+
+### Antwoorden
+De volgorde van onze pagina's en de content ervan werden goed opgevangen. Iedereen was tevreden met het resultaat en de registratie stappen waren duidelijk. Ook viel dark-mode in de smaak en hoefde daar zeker niks aan veranderd te worden. 
+
+## Hulpvragen
+Geen
 
 ## Bronnen 
 * [Typografie muziek project](https://typ.io/tags/music)
@@ -145,18 +197,43 @@ Deze week hebben Ziggy en ik vooral apart gewerkt aan onze HTML en CSS. We hebbe
 
 ### Javascript
 
+## Bronnen
+Geen
+
+## Feedbackvragen
+Geen
+
+## Hulpvragen
+Geen
+
 # Week 7
 ## Product
 We hebben hierna nog maar 1 week, dus we hebben flink doorgewerkt. Ik ben bezig geweest met het maken van de profiel en settings pagina. Het lukt om de informatie uit de registratie te halen en deze ook te updaten. De settings gebruiken werkt nog niet, er is slechts aan de vormgeving gewerkt. Aankomende week wordt deze werkend gemaakt. Ziggy is verder bezig geweest met de foryou page. Ook informatie oproepen, de searchbar en de filters maken.
 
 ## Proces
+### HTML
+
+### CSS
+
+### Javascript
 
 # Week 8
 Bijna....
 ## Product
 
 ## Proces
+### HTML
+
+### CSS
+
+### Javascript
 
 ## Bronnen
 * [Check button](https://www.youtube.com/watch?v=OaCkJ3O1PDA)
 * [Overlay](https://codepen.io/imprakash/pen/GgNMXO)
+
+## Feedbackvragen
+Geen
+
+## Hulpvragen
+Geen
