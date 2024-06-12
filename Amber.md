@@ -9,12 +9,12 @@ Node js en .json blijven er nieuw voor mij en ik merk dat het wat langer duurt o
 
 ### Persona
 Ziggy en ik hebben goed nagedacht over wat voor soort doelgroep onze app zouden gebruiken. We hebben hierbij nagedacht over hoe oud deze persoon is, een beschrijving, frustraties, gedrag, personaliteit en motivatie. Allemaal onderdelen waar we rekening mee kunnen houden tijdens het ontwerpen van de app.
-We waren het snel met elkaar eens en hebben hier goed samengewerkt.
+We waren het snel met elkaar eens en hebben hier goed samengewerkt. De persona gaat over iemand die een band zoekt, met uitleg waarom hij een band zoekt, of het moeilijk is om een band te zoeken en wat hij graag wilt in zijn bandleden. Ik denk dat als wij ons ook goed focussen op de frustraties, dat wij een hulpzame app kunnen maken.
 
 ![Persona](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/d700856a-6e48-43f0-8fac-44e6195ef16d)
 
 ### Wireflow
-Hier hebben we een korte schets gemaakt voor onszelf hoe het inlog -en registratieproces eruit ziet, maar ook de overzichtspagina. Dit gaan we gebruiken als houdvast voor de volgorde van de schermen.
+Hier hebben we een korte schets gemaakt voor onszelf hoe het inlog -en registratieproces eruit ziet, maar ook de overzichtspagina. Dit gaan we gebruiken als houdvast voor de volgorde van de schermen. Dit is even een snelle opzet en deze zal in de loop van de weken nog wel veranderen. Voor het coderen straks wilden wij alvast een goed idee hebben van de structuren van de pagina's.
 
 ![Wireflow1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6a537e66-3e5d-48ac-a60a-2291c8fb0732)
 
@@ -24,7 +24,7 @@ Dit was die van ons samen:
 
 ![Moodboard](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/399cd5c8-3400-48a1-925d-a9ac83327d40)
 
-Wat erg opvalt is dat het kleurenpalet best wel erg verschilt. Ik heb meer apps met darkmode en Ziggy met lightmode. Dat wordt een beetje kiezen waar we voor gaan. Wel hebben we beide paars erin, dat zou eventueel een kleur kunnen zijn waar we mee doorgaan. Ook wordt het duidelijk dat we een sans-serif lettertype gaan gebruiken en knoppen met ronde vormen. Het is nog even zien hoe het registratie proces en de filters eruit kunnen zien. Hopelijk kunnen we een sound illustratie gebruiken, dat vind ik er wel bij passen.
+Wat erg opvalt is dat het kleurenpalet best wel erg verschilt. Ik heb meer apps met darkmode en Ziggy met lightmode. Dat wordt een beetje kiezen waar we voor gaan. Wel hebben we beide paars erin, dat zou eventueel een kleur kunnen zijn waar we mee doorgaan. Ook wordt het duidelijk dat we een sans-serif lettertype gaan gebruiken en knoppen met ronde vormen. Het is nog even zien hoe het registratie proces en de filters eruit kunnen zien. Hopelijk kunnen we een sound illustratie gebruiken, dat vind ik er wel bij passen. Komende dagen gaan we bespreken hoe we onze styleboard gaan samenvoegen.
 
 ### Requirements list
 Ik had al snel even een lijst gemaakt van allerlei eisen en liet deze aan Ziggy zien. Deze zagen er goed uit, maar we moeten ze voor de zekerheid even laten checken bij de rest van de groep om te kijken of ze haalbaar zijn.
@@ -41,7 +41,7 @@ Ik had al snel even een lijst gemaakt van allerlei eisen en liet deze aan Ziggy 
 
 # Week 4
 ## Product
-Deze week stond erg in het teken van onderzoek doen. Zowel naar de doelgroep als naar het product. Ziggy en ik hebben verschillende sites onderzocht en hebben de bad,good,best practise toegepast. Qua doelgroep hebben we gekeken wat voor mensen onze doelgroep zijn, wat zij willen en waar zij naar zoeken en hoe oud ze zijn. Verder hebben we wat wireframe schetsen gemaakt van uit de bad,good,best practise en zijn we begonnen aan de job stories.
+Deze week stond erg in het teken van onderzoek doen. Zowel naar de doelgroep als naar het product. Ziggy en ik hebben verschillende sites onderzocht en hebben de best, good & bad practise toegepast. We hebben gekeken wie onze doelgroep is, wat zij willen, waar zij naar zoeken en hoe oud ze zijn. Verder hebben we wat wireframe schetsen gemaakt van uit de best, good & bad practise en zijn we begonnen aan de job stories.
 
 ## Proces
 ### Doelgroep onderzoek
@@ -51,13 +51,18 @@ Verder is het vinden van geschikte bandleden voor veel bands of muzikanten een g
 
 ![Onderzoek-doelgroep](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c1647ab6-55de-4d85-878e-a5b14370e269)
 
-### Bad,good,best practise
+Dit heeft invloed op de filters en de registratie. Het kan handig zijn om iemands leeftijd te weten en dat die gene sowieso boven de 18 is. En verder dat de gebruiker geslacht, genres, instrumenten en natuurlijk locatie kunnen aangeven en zoeken.
+
+### Best, good & bad practise
 Door deze techniek toe te passen op de gekozen sites hebben we beter inzicht gekregen over welke onderdelen we wel en niet willen gaan gebruiken. We hadden sowieso het idee om een soortgelijke FYP te maken zoals Tiktok, maar dan met een draai. Deze inzichten moeten nog duidelijk besproken en uitgewerkt worden. 
 
 ![Bad, good, best practise](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/446dda51-4891-4371-bbc1-d735293ad4bc)
 
+Wat wij nu al uit dit onderzoek hebben gehaald is hoe wij onze knoppen, filters en layout eruit willen laten zien. Van Bad practice hebben we gezien wat voor soorten styles ervoor zorgen dat een app er oubollig uit gaat zien, dit is iets wat wij niet willen hebben. We moeten gebruik maken van een frisse uitstraling met niet al te veel content, dat er overzicht is voor de gebruiker. 
+Bij Good practises hebben we leuke inspiratie gehaald uit de soorten layouts, het connecten van gebruikers en de interface voor de for you page. Het was alleen nog niet helemaal wat wij zochten, omdat er in de voorbeelden of geen video's van gebruiker waren of er niet genoeg informatie was over deze gebruiker. Wij wilden een goed balans tussen de twee en hebben we die gevonden in Best practises met een goede for you page, duidelijke filters en informatie over de gebruiker.
+
 ### Wireframe schetsen
-Samen hebben we al wat schetsen gemaakt over de verschillende manieren van de FYP, overzichtspagina en het filteren. Zelf had ik nog schermen toegevoegd over het inloggen en registreren. Ik had alvast nagedacht over welke schermen we daarvoor zouden gaan gebruiken en hoe deze eventueel ingedeeld zouden kunnen worden.
+Na goed onderzoek gedaan en de Best, good & bad practise hebben toegepast, hebben we al wat schetsen gemaakt over de verschillende manieren van de for you page en het filteren. Zelf had ik nog schermen toegevoegd over het inloggen en registreren. Ik had alvast nagedacht over de verschillende stappen en de layout van de content. Websites zoals Mobin en Nicely done heb ik gebruikt voor zoveel mogelijk inspiratie. Je kan bestaande apps bekijken en hun layout, componenten of flows zien. De laatste drie schetsen zijn van Ziggy.  
 
 ![Wireframe1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/a856fce9-0728-42d2-a877-c55463fa0f44)
 
@@ -71,24 +76,30 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 ## Bronnen
 * [Apps die muzikanten helpen](https://youbloom.com/6-apps-helping-new-musicians-succeed/)
 * [Netwerken voor muzikanten](https://www.ispytunes.com/post/networking-for-musicians)
-* [Bad,good,best practise](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
+* [Bad, good, best practise](https://cmdmethods.nl/cards/library/best-good-and-bad-practices)
 * [Muzikanten bank](https://www.muzikantenbank.eu/advertenties/muzikanten-aangeboden)
 * [Muzikanten zoeken](https://www.popschoolmaastricht.nl/college_muzikantenvinden.php)
+* [Onderzoek vergelijkbare website](https://nicelydone.club/apps/hendrix)
+* [Inspiratie registreren](https://mobbin.com/apps/yubo-ios-a91a4f72-e0a7-4d71-ab90-fbe9a6545a93/e1afec1b-94e6-44bc-b1b5-a2230f17a133/flows)
 
 ## Feedbackvragen
 * Past de persona bij onze doelgroep?
 * Hoeveel schermen gaan we uit eindelijk maken?
-* Wat zijn goede functies voor de gebruiker om hun te helpen bij het vinden van een andere artiest of band?
-* Wat vinden jullie van de volgorde van het registratie formulier?
+
+### Antwoorden
+De groep vond de persona goed passen en aansluiten bij ons concept. Ook goed dat we gebruik hebben gemaakt van frustraties, zodat we daarop kunnen inspelen. De aantal schermen is afhankelijk van het ontwerp. Dat kan later nog een beetje veranderen. Ik had verder geen vragen over de wireframe schetsen, die wij hadden gemaakt. Het was natuurlijk maar een begin en deze hadden zij al gezien. Ze vonden deze er goed uit zien en ze vonden het een leuk en speels concept om gebruik te maken van een for you page met video's van bands.
 
 ## Hulpvragen
 * Wat moet Front-end precies maken ten opzichte van Back-end?
 * Tot hoever moeten de functionaliteiten echt bruikbaar zijn? Bijv als we een chatfunctie designen, moet die het ook echt doen?
 
+### Antwoorden
+Het ligt vooral bij de groep tot hoever de Front-enders en Back-enders code schrijven, dus het is belangrijk iedereen een taak te geven. Ik denk dat we daar wel gemakkelijk uit kunnen komen wie wat gaat maken. Verder is het nodig dat alle functionaliteiten die erin zitten ook werkzaam zijn. Dus als wij die chat gaan maken, dat deze het ook daadwerkelijk doet. 
+
 
 # Week 5
 ## Product
-Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze opdrachten te werken. We hebben de pagina's verder uitgewerkt. De lay-out van registratie en al zijn pagina's, wijzigingen in knoppen, uitwerkingen van instellingen en bepaalde states van de pagina's, zoals: Error state, Empty state, 404 en Loading state.
+Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze opdrachten te werken. We hebben de pagina's verder uitgewerkt. De lay-out van registratie en al haar pagina's, wijzigingen in knoppen, uitwerkingen van instellingen en bepaalde states van de pagina's, zoals: Error state, Empty state, 404 en Loading state.
 
 ## Proces
 ### Registratie
@@ -140,3 +151,10 @@ We hebben hierna nog maar 1 week, dus we hebben flink doorgewerkt. Ik ben bezig 
 
 # Week 8
 Bijna....
+## Product
+
+## Proces
+
+## Bronnen
+* [Check button](https://www.youtube.com/watch?v=OaCkJ3O1PDA)
+* [Overlay](https://codepen.io/imprakash/pen/GgNMXO)
