@@ -146,6 +146,10 @@ Aanpassingen in user schema/model
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/1cbe381a-3ddd-4895-b6d5-22895054760f" alt="File Structure" height="150px">
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cfea8c45-dafa-4197-b158-b64c5fdf8eb8" alt="File Structure" height="150px">
 
+Nieuwe create user function
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/24c51657-cb31-4d72-9a86-ac0421e426c3" alt="File Structure" height="400px"><br>
+
 ## Feedbackvragen
 1. Geen
 
