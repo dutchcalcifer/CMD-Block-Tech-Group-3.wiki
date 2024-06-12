@@ -50,9 +50,9 @@ Later in de week hebben wij een opzet gemaakt voor ons database model. Het mooie
 ## Feedbackvragen
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
 
-### Hulpvragen
+## Hulpvragen
 
-### Bronnen
+## Bronnen
 * [CRUD Guide](https://youtu.be/_7UQPve99r4?si=GOr2up59CLoTlQBo)
 * [ESLint Docs](https://eslint.org/docs/latest/)
 * [Mongoose Docs](https://mongoosejs.com/docs/)
@@ -61,45 +61,45 @@ Later in de week hebben wij een opzet gemaakt voor ons database model. Het mooie
 * [Dotenv](https://www.npmjs.com/package/dotenv)
 * [MongoDB](https://www.mongodb.com/)
 
-## Week 5
-### Product
+# Week 5
+## Product
 Deze week heb ik onderzoek gedaan naar de Multer package. Multer maakt het mogelijk om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project bied Multer alle functionaliteiten die wij nodig hebben, maar in de toekomst kan Multer gecombineerd worden met packages die file storage op externe databases toestaat.
 
 Multer kan je instellen om alle data op te slaan in je project path. Dit is voor de scale van dit project voldoende maar ik wilde toch mogelijkheden onderzoeken om bestanden op een externe database op te slaan. De voordelen van data extern opslaan is een verbetering in de security van user files, back-up's en de mogelijkheid om alle data makkelijk overal op te halen om vervolgens te laten op de website.
 
-### Process
+## Process
 Deze week is gewerkt aan de integratie van Multer. Als test is de model geüpdate met een tijdelijke nieuwe field om de naam van de foto op te slaan. Vervolgens is een uploads folder aangemaakt in de public directory.
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/0331de4a-0f26-48a4-93aa-3cb3d08e8b5d" alt="File Structure" height="300px">
 
-### Feedbackvragen
+## Feedbackvragen
 
-### Hulpvragen
+## Hulpvragen
 
-### Bronnen
+## Bronnen
 * [Multer] (https://www.npmjs.com/package/multer)
 
-## Week 6
-### Product
+# Week 6
+## Product
 Deze week heb ik verder onderzoek gedaan naar website hosting. Ik gebruik voor mijn eigen websites de static hoster Vercel. Om Node projecten te ondersteunen heb ik een nieuwe website gevonden genaamd Render. Met Render kan je Node projecten makkelijk deployen en managen. Het enige nadeel is een gebrek aan gratis opslag. Voor file storage moet je betalen, wat ik voor dit project niet wil doen.
 
 Het is mij gelukt om de website te draaien op Render. Alles werkt na het registreren na door het gebrek aan file storage.
 
-### Process
-### Feedbackvragen
-### Hulpvragen
-### Bronnen
+## Process
+## Feedbackvragen
+## Hulpvragen
+## Bronnen
 
-## Week 7
-### Product
-### Process
-### Feedbackvragen
-### Hulpvragen
-### Bronnen
+# Week 7
+## Product
+## Process
+## Feedbackvragen
+## Hulpvragen
+## Bronnen
 
-## Week 8
-### Product
-### Process
-### Feedbackvragen
-### Hulpvragen
-### Bronnen
+# Week 8
+## Product
+## Process
+## Feedbackvragen
+## Hulpvragen
+## Bronnen
