@@ -182,7 +182,7 @@ Gedeelte van de routes
 
 Update gebruiker functie
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/6a551803-1bf2-4c49-ac7b-12c59e43a49d" alt="File Structure" height="700px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/6a551803-1bf2-4c49-ac7b-12c59e43a49d" alt="File Structure" height="500px"><br>
 
 ## Feedbackvragen
 1. Geen
