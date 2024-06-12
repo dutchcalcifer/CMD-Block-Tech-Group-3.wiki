@@ -195,7 +195,7 @@ Update gebruiker functie
 
 # Week 7
 ## Product
-Deze week heb ik vooramelijk onderzoek
+
 
 ## Process
 Deze week hebben we grote delen van de applicatie afgerond en als team besproken hoe we het project willen afsluiten. Hieronder volgt een overzicht van de belangrijkste stappen en aanpassingen die we hebben gedaan:
@@ -210,7 +210,7 @@ Deze week hebben we grote delen van de applicatie afgerond en als team besproken
    * Ik heb de frontenders geholpen met het correct programmeren van de verschillende formulieren in de applicatie.
 
 ## Feedbackvragen
-
+1. Geen
 
 ## Hulpvragen
 1. Geen
@@ -220,13 +220,15 @@ Deze week hebben we grote delen van de applicatie afgerond en als team besproken
 
 # Week 8
 ## Product
+Deze week heb ik gewerkt aan het draaien van ons project op mijn VPS. Via GIT heb ik het project op mijn server gecloned en getest of alle gegevens correct worden opgeslagen en of de URL goed werkt en overal toegankelijk is.
 
+Mijn doel is om tijdens het eindgesprek op maandag de website via mijn VPS te tonen. Ik wil echter na het inleveren nog in het weekend nakijken of er geen problemen optreden. Mocht er een probleem opduiken, dan heb ik als back-up plan om het project op mijn eigen laptop of de laptop van een teamgenoot te draaien. Hierbij moeten we ervoor zorgen dat alle mediabestanden overeenkomen met de bestandsnamen in de database.
 
 ## Process
-
+Deze week heb ik mij vooral gericht op het schrijven van de documentatie en het afronden van het project. Verder heb ik door de week heen regelmatig samengewerkt met mijn teamleden om de laatste foutmeldingen die komen door bijvoorbeeld verkeerde variabel namen te verhelpen. De laatste dagen zijn we bezig geweest met het mergen en bug testen van onze code.
 
 ## Feedbackvragen
-
+1. Geen
 
 ## Hulpvragen
 1. Geen
