@@ -39,15 +39,15 @@ File structure
 
 Klein stukje van de .gitignore
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/c4f4c0c0-90ea-46de-a4aa-e0af25a71092" alt="File Structure" height="700px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/c4f4c0c0-90ea-46de-a4aa-e0af25a71092" alt="gitignore" height="700px"><br>
 
 De eerste paar commits
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/9965a322-2b83-4d02-a2d9-8b96078c797f" alt="File Structure" height="600px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/9965a322-2b83-4d02-a2d9-8b96078c797f" alt="first commits" height="600px"><br>
 
 Localhost test
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/b819eed3-3381-457c-a1b2-47782f5d321b" alt="File Structure" height="200px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/b819eed3-3381-457c-a1b2-47782f5d321b" alt="localhost test" height="200px">
 
 ## Bronnen
 * [Node.JS File Structure](https://www.geeksforgeeks.org/folder-structure-for-a-node-js-project/)
@@ -83,6 +83,18 @@ Deze week hebben we gewerkt aan het opzetten van een database en deze te verbind
    * We hebben hiervoor simpele formulieren gemaakt, die later in het project zullen worden vervangen door de definitieve ontwerpen die zijn gemaakt door de frontenders.
 
 Met deze stappen hebben we een solide basis gelegd voor het werken met onze database en het implementeren van de vereiste functionaliteiten voor ons project.
+
+.env bestand
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/a2d65f72-7d4f-4783-a54c-956874bdc2b6" alt="env" height="100px"><br>
+
+Gedeelte van de user model
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/1b5ab606-ce81-4694-a369-b68a129c9be8" alt="user model" height="700px"><br>
+
+Database connectie
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/90281e6a-2bf1-472f-b57b-114d743728a2" alt="database connection" height="700px"><br>
 
 ## Feedbackvragen
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
