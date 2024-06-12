@@ -86,7 +86,7 @@ Met deze stappen hebben we een solide basis gelegd voor het werken met onze data
 
 .env bestand
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/a2d65f72-7d4f-4783-a54c-956874bdc2b6" alt="env" height="100px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/a2d65f72-7d4f-4783-a54c-956874bdc2b6" alt="env" height="80px"><br>
 
 Gedeelte van de user model
 
