@@ -157,7 +157,7 @@ Nieuwe create user function
 1. Geen
 
 ## Bronnen
-* [Multer] (https://www.npmjs.com/package/multer)
+* [Multer](https://www.npmjs.com/package/multer)
 
 # Week 6
 ## Product
