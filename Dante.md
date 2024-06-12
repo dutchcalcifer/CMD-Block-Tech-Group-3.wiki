@@ -13,8 +13,8 @@ Net als Symfony en Laravel, heeft Node.js een best practice file structure. Het 
 *Routing: In het routing-bestand staan alleen de routes van de frontend naar de controllerfuncties of EJS-bestanden. In de router wordt geen data verwerkt, maar wel doorgestuurd.
 * Controllers: Het controllerbestand bevat alle functies voor CRUD (Create, Read, Update, Delete). Maar ook functies zoals de login en logout.
 * Middleware: Middleware bestanden bevatten code die tussen de frontend en de backend wordt uitgevoerd. Een voorbeeld van een middlewarefunctie is het parsen van frontend data, zodat deze eenvoudig in de backend kan worden verwerkt.
-Met deze opzet kun je de code beter structureren en onderhoudsvriendelijker maken.
 
+Met deze opzet kun je de code beter structureren en onderhoudsvriendelijker maken.
 
 ## Process
 Tijdens het opzetten van Node.js en de GitHub repository is besloten om best practises qua file structure te volgen. Door aparte folders en bestanden te maken voor de verschillende functionaliteiten zoals controllers, models, routers en middleware word het project overzichtelijker en kan dit de workflow verbeteren.
