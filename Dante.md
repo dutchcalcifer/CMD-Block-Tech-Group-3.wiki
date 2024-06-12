@@ -69,17 +69,26 @@ Deze week heb ik me verder verdiept in de verschillende NPM packages waarmee we 
 
 ## Process
 Deze week hebben we gewerkt aan het opzetten van een database en deze te verbinden met ons project. Hieronder volgen de stappen die we hebben genomen:
-1: Database-configuratie:
+1. Database-configuratie:
    * We hebben onze databasevariabelen opgeslagen in ons .env bestand om de veiligheid te verbeteren en om de best practices te volgen.
-2: Onderzoek naar CRUD-functionaliteiten:
+2. Onderzoek naar CRUD-functionaliteiten:
    * Tegelijkertijd hebben we onderzoek gedaan naar de verschillende CRUD-functionaliteiten die we nodig hebben voor ons project.
    * Na het bekijken en maken van oefeningen over Mongoose hebben we besloten om Mongoose boven MongoDB te verkiezen voor onze database-interacties.
    * De keuze voor Mongoose werd gemaakt op basis van de robuustere CRUD-functionaliteiten die het biedt, en de ervaring die ik eerder in de week heb opgedaan met oefeningen over Mongoose.
+3. Opzetten van database model:
+   * Later in de week hebben we een opzet gemaakt voor ons database model.
+   * Het voordeel van MongoDB is dat we onze schema's gemakkelijk kunnen aanpassen in ons project zonder de database helemaal opnieuw te moeten maken, zoals bij SQL-databases.
+4. Toevoegen van CRUD-functionaliteiten:
+   * Uiteindelijk is het gelukt om simpele CRUD-functionaliteiten toe te voegen aan het project.
+   * We hebben hiervoor simpele formulieren gemaakt, die later in het project zullen worden vervangen door de definitieve ontwerpen die zijn gemaakt door de frontenders.
+
+Met deze stappen hebben we een solide basis gelegd voor het werken met onze database en het implementeren van de vereiste functionaliteiten voor ons project.
 
 ## Feedbackvragen
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
 
 ## Hulpvragen
+1. Geen
 
 ## Bronnen
 * [CRUD Guide](https://youtu.be/_7UQPve99r4?si=GOr2up59CLoTlQBo)
