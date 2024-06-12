@@ -27,7 +27,7 @@ Dit was die van ons samen:
 Wat erg opvalt is dat het kleurenpalet best wel erg verschilt. Ik heb meer apps met darkmode en Ziggy met lightmode. Dat wordt een beetje kiezen waar we voor gaan. Wel hebben we beide paars erin, dat zou eventueel een kleur kunnen zijn waar we mee doorgaan. Ook wordt het duidelijk dat we een sans-serif lettertype gaan gebruiken en knoppen met ronde vormen. Het is nog even zien hoe het registratie proces en de filters eruit kunnen zien. Hopelijk kunnen we een sound illustratie gebruiken, dat vind ik er wel bij passen. Komende dagen gaan we bespreken hoe we onze styleboard gaan samenvoegen.
 
 ### Requirements list
-Ik had al snel even een lijst gemaakt van allerlei eisen en liet deze aan Ziggy zien. Deze zagen er goed uit, maar we moeten ze voor de zekerheid even laten checken bij de rest van de groep om te kijken of ze haalbaar zijn.
+Ik had al snel even een lijst gemaakt van allerlei eisen en liet deze aan Ziggy zien. Deze zagen er goed uit, maar we moeten ze voor de zekerheid even laten checken bij de rest van de groep om te kijken of ze haalbaar zijn. Tijdens het maken van deze list dacht ik aan alles wat een gebruiker zou willen en kunnen doen op onze app, alsof ik het zou gaan gebruiken. Misschien nog wat nieuwe ideeën bedenken wat eventueel zou kunnen. De belangrijkste zijn natuurlijk inloggen, registreren, profiel bekijken en instellingen.
 
 ![Requirement list](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ac44031b-f7c8-4f87-9951-f0125f5a5252)
 
@@ -85,9 +85,11 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 ## Feedbackvragen
 * Past de persona bij onze doelgroep?
 * Hoeveel schermen gaan we uit eindelijk maken?
+* Hebben jullie nog aanvullingen voor de requirements list?
 
 ### Antwoorden
 De groep vond de persona goed passen en aansluiten bij ons concept. Ook goed dat we gebruik hebben gemaakt van frustraties, zodat we daarop kunnen inspelen. De aantal schermen is afhankelijk van het ontwerp. Dat kan later nog een beetje veranderen. Ik had verder geen vragen over de wireframe schetsen, die wij hadden gemaakt. Het was natuurlijk maar een begin en deze hadden zij al gezien. Ze vonden deze er goed uit zien en ze vonden het een leuk en speels concept om gebruik te maken van een for you page met video's van bands.
+Over de requirements list hadden zij een paar dingen; we gaan waarschijnlijk niks doen met het nummer verifiëren en het geslacht en leeftijd aangeven vonden zij een twijfelgeval. Leeftijd aangeven vond ik zelf wel belangrijk, maar misschien dat we dat laten nog anders kunnen laten aangeven.  
 
 ## Hulpvragen
 * Wat moet Front-end precies maken ten opzichte van Back-end?
