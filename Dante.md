@@ -225,7 +225,16 @@ Deze week heb ik gewerkt aan het draaien van ons project op mijn VPS. Via GIT he
 Mijn doel is om tijdens het eindgesprek op maandag de website via mijn VPS te tonen. Ik wil echter na het inleveren nog in het weekend nakijken of er geen problemen optreden. Mocht er een probleem opduiken, dan heb ik als back-up plan om het project op mijn eigen laptop of de laptop van een teamgenoot te draaien. Hierbij moeten we ervoor zorgen dat alle mediabestanden overeenkomen met de bestandsnamen in de database.
 
 ## Process
-Deze week heb ik mij vooral gericht op het schrijven van de documentatie en het afronden van het project. Verder heb ik door de week heen regelmatig samengewerkt met mijn teamleden om de laatste foutmeldingen die komen door bijvoorbeeld verkeerde variabel namen te verhelpen. De laatste dagen zijn we bezig geweest met het mergen en bug testen van onze code.
+Deze week heb ik mij voornamelijk gericht op het schrijven van de documentatie en het afronden van het project. Hieronder volgt een overzicht van de stappen die we hebben genomen:
+1. Schrijven van de documentatie:
+   * Ik heb mijn wiki afgemaakt en mijn competentieverslag geschreven.
+   * De readme is afgemaakt met alle informatie over ons project en hoe je het moet installeren. Hierdoor kunnen leraren en andere gebruikers makkelijk het project op hun eigen machine installeren.
+2. Samenwerking met teamleden:
+   * Gedurende de week heb ik regelmatig samengewerkt met mijn teamleden om de laatste foutmeldingen te verhelpen. Veel van deze fouten waren het gevolg van verkeerde variabelnamen en andere kleine maar kritieke issues.
+3. Mergen van code:
+   * In de laatste dagen van de week zijn we bezig geweest met het mergen van onze code. Dit is altijd spannend of er merge conflicts komen en of de code nog goed werkt na de merge.
+4. Bug testen:
+   * Wij hebben na de merge nog bug testen uitgevoerd door alle functionaliteiten goed te testen en edge cases te voorkomen.
 
 ## Feedbackvragen
 1. Geen
