@@ -161,11 +161,16 @@ Nieuwe create user function
 
 # Week 6
 ## Product
-Deze week heb ik verder onderzoek gedaan naar website hosting. Ik gebruik voor mijn eigen websites de static hoster Vercel. Om Node projecten te ondersteunen heb ik een nieuwe website gevonden genaamd Render. Met Render kan je Node projecten makkelijk deployen en managen. Het enige nadeel is een gebrek aan gratis opslag. Voor file storage moet je betalen, wat ik voor dit project niet wil doen.
+Deze week heb ik mij gericht op het experimenteren met websitehosting. Ik heb verschillende platforms uitgeprobeerd, maar uiteindelijk ben ik beland bij het gebruik van een VPS (Virtual Private Server). Een VPS biedt de mogelijkheid om vrijwel alles te doen op een eigen serveromgeving.
 
-Het is mij gelukt om de website te draaien op Render. Alles werkt na het registreren na door het gebrek aan file storage.
+Ik heb een kleine VPS gehuurd bij Hetzner met 4 GB RAM en 2 cores. De server wordt gehost in Duitsland en ik kan er via een SSH-key verbinding mee maken. De VPS draait op Ubuntu Terminal, wat even wennen is in vergelijking met GUI systemen zoals Windows en MacOS.
+
+Om de VPS te testen heb ik een Node-project geïnstalleerd en alles werkt via localhost. Ik hoef alleen het server IP-adres en het poortnummer in te vullen in mijn browser om het project te kunnen gebruiken.
+
+In de toekomst wil ik certificaten toevoegen en een domein koppelen aan de VPS. Maar voor nu en voor de scope van dit project zie ik mijn werk als voldoende.
 
 ## Process
+Deze week heb ik voornamelijk de frontenders geholpen met alle backend functionaliteiten correct programmeren. Ook moesten wij alle routes aanmaken voor de verschillende pagina's, zoals de foryou page, settings, profile, register en de login en logout routes en fucntionaliteiten.
 ## Feedbackvragen
 ## Hulpvragen
 ## Bronnen
