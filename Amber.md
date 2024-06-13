@@ -233,16 +233,12 @@ Nette CSS
 ### Javascript
 Voor nu was ik mij aan het focussen dat de partials gerouleerd worden als je op de 'next' en 'previous' knoppen klikt. Als er op "next" wordt geklikt, kijkt de code eerst even of alle velden ingevuld zijn. Zo ja, dan wordt de volgende stap getoond. Als er op "previous" wordt geklikt, dan krijg je de vorige pagina te zien. Hierdoor wordt steeds één stap tegelijk getoond en worden de verplichte velden gecontroleerd voordat de gebruiker verder kan.
 
-![registerKnoppen-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/961e65b8-5496-4708-a746-0f67c28ac177)
+![registerKnoppen-Versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/78af7826-a148-40fe-8dbc-8c4ef8f4eb04)
+![registerKnoppen-Versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/78af7826-a148-40fe-8dbc-8c4ef8f4eb04)
 
-![registerKnoppen-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/57eb2b98-2041-4d8b-9bde-9c008f5c2f20)
-
-![registerKnoppen-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/624f67db-379f-4fbf-ae97-c7882b727aed)
-
-![registerKnoppen-4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/1f1316cb-e43b-43b3-9f41-93dbb9f305e5)
 
 ## Bronnen
-Geen
+ChatGPT
 
 ## Feedbackvragen
 Geen
