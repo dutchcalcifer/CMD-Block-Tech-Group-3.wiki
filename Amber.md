@@ -183,9 +183,6 @@ Door de verschillende wijzigingen van deze week hebben we opnieuw naar onze styl
 ### Antwoorden
 De volgorde van onze pagina's en de content ervan werden goed opgevangen. Iedereen was tevreden met het resultaat en de registratie stappen waren duidelijk. Ook viel dark-mode in de smaak en hoefde daar zeker niks aan veranderd te worden. 
 
-## Hulpvragen
-Geen
-
 ## Bronnen 
 * [Typografie muziek project](https://typ.io/tags/music)
 * [Typografie tips](https://www.toptal.com/designers/typography/typography-for-mobile-apps)
