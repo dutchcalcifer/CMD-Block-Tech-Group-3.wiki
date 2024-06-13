@@ -304,7 +304,7 @@ De code voegt een click-eventlistener toe aan elke knop in choiceButtons. Bij ee
 ![CheckedGenre-Instrument](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ba0c3b0a-6285-469c-86c7-fbddbd1135d6)
 
 ### Wireflow
-Omdat nu alle pagina's wel kloppen en hetzelfde blijven, wilde ik de oude wireflow even updaten. Het registratie proces is nu wat anders en de settings en for you pagina is nu uitgebreider.
+Omdat nu alle pagina's wel kloppen en hetzelfde blijven, wilde ik de oude wireflow even updaten. Het registratie proces is nu wat anders en de settings en for you pagina is nu uitgebreider. We zijn nu ook van een chat maken naar de gebruiker een email laten sturen naar hun matches, omdat een chat maken te ingewikkeld was.
 
 ![Wireflow 2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/a8652504-c126-4417-9098-8e57023ca8ae)
 
