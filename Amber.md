@@ -58,7 +58,8 @@ Door deze techniek toe te passen op de gekozen sites hebben we beter inzicht gek
 
 ![Bad, good, best practise](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/446dda51-4891-4371-bbc1-d735293ad4bc)
 
-Wat wij nu al uit dit onderzoek hebben gehaald is hoe wij onze knoppen, filters en layout eruit willen laten zien. Van Bad practice hebben we gezien wat voor soorten styles ervoor zorgen dat een app er oubollig uit gaat zien, dit is iets wat wij niet willen hebben. We moeten gebruik maken van een frisse uitstraling met niet al te veel content, dat er overzicht is voor de gebruiker. 
+Wat wij nu al uit dit onderzoek hebben gehaald is hoe wij onze knoppen, filters en layout eruit willen laten zien. Van Bad practice hebben we gezien wat voor soorten styles ervoor zorgen dat een app er oubollig uit gaat zien, dit is iets wat wij niet willen hebben. We moeten gebruik maken van een frisse uitstraling met niet al te veel content, dat er overzicht is voor de gebruiker.
+ 
 Bij Good practises hebben we leuke inspiratie gehaald uit de soorten layouts, het connecten van gebruikers en de interface voor de for you page. Het was alleen nog niet helemaal wat wij zochten, omdat er in de voorbeelden of geen video's van gebruiker waren of er niet genoeg informatie was over deze gebruiker. Wij wilden een goed balans tussen de twee en hebben we die gevonden in Best practises met een goede for you page, duidelijke filters en informatie over de gebruiker.
 
 ### Wireframe schetsen
@@ -89,6 +90,7 @@ Ik wilde komen met goede, frisse ideeën om te gebruiken in de app zodat de gebr
 
 ### Antwoorden
 De groep vond de persona goed passen en aansluiten bij ons concept. Ook goed dat we gebruik hebben gemaakt van frustraties, zodat we daarop kunnen inspelen. De aantal schermen is afhankelijk van het ontwerp. Dat kan later nog een beetje veranderen. Ik had verder geen vragen over de wireframe schetsen, die wij hadden gemaakt. Het was natuurlijk maar een begin en deze hadden zij al gezien. Ze vonden deze er goed uit zien en ze vonden het een leuk en speels concept om gebruik te maken van een for you page met video's van bands.
+
 Over de requirements list hadden zij een paar dingen; we gaan waarschijnlijk niks doen met het nummer verifiëren en het geslacht en leeftijd aangeven vonden zij een twijfelgeval. Leeftijd aangeven vond ik zelf wel belangrijk, maar misschien dat we dat laten nog anders kunnen laten aangeven.  
 
 ## Hulpvragen
@@ -106,12 +108,14 @@ Door de weinig lessen deze week ben ik vaak met Ziggy in call gegaan om aan onze
 ## Proces
 ### Opzet styleboard
 Ik heb gekeken naar onze styleboards en het onderzoek om een eerste opzet te maken. Paars was dus wel onze hoofdkleur, zocht ik iconen met een frisse style, deed ik onderzoek naar typografie en knoppen en wilde ik illustraties toevoegen. Tijdens mijn onderzoek naar de typografie en knoppen, heb ik gekeken naar hoe groot deze moeten zijn op een telefoonscherm. Daar wilde ik wel rekening mee houden.
+
 Voor het logo wilde ik een duidelijk beeld van waar Band buddy voor staat: muziek maken. En van muziek komen bepaalde golven, dus wilde ik een logo maken met beeld. Alleen wat tekst vond ik zelf niet duidelijk en krachtig genoeg. Dus voegde ik wat speelde muziek golven toe aan het logo.
 
 ![Styleboard1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/10a7018d-ade8-4795-9e89-cca0c83c9f69)
 
 ### Registratie
 Vorige week had ik al wat schetsen gemaakt voor de registratie pagina's en deze week hebben we ze gerealiseerd. Hierbij heb ik erg gelet op One primary action per page en heb ik gebruik gemaakt van iconen. Dat is toch makkelijker lezen en het geeft de gebruiker overzicht over de stappen.
+
 Bij Ziggy zag ik al hoe hij de invulvelden had gemaakt en ik wist niet helemaal of dat wel duidelijk genoeg vond. Ik had al een keer eerder iets gelezen over dat soort velden dus ging ik weer opzoek. Ik vond [deze](https://blog.prototypr.io/text-field-redesign-d3f15c00daec) link en paste een kleur toe aan de invoervelden. Om er toch voor te zorgen dat de gebruiker goed begrijpt dat ze interactief zijn zonder Ziggy's ontwerp volledig te veranderen, want het design vond ik er goed uitzien.  
 
 ![Amber hifi](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/723d1958-8794-4b78-83fd-6e5c19c778d7)
@@ -199,6 +203,7 @@ Deze week hebben Ziggy en ik vooral apart gewerkt aan onze HTML en CSS. We hebbe
 ## Proces
 ### HTML
 Gezamelijk hebben de partials aangemaakt voor de verschillende pagina's in registratie. Ik mijn helft vanaf genres en Ziggy vanaf inloggen. Voor de registratie pagina zelf hoefte er niet veel te gebeuren. Dante had deze al opgezet, wij hoeften alleen de juiste code van de partials erin te zetten en de 'previous', 'next' en submit button in te doen. 
+
 Registratie is de form en voor de partials hoeften wij alleen wat losse HTML toe te voegen. Er werd gebruik gemaakt van labels en input, zodat de gebruiker de informatie vervolgens in kan voeren. Daarbij moest gelet worden op de juiste 'name' zoals het in de database staan, anders gaat het niet werken. Voor de beschrijving was er al meteen een maximum gesteld aan woorden dat getypt mag worden. Dat heeft te maken met de design dat Ziggy en ik hebben opgesteld en anders zou het verschillende elementen verschuiven.
 
 Registreer pagina
@@ -243,10 +248,11 @@ Voor nu was ik mij aan het focussen dat de partials gerouleerd worden als je op 
 * ChatGPT
 
 ## Feedbackvragen
-Geen
+* Hoe gebruiksvriendelijk zijn de registratiepagina's?
 
-## Hulpvragen
-Geen
+### Antwoorden
+Het invullen van de registratiepagina's was voor hen heel gemakkelijk. Wat echt hielp, was dat er tekst stond boven de invoervelden die precies aangaf wat er van hen werd verwacht. De titels waren al behoorlijk duidelijk, maar de extra uitleg erbij maakte het nog veel prettiger.
+
 
 # Week 7
 ## Product
@@ -293,29 +299,74 @@ De 'edit' knop is uitgewerkt in JavaScript om invoervelden bewerkbaar te maken e
 Wanneer op de editIcon wordt geklikt, wordt toggleReadonly(false) aangeroepen om de readonly attributen te verwijderen en de 'Save' knop zichtbaar te maken. Bij een klik op de 'Save' knop wordt toggleReadonly(true) aangeroepen om de readonly attributen weer toe te voegen en de 'Save' knop te verbergen.
 Dit zorgt ervoor dat de gebruiker de velden kan bewerken na het klikken op de 'edit' knop en de wijzigingen kan opslaan door op de 'Save' knop te klikken.
 
-![profileEdit-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0e1980c7-d065-4f16-8f66-28093a96e4cd)
-![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
-![profileEdit-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6ac152d7-36dc-435c-ab92-8974f74fa110)
+![profileEditButton](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/63b2890f-c5cf-4ef3-8838-846f1f68cce0)
+
+Om genres en instrumenten te laten bewerken, had ik de code erboven nog wat uitgebreid. Dit laat alle overige knoppen zien, die niet aangevinkt zijn.
+
+De code voegt een click-eventlistener toe aan elke knop in choiceButtons. Bij een klik wordt de checkbox-status van die knop omgeschakeld en krijgt de knop de class .checked als de checkbox is aangevinkt. De zichtbaarheid wordt aangepast via toggleCheckVisibility. Als een andere knop eerder was aangeklikt, wordt de class .check van die knop verwijderd. De huidige knop wordt vervolgens als lastClickedButton opgeslagen.
+
+![CheckedGenre-Instrument](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ba0c3b0a-6285-469c-86c7-fbddbd1135d6)
 
 ## Bronnen
 * ChatGPT
 
 ## Feedbackvragen
-Geen
+* Is de EJS voor genre en instrument netjes geschreven?
+* Is het editten van het profiel duidelijk genoeg?
+* Wat gaat niet meer lukken om toe te voegen?
 
-## Hulpvragen
-Geen
+### Antwoorden
+De EJS-code voor genres en instrumenten is netjes geschreven, maar het kan misschien wat comments gebruiken voor de leesbaarheid. Verder is het proces voor het bewerken van het profiel duidelijk en goed uitgewerkt. Ze vinden het fijn dat de invoervelden een kleur krijgen als je wilt bewerken, dat zorgt ervoor dat je weet wat je kan aanpassen.
+
+Wat waarschijnlijk niet meer gaat lukken is het maken van de talen varianten, display en de error messages. Het is voor ons belangrijker dat de functionaliteiten goed werken. Taal en display waren sowieso niet heel erg belangrijk, dus gaan we die waarschijnlijk laten vallen. Error messages gaan we alleen doen als er echt nog tijd over is.
+
 
 # Week 8
-Bijna....
 ## Product
+Dit is alweer de laatste week en ik ben bezig geweest met het werkend krijgen van de settings pagina, het veranderen van het video format in de profiel pagina en de laatste finishing touches.
+ 
+Maar ook hebben we alles gemerged en bleken er maar een paar errors te zijn. Het leek vooral te gaan omdat Ziggy en ik in hetzelfde bestand hebben gewerkt dan dat er erg fouten waren. Dus dat was zo opgelost.
 
 ## Proces
 ### HTML
+Ik heb in de html meer elementen verwijderd, dan nieuwe elementen toegevoegd. De settings is veranderd. We wilden het veranderen van taal en display niet meer. Dat zou op dit moment teveel tijd kosten dan dat wij nu hebben, dus willen we ons focussen op echt de belangrijkste dingen en dat is op het moment: email en wachtwoord veranderen, account verwijderen en uitloggen.
+
+Hierbij heb ik aparte forms gemaakt voor deze keuzes om vervolgens een overlay creëren als je erop klikt.
+
+De aangepaste Settings pagina:
+
+![settings](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/cfe5219e-31dd-4948-bbc3-5209f0c08d64)
+
+Code van overlay:
+
+![settings-overlayCode](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/b90f2be8-4756-468a-ad8e-1a6fa67a3ee3)
+
+Verder is het profiel qua video's nu anders. Het staat nu buiten de form, omdat dat makkelijker en efficiënter is te programmeren in de backend. Verder is ook best practice om dat apart te doen qua design perspectief.
+
+Wat ik verder nog voor kleins had toegevoegd in het profiel. Dit probeerde ik ook in registreren, maar het werkte heel erg slecht, dus haalde ik het weg. 
+
+Dit is het aangepaste profiel:
+
+![profile](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/f83eb058-267c-4524-8eee-9a6c5b381990)
+
+Wanneer je gaat bewerken:
+Hieronder zie je ook meteen de nieuwe indeling van de video's. Ik heb er een grid van gemaakt en de verzend en verwijder buttons hebben hun eigen styling gekregen.
+
+![profile-Bewerken](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ba6ee8e2-70dd-4c4d-9717-8fa739f6410b)
+
+Dit is de nieuwe structuur van het profiel:
+
+![profile-video](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ba9af4a6-fb26-41e2-9ae9-107b0364e022)
 
 ### CSS
+Omdat ik dus de preview heb toegevoegd, moest deze ook gestyled worden en volledig in de preview passen. Dat heb ik gedaan door.....
+
 
 ### Javascript
+
+![profileEdit-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0e1980c7-d065-4f16-8f66-28093a96e4cd)
+![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
+![profileEdit-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6ac152d7-36dc-435c-ab92-8974f74fa110)
 
 ## Bronnen
 * ChatGPT
@@ -323,7 +374,4 @@ Bijna....
 * [Overlay](https://codepen.io/imprakash/pen/GgNMXO)
 
 ## Feedbackvragen
-Geen
-
-## Hulpvragen
 Geen
