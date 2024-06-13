@@ -254,14 +254,48 @@ We hebben hierna nog maar 1 week, dus we hebben flink doorgewerkt. Ik ben bezig 
 
 ## Proces
 ### HTML
-Nu er een opzet is van registratie, ben ik alvast begonnen aan het profiel en  de settings pagina. Naast de structuur schrijven, wat zo gedaan is, moest ik ook informatie ophalen van registratie. Dat deed ik door een stukjes EJS te schrijven. In de database staat de gebruiker als user, dus als ik de bandnaam wilde ophalen moet ik user.bandName doen. De name atrribute moet kloppen met wat er in de database staat, anders gaat het niet werken. 
+Nu er een opzet is van registratie, ben ik alvast begonnen aan het profiel en  de settings pagina. Naast de structuur schrijven, wat zo gedaan is, moest ik ook informatie ophalen van registratie. Dat deed ik door een stukjes EJS te schrijven. In de database staat de gebruiker als user, dus als ik de bandnaam wilde ophalen moet ik user.bandName doen. De name atrribute moet kloppen met wat er in de database staat, anders gaat het niet werken. Alle invoervelden staan op readonly waardoor ze niet aangepast kunnen worden, zonder op de edit knop te klikken. 
 
-Bij settings was ik daar nog niet aantoe gekomen, maar ik had wel alvast een opzet van de pagina gemaakt. Het werkend maken ga ik volgende week doen. Deze week ga ik mij focussen op het profiel.
+Voor genres en instruments heb ik wat meer EJS moeten toevoegen. Er wordt lijst van instrumenten en genres getoond met checkboxen. Als een instrument of genre in de gebruikerslijst staat (user.userInstruments) of (user.genres), wordt de checkbox aangevinkt en zichtbaar. Ook de checkboxen zijn readonly. Hierdoor worden alleen relevante instrumenten en genres getoond en geselecteerd.
+
+Code genres
+
+![profileGenres](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/5c26053b-e642-4f70-9ec4-8bc62a91631f)
+
+Code instrumenten
+
+![profileInstrument](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/de6a486d-39cd-4fb4-87a6-56c13bb37c40)
+
+Bij settings was ik daar nog niet aantoe gekomen, maar ik had wel alvast een opzet van de pagina gemaakt. Het werkend maken ga ik volgende week doen. Deze week ga ik mij focussen op het profiel. 
+
+Code settings
+
+![settings-code-versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/2a092aeb-f638-43a8-84a3-7db15c8873d0)
+![settings-code2-versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/9a8ecdbb-518d-48bd-8ac5-919300d9445a)
 
 ### CSS
 Naast de styling die ik geef aan de pagina, ben ik ook bezig geweest met de elementen goed neerzetten. Dus gebruik maken van display flex om elementen naast elkaar te zetten, zoals de header of de informatie van de gebruiker. Dan heb ik de labels en inputs naast elkaar gezet net zoals in de schets.
 
+Dit is een opzet wat ik nu heb voor het profiel:
+De afbeeldingen en video's werken nog niet helemaal, maar je kan wel alles wat ingevuld is aanpassen. 
+
+![Profile1-versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ec916445-8f99-4d9b-9876-47bddcfc0bb9)
+![Profile2-versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/98ded05f-9ca3-47b1-938e-3fe2f4ecd938)
+
+En dit is de css ervan:
+
+![CSS-profile](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c707cd04-7822-4ef6-acfe-fa7d845ffb46)
+![CSS-profile2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6f3bee89-fab9-438e-b1f0-2046b0e53f1c)
+
 ### Javascript
+De 'edit' knop is uitgewerkt in JavaScript om invoervelden bewerkbaar te maken en wijzigingen op te slaan. EditIcon en saveButton worden geselecteerd met document.querySelector. De functie toggleReadonly verwijdert of voegt het readonly attribuut toe aan alle invoervelden en textareas.
+
+Wanneer op de editIcon wordt geklikt, wordt toggleReadonly(false) aangeroepen om de readonly attributen te verwijderen en de 'Save' knop zichtbaar te maken. Bij een klik op de 'Save' knop wordt toggleReadonly(true) aangeroepen om de readonly attributen weer toe te voegen en de 'Save' knop te verbergen.
+Dit zorgt ervoor dat de gebruiker de velden kan bewerken na het klikken op de 'edit' knop en de wijzigingen kan opslaan door op de 'Save' knop te klikken.
+
+![profileEdit-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0e1980c7-d065-4f16-8f66-28093a96e4cd)
+![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
+![profileEdit-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6ac152d7-36dc-435c-ab92-8974f74fa110)
 
 ## Bronnen
 * ChatGPT
