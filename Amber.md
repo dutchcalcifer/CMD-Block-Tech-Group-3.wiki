@@ -394,6 +394,7 @@ chcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bc7c6f07-259e-4726-9359-bd072
 * ChatGPT
 * [Check button](https://www.youtube.com/watch?v=OaCkJ3O1PDA)
 * [Overlay](https://codepen.io/imprakash/pen/GgNMXO)
+* [Replace method](https://developer.mozilla.org/en-US/docs/Web/API/Location/replace)
 
 ## Feedbackvragen
 * Hoe ziet het nieuwe design van video's eruit?
