@@ -234,7 +234,7 @@ Reset-password is een package voor die gebruikt kan worden met mail.
 * https://stackoverflow.com/questions/68405368/using-max-age-in-cookies-nodejs-using-res-setheader 
 
 ### Conclusie: 
-Een session is een manier om (op korte termijn) data op te slaan wanneer een gebruiker met de site interactie heeft. Een cookie kan geen data in een database opslaan. Daarom is er een session nodig om informatie door te spelen en terug te halen van de database. 
+Een session is een manier om (op korte termijn) data op te slaan wanneer een gebruiker interactie met de site heeft. Een cookie kan geen data in een database opslaan, maar slaat het op in de browser client, zoals hun voorkeur, etc. Dit is voor lichte sites erg prettig, maar voor grote sites is een echte sessie handig, waarin ze de cookies opslaan in de database. Voor ons zou een cookie-session genoeg zijn geweest, maar omdat wij in de back-end wilde oefenen hoe het zou zijn voor een groter bedrijf, hebben we besloten te gaan met het opslaan van de session. 
 
 ## Onderzoek naar vertaling:
 * https://www.npmjs.com/package/translate
@@ -244,6 +244,7 @@ Een session is een manier om (op korte termijn) data op te slaan wanneer een geb
 
 ### Conclusie:
 
+
 ## Onderzoek telefoon verificatie: 
 * https://www.npmjs.com/package/phone?activeTab=readme
 * https://www.twilio.com/en-us/blog/how-to-validate-phone-numbers-in-nodejavascript-with-the-twilio-lookup-api-html?utm_source=google&utm_medium=cpc&utm_term=&utm_campaign=G_PMAX_EMEA_SMS_T1&cq_plac=&cq_net=x&cq_pos=&cq_med=&cq_plt=gp&gad_source=2&gclid=Cj0KCQjwgJyyBhCGARIsAK8LVLM7-CmAWxkHbk-w0Lhpfyjwy3OsxEd3wZQ-dv07WnHiJqLgROfzgNIaAmNREALw_wcB
@@ -251,7 +252,7 @@ Een session is een manier om (op korte termijn) data op te slaan wanneer een geb
 * https://blog.logrocket.com/implementing-two-factor-authentication-using-speakeasy/
 
 ### Conclusie: 
-Het is erg lastig om dit goed toe te passen. Dit komt om verschillende redenen zoals: phone number check, no SMS support from NPM, phone number auto correction & andere vormen van 2 step verification die we niet willen gebruiken. 
+Het is erg lastig om in de tijd die we hebben een telefoon verificatie goed toe te passen. Dit komt om verschillende redenen zoals dat we ook een phone number check nodig zouden hebben, wat ook erg lastig wordt, gezien er geen SMS support is van NPM. Daarnaast zou er eigenlijk ook dan een phone number auto correction & andere vormen van 2 step verification langs komen, die we niet willen gebruiken. 
 
 ## GridFS & File storage systems:
 * https://bsonspec.org/
@@ -261,6 +262,6 @@ Het is erg lastig om dit goed toe te passen. Dit komt om verschillende redenen z
 * https://www.mongodb.com/docs/manual/core/gridfs/
 
 ### Conclusie: 
-Al is een online File Storage beter, zowel voor beveiliging, als voor kwaliteit van de server, de enige goede manier om dit te verkrijgen is door een betaalde server te creëeren. Dit is iets wat we niet gaan doen voor een school project, dus houden we het toch maar op `Multer`. 
+Al is een online File Storage beter, zowel voor beveiliging, als voor kwaliteit van de server, maar de enige goede manier om dit te verkrijgen is door een betaalde server te creëeren. Dit is iets wat we niet gaan doen voor een school project, dus houden we het toch maar op `Multer` een NPM ondersteunde package die helpt bestanden op te slaan in de code. 
 
 
