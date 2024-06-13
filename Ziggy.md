@@ -306,5 +306,36 @@ Ik was deze week niet aanwezig bij de feedback omdat ik ziek was, maar wij hebbe
 
 # Week 8
 ## Process
+Deze week hebben wij ons product afgerond en zijn we tot een geheel werkend product gekomen. De laatste paar dagen hebben we vooral benut om kleine bugs op te lossen en alles mergen.
+
 ## Product
-## Afronding/ Evaluatie?
+Persoonlijk heb ik nog een sorteer fucntie gemaakt en vooral gekeken naar wat voor kleine aanpassingen ik kan maken om de app toegankelijker te maken. Ook heb ik nog wat css gedaan voor de registratie.
+
+### Javascript
+#### Sorteer functie
+Dit was tot nu toe de moeilijkste functie die ik heb gemaakt. Dit kwam doordat er veel elementen voor nodig waren die ik tot nu toe in dit project nog niet heb gebruikt. Omdat we toch een sorteerfunctie wouden heb ik heel wat research moeten doen en heb ik ook voor een deel chatGPT gebruikt. 
+
+Bronnen: [Video over sorteren](https://www.youtube.com/watch?v=CTHhlx25X-U), [Text over sorteren](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort)
+
+Uit deze bronnen heb ik niet persee een hele functie geleerd maar het was een soort van vangnet en reminder als ik ergens niet uitkwam kon ik terug gaan naar de basis. Ook heb ik veel debugging gedaan tijdens het maken van de sorteerfunctie, door middel van veel console.log op verschillende plaatsen  te gebruiken en te zien waar de code precies vastloopt.
+
+Het eerste gedeelte ging vrij soepel en hetzelfde als bij de filter fucntie, maar het array gedeelte ging anders, omdat ik ipv van kijk welke filters zij geselecteerd en dan de rest hiden, ik de volledige array nodig had van de actieve sorteeroptie, zodat deze in de juiste manier gehusseld kan worden.
+![Schermafbeelding 2024-06-13 222551](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/ff561793-439b-4f6a-85ce-2ccc481a222c)
+
+Het middelste gedeelte was het lastigst aangezien ik datums van onze gebruikers uit de database moest omzetten naar datum die javascript kan lezen en dat lukte mij gewoon niet, dus daar had ik hulp van chatgpt bij ingeschakeld.
+![Schermafbeelding 2024-06-13 222611](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d12900e2-6e90-4308-b3ae-8aeb43f854e9)
+
+Bij het derde deel had ik eigenlijk het meeste gebruik gemaakt van mijn bronnen. Het enige punt waar ik op vast liep was dat ik niet kon uitvogelen dat ik niet de videos zelf moest verwijderen, maar de container.
+![Schermafbeelding 2024-06-13 222623](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/d3b74089-af43-405d-8904-8f71b564df92)
+
+
+#### Extra
+Tot slot heb ik wat toegankelijkheid toegepast voor de gebruikers.
+
+Ik heb ervoor gezorgd dat er ook gezocht kan worden als er filters aan staan en dan zoek je alleen binnen die filters. In de eerste instantie wanneer ik klaar was met zoeken verwijderde de functie alle hidden classes, maar omdat ik ook hidden gebruik voor filters, werden alle weggefilterde items ook weer laten zien. De oplossing was om de hidden klassen van de search een andere naam te geven, zodat wanneer ik klaar ben met zoeken, alle filters alsnog hidden zijn.
+![Schermafbeelding 2024-06-13 230349](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/428d0a23-2bb5-4f34-94dd-8ef715201c7e)
+
+Ik heb ervoor gezorgd dat gebruikers alleen hun form kunnen submitten wanneer ze bij de laatste stap van registratie zijn. Dit voorkomt vroegtijdige errors.
+![Schermafbeelding 2024-06-13 230522](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/dee04072-b1da-46fc-a30a-483ef1f4d2bd)
+
+
