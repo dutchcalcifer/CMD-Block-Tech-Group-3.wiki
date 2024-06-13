@@ -230,15 +230,17 @@ Nette CSS
 
 ![nettecss-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/84e9899a-dfc4-4299-a2f6-ea39e08e0add)
 
+Dus voor nu zagen de pagina's er zo uit. Dit is een voorbeeld van Description:
+
+![addDescription-app](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/22ef0981-8b61-41df-9b2c-c96b540e5df1)
+
 ### Javascript
 Voor nu was ik mij aan het focussen dat de partials gerouleerd worden als je op de 'next' en 'previous' knoppen klikt. Als er op "next" wordt geklikt, kijkt de code eerst even of alle velden ingevuld zijn. Zo ja, dan wordt de volgende stap getoond. Als er op "previous" wordt geklikt, dan krijg je de vorige pagina te zien. Hierdoor wordt steeds één stap tegelijk getoond en worden de verplichte velden gecontroleerd voordat de gebruiker verder kan.
 
 ![registerKnoppen-Versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/78af7826-a148-40fe-8dbc-8c4ef8f4eb04)
-![registerKnoppen-Versie1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/78af7826-a148-40fe-8dbc-8c4ef8f4eb04)
-
 
 ## Bronnen
-ChatGPT
+* ChatGPT
 
 ## Feedbackvragen
 Geen
@@ -252,10 +254,23 @@ We hebben hierna nog maar 1 week, dus we hebben flink doorgewerkt. Ik ben bezig 
 
 ## Proces
 ### HTML
+Nu er een opzet is van registratie, ben ik alvast begonnen aan het profiel en  de settings pagina. Naast de structuur schrijven, wat zo gedaan is, moest ik ook informatie ophalen van registratie. Dat deed ik door een stukjes EJS te schrijven. In de database staat de gebruiker als user, dus als ik de bandnaam wilde ophalen moet ik user.bandName doen. De name atrribute moet kloppen met wat er in de database staat, anders gaat het niet werken. 
+
+Bij settings was ik daar nog niet aantoe gekomen, maar ik had wel alvast een opzet van de pagina gemaakt. Het werkend maken ga ik volgende week doen. Deze week ga ik mij focussen op het profiel.
 
 ### CSS
+Naast de styling die ik geef aan de pagina, ben ik ook bezig geweest met de elementen goed neerzetten. Dus gebruik maken van display flex om elementen naast elkaar te zetten, zoals de header of de informatie van de gebruiker. Dan heb ik de labels en inputs naast elkaar gezet net zoals in de schets.
 
 ### Javascript
+
+## Bronnen
+* ChatGPT
+
+## Feedbackvragen
+Geen
+
+## Hulpvragen
+Geen
 
 # Week 8
 Bijna....
@@ -269,6 +284,7 @@ Bijna....
 ### Javascript
 
 ## Bronnen
+* ChatGPT
 * [Check button](https://www.youtube.com/watch?v=OaCkJ3O1PDA)
 * [Overlay](https://codepen.io/imprakash/pen/GgNMXO)
 
