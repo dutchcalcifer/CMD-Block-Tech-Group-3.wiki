@@ -87,8 +87,6 @@ Deze week hebben we gewerkt aan het opzetten van een database in MongoDB en deze
    * Alle CRUD functies staan opgeslagen in de controller file.
    * We hebben hiervoor simpele formulieren gemaakt, die later in het project zullen worden vervangen door de definitieve ontwerpen die zijn gemaakt door de frontenders.
 
-Met deze stappen hebben we een solide basis gelegd voor het werken met onze database en het implementeren van de vereiste functionaliteiten voor ons project.
-
 .env bestand
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/a2d65f72-7d4f-4783-a54c-956874bdc2b6" alt="env" height="80px"><br>
@@ -105,7 +103,7 @@ Database connectie
 1. Is er feedback naar mijn werkhouding en of naar mij in het algemeen?
 
 ## Hulpvragen
-1. Geen
+1. Zijn de schema namen duidelijk aangegeven?
 
 ## Bronnen
 * [CRUD Guide](https://youtu.be/_7UQPve99r4?si=GOr2up59CLoTlQBo)
@@ -118,9 +116,11 @@ Database connectie
 
 # Week 5
 ## Product
-Deze week heb ik onderzoek gedaan naar de Multer package. Multer biedt de mogelijkheid om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project voorziet Multer in alle functionaliteiten die we nodig hebben. Echter, in de toekomst biedt Multer ook de flexibiliteit om te worden gecombineerd met packages die file storage op externe databases mogelijk maakt.
+Deze week heb ik onderzoek gedaan naar de Multer package. Multer biedt de mogelijkheid om media te verwerken en op te slaan tijdens POST requests. Voor de scope van het huidige project voorziet Multer voor alle functionaliteiten die we nodig hebben. Echter bied Multer in de toekomst ook de flexibiliteit om te worden gecombineerd met packages die file storage op externe databases mogelijk maakt.
 
 Multer is een veelgebruikte package in Node project voor het verwerken van bestanden, zoals afbeeldingen en video's, die worden geüpload via formulieren op webpagina's. Het stelt ons in staat om deze bestanden te ontvangen, te verwerken en op te slaan op onze server. De beste manier om data op te slaan voor het scope van dit project is om de bestanden zelf op een aparte folder in ons project op te slaan, en om de titel van dat bestand op te slaan in onze MongoDB database.
+
+Het is ook mogelijk om Multer bestanden direct op te slaan in de tekst database door het bestand de encoden naar base-64. Het voordeel hiervan is dat alle data op een plek staat opgeslagen. Het nadeel is dat dit de maximum bestandsgrote limiteert to 10mb. Het is echter wel mogelijk om het bestand dan te splitten in verschillende stukjes. Ik heb geexperimenteerd met deze mogelijkheden maar het is mij uiteindelijk niet gelukt, en voor de scope van het project is de standaard manier van Multer het beste.
 
 Deze week heb ik ook onderzoek gedaan naar het extern hosten van ons Node project en die vervolgens te koppelen aan een eigen domein. Ik heb verschillende websites gevonden die hostingopties bieden, zoals Vercel, Render en Cyclic. Het is me gelukt om ons project via Render te laten werken op mijn eigen domein.
 
@@ -136,20 +136,22 @@ Deze week hebben we gewerkt aan de integratie van Multer in ons project. Hier vo
    * We hebben aanpassingen gemaakt aan ons gebruikersschema/model om de bestandsnaam van geüploade media op te slaan, zodat deze kunnen worden gekoppeld aan de bijbehorende gebruikers.
 3. Aanpassingen aan de formulieren:
    * De frontenders hebben de formulieren aangepast om multipart/form-data toe te staan, wat nodig is voor het uploaden van bestanden.
-   * Dit zorgt ervoor dat de verzonden data in de backend wordt verdeeld over twee variabelen: req.body voor alle string data en req.files voor alle geüploade bestanden.
+   * Dit zorgt ervoor dat de verzonden data in de backend wordt verdeeld over twee variabelen: ``req.body`` voor alle string data en ``req.files`` voor alle geüploade bestanden.
 4. Aanpassingen aan de CRUD-functionaliteit:
    * We hebben de CRUD-code aangepast om de geüploade media te kunnen verwerken.
+   * Door de POST aan te passen met een ``upload single``` of ```upload any``` functie kan Multer het bestand opslaan.
+   * Multer geeft het bestand ook een nieuwe naam om de vervolgens op te slaan in de database.
 
 Aan het einde van de week zijn we erin geslaagd om media succesvol op te slaan en weer te geven in onze applicatie.
 
 Multer middleware
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/7ca51acd-51ff-4590-95ae-29edb19166d7" alt="File Structure" height="400px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/7ca51acd-51ff-4590-95ae-29edb19166d7" alt="Multer Middleware" height="400px"><br>
 
 Aanpassingen in user schema/model
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/1cbe381a-3ddd-4895-b6d5-22895054760f" alt="File Structure" height="150px">
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cfea8c45-dafa-4197-b158-b64c5fdf8eb8" alt="File Structure" height="150px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/1cbe381a-3ddd-4895-b6d5-22895054760f" alt="User schema 1" height="150px">
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/cfea8c45-dafa-4197-b158-b64c5fdf8eb8" alt="User schema 2" height="150px">
 
 Nieuwe create user function
 
