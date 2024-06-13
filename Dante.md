@@ -69,18 +69,22 @@ Deze week heb ik me verder verdiept in de verschillende NPM packages waarmee we 
 * Dotenv: Dotenv biedt de mogelijkheid om projectvariabelen in een apart bestand (.env) op te slaan. Dit verbetert de veiligheid door gevoelige informatie, zoals database variabelen, buiten de source code te houden. Het wordt beschouwd als een best practice voor het beheren van configuratiegegevens.
 
 ## Process
-Deze week hebben we gewerkt aan het opzetten van een database en deze te verbinden met ons project. Hieronder volgen de stappen die we hebben genomen:
+Deze week hebben we gewerkt aan het opzetten van een database in MongoDB en deze te verbinden met ons project. Hieronder volgen de stappen die we hebben genomen:
 1. Database-configuratie:
+   * We hebben een database aangemaakt via MongoDB en deze via een IP gedeeld zodat onze machines kunnen verbinden via het project.
    * We hebben onze databasevariabelen opgeslagen in ons .env bestand om de veiligheid te verbeteren en om de best practices te volgen.
 2. Onderzoek naar CRUD-functionaliteiten:
    * Tegelijkertijd hebben we onderzoek gedaan naar de verschillende CRUD-functionaliteiten die we nodig hebben voor ons project.
-   * Na het bekijken en maken van oefeningen over Mongoose hebben we besloten om Mongoose boven MongoDB te verkiezen voor onze database-interacties.
+   * Na het bekijken en maken van oefeningen over Mongoose hebben we besloten om Mongoose boven MongoDB te kiezen voor onze database interacties.
    * De keuze voor Mongoose werd gemaakt op basis van de robuustere CRUD-functionaliteiten die het biedt, en de ervaring die ik eerder in de week heb opgedaan met oefeningen over Mongoose.
 3. Opzetten van database model:
    * Later in de week hebben we een opzet gemaakt voor ons database model.
+   * De gebruikers schema bevat alle velden voor een gebruiker zoals de gebruikersnaam, email en wachtwoord.
+   * Het is belangrijk om elk veld correct in te stellen. Bijvoorbeeld om het email veld uniek te maken. En een maximale hoeveelheid characters te definieren voor een beschrijving.
    * Het voordeel van MongoDB is dat we onze schema's gemakkelijk kunnen aanpassen in ons project zonder de database helemaal opnieuw te moeten maken, zoals bij SQL-databases.
 4. Toevoegen van CRUD-functionaliteiten:
    * Uiteindelijk is het gelukt om simpele CRUD-functionaliteiten toe te voegen aan het project.
+   * Alle CRUD functies staan opgeslagen in de controller file.
    * We hebben hiervoor simpele formulieren gemaakt, die later in het project zullen worden vervangen door de definitieve ontwerpen die zijn gemaakt door de frontenders.
 
 Met deze stappen hebben we een solide basis gelegd voor het werken met onze database en het implementeren van de vereiste functionaliteiten voor ons project.
