@@ -371,11 +371,19 @@ Aan de keuze knoppen in registreren en profiel heb ik een kleine animatie toegev
 ![checkbuttonAnimation2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e6d40be-049a-4cbf-bda5-cb5b6011c5a2)
 
 ### Javascript
+(Uitleg over aanpassingen profiel edit, style input en buttons erbij gekomen)
 
 ![profileEdit-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0e1980c7-d065-4f16-8f66-28093a96e4cd)
 ![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
 ![profileEdit-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6ac152d7-36dc-435c-ab92-8974f74fa110)
 
+(Uitleg over aanpassingen registreer knop, stukje Ziggy over progressbar, keuzebuttons style en checkt de inputs)
+
+![registerKnoppen-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/936f628b-03b0-439f-867e-8596b37739ee)
+![registerKnoppen-2](https://github.com/dut
+![registerKnoppen-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/152fe788-e5f7-44b4-b84d-76309ee7a714)
+chcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bc7c6f07-259e-4726-9359-bd072c9d04e6)
+![registerKnoppen-4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e573778-6389-421b-ba10-3d0705d7c11e)
 
 ## Bronnen
 * ChatGPT
@@ -383,4 +391,13 @@ Aan de keuze knoppen in registreren en profiel heb ik een kleine animatie toegev
 * [Overlay](https://codepen.io/imprakash/pen/GgNMXO)
 
 ## Feedbackvragen
-Geen
+* Hoe ziet het nieuwe design van video's eruit?
+* Hoe is de gebruiksvriendelijkheid van settings?
+* Hoe vinden jullie de registreer pagina's qua style en gebruiksvriendelijkheid? 
+
+### Antwoorden
+Het nieuwe video design is overzichtelijk en professioneel. Door video's buiten de form te plaatsen en in een grid, staat het goed in formaat. Verder vinden ze de settings pagina gebruiksvriendelijker omdat er goede focus is gelegd op de feedback die je krijgt als je een actie wilt uitvoeren, zoals je account verwijderen of uitloggen. De tekst is compact en duidelijk. Ook maakt de transition het leuk om de overlay tevoorschijn te halen.
+
+Als laatst zijn de recente wijzigingen aan de registreer pagina's qua design goed en lijken de stappen wat logischer om doorheen te gaan dan voorheen. Dat is omdat er stappen in zaten wat zij toen twijfelachtig vonden en die wij nu veranderd hebben. Deze pagina's waren aan Ziggy, dus hij heeft geboortedatum veranderd in 18+, de splitsing van band of solo naar alleen band, gender weggehaald en een pagina toegevoegd waarbij je het aantal bandleden kan aangeven.
+
+(nieuwste registratie pagina's laten zien)
