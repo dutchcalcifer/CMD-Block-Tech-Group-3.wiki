@@ -168,28 +168,32 @@ Nieuwe create user function
 
 # Week 6
 ## Product
-Deze week heb ik mij gericht op het experimenteren met websitehosting. Ik heb verschillende platforms uitgeprobeerd, maar uiteindelijk ben ik beland bij het gebruik van een VPS (Virtual Private Server). Een VPS biedt de mogelijkheid om vrijwel alles te doen op een eigen serveromgeving.
+Deze week heb ik mij gericht op het experimenteren met websitehosting. Ik heb verschillende platforms onderzocht, maar uiteindelijk ben ik beland bij het gebruik van een VPS (Virtual Private Server). Een VPS biedt de mogelijkheid om vrijwel alles te doen op een eigen serveromgeving.
 
-Ik heb een kleine VPS gehuurd bij Hetzner met 4 GB RAM en 2 cores. De server wordt gehost in Duitsland en ik kan er via een SSH-key verbinding mee maken. De VPS draait op Ubuntu Terminal, wat even wennen is in vergelijking met GUI systemen zoals Windows en MacOS.
+Ik heb een kleine VPS gehuurd bij Hetzner met 4 GB RAM en 2 cores. De server wordt gehost in Duitsland en ik kan er via een SSH-key verbinding mee maken. De VPS draait op Ubuntu Terminal, wat even wennen is in vergelijking met GUI systemen zoals Windows of MacOS.
 
-Om de VPS te testen heb ik een Node-project geïnstalleerd en alles werkt via localhost. Ik hoef alleen het server IP-adres en het poortnummer in te vullen in mijn browser om het project te kunnen gebruiken.
+Om de VPS te testen heb ik een Node-project geïnstalleerd en alles werkt via localhost. Om de localhost op elke machine te kunnen bereiken moet je alleen het server IP plus de port invullen in de URL balk.
 
-In de toekomst wil ik certificaten toevoegen en een domein koppelen aan de VPS. Maar voor nu en voor de scope van dit project zie ik mijn werk als voldoende.
+In de toekomst wil ik certificaten toevoegen en een domein koppelen aan de VPS. Op dit moment bereik ik de website met alleen HTTP. Wat van nature onveilig is. Het internet in het algemeen is niet gebouwd op security. Door in de toekomst een certificaat toe te voegen kan ik mijn website bereiken via HTTPS.
 
 ## Process
-Deze week heb ik voornamelijk geholpen bij het correct programmeren van alle backend functionaliteiten.De frontenders zijn bezig geweest met alle views programmeren, en wij hebben gewerkt aan het aanmaken van routes voor die verschillende pagina's, waaronder de "foryou" pagina, instellingen, profiel, registratie en de inlog- en uitlogroutes.
+Deze week heb ik voornamelijk geholpen bij het correct programmeren van alle backend functionaliteiten. De frontenders zijn bezig geweest met alle views programmeren, en wij hebben gewerkt aan het aanmaken van routes voor die verschillende pagina's, waaronder de "foryou" pagina, instellingen, profiel, registratie en de inlog- en uitlogroutes.
 1. Backend functionaliteiten:
    * Met de informatie van de frontenders heb ik nieuwe routes en controller functies aangemaakt voor de verschillende views.
    * De nieuwe controller aanpassingen zijn voornamelijk CRUD updates en bug fixes.
+
+2. Sessions en login:
+   * We hebben een login gemaakt waar een email word gechecked of het daadwerkelijk bestaat, vervolgens checkt het of de wachtwoorden overheen komen. Ten slotte word een nieuwe session cookie aangemaakt.
    * Route aanpassingen zijn gemaakt om verschillende pagina's alleen toegankelijk te maken wanneer een gebruiker is ingelogd.
+   * Als die routes worden ingetyped in de browser zonder eerst in te loggen word de gebruiker naar de login pagina geredirect.
 
 Gedeelte van de routes
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/08974363-82ec-40c6-b1ce-9209ec2a9694" alt="File Structure" height="700px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/08974363-82ec-40c6-b1ce-9209ec2a9694" alt="Routes" height="700px"><br>
 
 Update gebruiker functie
 
-<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/6a551803-1bf2-4c49-ac7b-12c59e43a49d" alt="File Structure" height="500px"><br>
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/6a551803-1bf2-4c49-ac7b-12c59e43a49d" alt="gebruiker functie" height="500px"><br>
 
 ## Feedbackvragen
 1. Geen
