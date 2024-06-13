@@ -195,6 +195,10 @@ Update gebruiker functie
 
 <img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/6a551803-1bf2-4c49-ac7b-12c59e43a49d" alt="gebruiker functie" height="500px"><br>
 
+Login functie
+
+<img src="https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/62878940/7a91a740-8158-4c8b-aa61-31a7229ed358" alt="gLogin functie" height="500px"><br>
+
 ## Feedbackvragen
 1. Geen
 
@@ -206,7 +210,7 @@ Update gebruiker functie
 
 # Week 7
 ## Product
-Deze week heb ik weinig onderzoek gedaan naar nieuwe technologieën. In plaats daarvan heb ik me voornamelijk gericht op het ondersteunen van mijn teamleden en het schrijven van comments in de code. Door gedetailleerde comments toe te voegen, wordt de code beter te begrijpen en te onderhouden.
+Deze week heb ik weinig onderzoek gedaan naar nieuwe technologieën. In plaats daarvan heb ik me voornamelijk gericht op het ondersteunen van mijn teamleden en het schrijven van comments in de code. Door gedetailleerde comments toe te voegen, wordt de code beter te begrijpen en te onderhouden. Niet alleen voor de developer zelf, maar ook voor andere devs die de code proberen te snappen of aan te passen in de toekomst.
 
 ## Process
 Deze week hebben we grote delen van de applicatie afgerond en als team besproken hoe we het project willen afsluiten. Hieronder volgt een overzicht van de belangrijkste stappen en aanpassingen die we hebben gedaan:
@@ -215,10 +219,12 @@ Deze week hebben we grote delen van de applicatie afgerond en als team besproken
 2. Email verificatie en wachtwoord reset:
    * Hoewel we niet voldoende tijd hebben om de functionaliteiten voor email verificatie en wachtwoord reset volledig in de applicatie in te bouwen, probeert Laurens deze functionaliteiten te testen en te integreren in een eigen branch.
 3. Aanpassingen aan routing en controllers:
-   * We hebben wijzigingen aangebracht in de routing en controllers met betrekking tot de verwerking van Multer-bestanden.
-   * Tijdens de eerdere implementatie van de backend voor Multer-bestanden werd niet goed nagedacht over hoe gebruikers eenvoudig nieuwe bestanden kunnen toevoegen en verwijderen. Hierdoor heb ik deze week nieuwe routes en controller functies aangemaakt en geprogrammeerd.
+   * We hebben wijzigingen aangebracht in de routing en controllers met betrekking tot de verwerking van Multer bestanden.
+   * Tijdens de eerdere implementatie van de backend voor Multer bestanden werd niet goed nagedacht over hoe gebruikers eenvoudig nieuwe bestanden kunnen toevoegen en verwijderen. Hierdoor heb ik deze week nieuwe routes en controller functies aangemaakt en geprogrammeerd.
+   * Het bewerken van de profiel en het toevoegen en verwijderen van media is nu gesplitst.
 4. Ondersteuning van frontenders:
    * Ik heb de frontenders geholpen met het correct programmeren van de verschillende formulieren in de applicatie.
+   * Het is belangrijk dat alle formulier namen in de views koppen met de schema namen. Fouten hierin zijn vaak moeilijk te spotten maar zorgt er wel voor dat een hele applicatie kan crashen.
 
 ## Feedbackvragen
 1. Geen
@@ -244,8 +250,11 @@ Deze week heb ik mij voornamelijk gericht op het schrijven van de documentatie e
    * Gedurende de week heb ik regelmatig samengewerkt met mijn teamleden om de laatste foutmeldingen te verhelpen. Veel van deze fouten waren het gevolg van verkeerde variabelnamen en andere kleine maar kritieke issues.
 3. Mergen van code:
    * In de laatste dagen van de week zijn we bezig geweest met het mergen van onze code. Dit is altijd spannend of er merge conflicts komen en of de code nog goed werkt na de merge.
+   * Uiteindelijk is het mergen gelukt. Niet zonder paar merge conflicts, maar geen extreme gevallen.
 4. Bug testen:
    * Wij hebben na de merge nog bug testen uitgevoerd door alle functionaliteiten goed te testen en edge cases te voorkomen.
+5. Laatste puntjes op de i:
+   * We hebben nog code comments toegevoegd en ongebruikte code verwijderd.
 
 ## Feedbackvragen
 1. Geen
