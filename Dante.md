@@ -139,7 +139,7 @@ Deze week hebben we gewerkt aan de integratie van Multer in ons project. Hier vo
    * Dit zorgt ervoor dat de verzonden data in de backend wordt verdeeld over twee variabelen: ``req.body`` voor alle string data en ``req.files`` voor alle geüploade bestanden.
 4. Aanpassingen aan de CRUD-functionaliteit:
    * We hebben de CRUD-code aangepast om de geüploade media te kunnen verwerken.
-   * Door de POST aan te passen met een ``upload single``` of ```upload any``` functie kan Multer het bestand opslaan.
+   * Door de POST aan te passen met een ``upload single`` of ``upload any`` functie kan Multer het bestand opslaan.
    * Multer geeft het bestand ook een nieuwe naam om de vervolgens op te slaan in de database.
 
 Aan het einde van de week zijn we erin geslaagd om media succesvol op te slaan en weer te geven in onze applicatie.
