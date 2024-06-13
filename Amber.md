@@ -206,7 +206,6 @@ Registratie is de form en voor de partials hoeften wij alleen wat losse HTML toe
 Registreer pagina
 
 ![registration-code](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/d0b5714c-f929-4708-a231-ff32b3360cb2)
-ter)
 
 Beschrijving toevoegen
 
