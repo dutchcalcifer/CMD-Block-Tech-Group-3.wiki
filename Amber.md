@@ -359,14 +359,27 @@ Dit is de nieuwe structuur van het profiel:
 ![profile-video](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ba9af4a6-fb26-41e2-9ae9-107b0364e022)
 
 ### CSS
-Omdat ik dus de preview heb toegevoegd, moest deze ook gestyled worden en volledig in de preview passen. Dat heb ik gedaan door.....
+Omdat ik dus de preview heb toegevoegd, moest deze ook gestyled worden en volledig in de preview passen. Dat heb ik gedaan door object-fit op cover te doen en de hoogte en breedte op 100% te doen. Hierdoor blijft de video even groot als het element waar het in zit. De overflow zorgt er dan nog voor dat de overlappende elementen binnen het kader blijven.
 
+![profile-grid](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/eea64878-a271-4a20-b058-8245ed4a1b42)
+![profile-videoSize](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/85e9ca15-5f45-49b9-b995-e74d55a488cf)
+
+Voor de settings overlay heb ik een .overlay gemaakt, deze gestyled en een transition gegeven waardoor deze langzaam verschijnt en verdwijnt.
+
+![settings-overlayCSS](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/84be1a0b-4600-4946-bcd8-3abda3a3eb8f)
+![settings-overlayCSS-transition](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0297a313-24a3-4ab5-abc1-951c4eae987f)
+
+Aan de keuze knoppen in registreren en profiel heb ik een kleine animatie toegevoegd. Als je erop klikt knippert de checkbox een beetje en vult zichzelf daarna met de kleur paar met een vink erin. Ik vond het wat speelser en anders dan gewoon alleen de checkbox laten vullen met een transition.
+
+![checkbuttonAnimation](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c5c7016e-7347-4b51-ad87-cb4f88061ac7)
+![checkbuttonAnimation2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e6d40be-049a-4cbf-bda5-cb5b6011c5a2)
 
 ### Javascript
 
 ![profileEdit-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0e1980c7-d065-4f16-8f66-28093a96e4cd)
 ![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
 ![profileEdit-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6ac152d7-36dc-435c-ab92-8974f74fa110)
+
 
 ## Bronnen
 * ChatGPT
