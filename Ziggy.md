@@ -212,7 +212,8 @@ Deze week zijn wij als frontenders dieper gedoken in de functionaliteiten van de
 Begin deze week heb ik de html opgezet voor de for you page, ik had geen idee hoe ik dynamische data daadwerkelijk kon weergeven, dus heb ik hulp gevraagd aan mijn teamgenoten. Dante had de tijd genomen om mij in zijn vrije tijd een uitbundige uitleg te geven over hoe dit in zijn werk gaat. Hierdoor kon ik verder zonder problemen.
 
 Hier is een voorbeeld van een stukje dynamische data + een foreach om meerdere genres per gebruiker naast erlkaar te weergeven
-![Schermafbeelding 2024-06-10 113452](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/a48c3f16-8fcd-48c4-aeeb-47000d0cca01)
+![Schermafbeelding 2024-06-14 114608](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/9300b21b-f35b-44d8-9bb0-06467b1b6887)
+
 
 ![Schermafbeelding 2024-06-10 115534](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/fd09b455-2564-4226-a0f4-e42198b38815)
 
