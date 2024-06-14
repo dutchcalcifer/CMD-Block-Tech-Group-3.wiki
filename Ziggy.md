@@ -312,6 +312,12 @@ Deze week hebben wij ons product afgerond en zijn we tot een geheel werkend prod
 ## Product
 Persoonlijk heb ik nog een sorteer fucntie gemaakt en vooral gekeken naar wat voor kleine aanpassingen ik kan maken om de app toegankelijker te maken. Ook heb ik nog wat css gedaan voor de registratie.
 
+### Branches
+Deze laatste dagen moesten Amber en ik beide vaak in het zelfde bestand werken, wat niet handig was, omdat dit conflicts oplevert. Om dit te voorkomen hebben wij beide neiwue branches aangemaakt om conflicts te voorkomen. Nadat wij klaar waren, hebben we dit weer samen gemerged naar de development branch.
+![Schermafbeelding 2024-06-14 121504](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/ce164333-6dff-4352-865d-3fac15c1888e)
+
+
+
 ### Javascript
 #### Sorteer functie
 Dit was tot nu toe de moeilijkste functie die ik heb gemaakt. Dit kwam doordat er veel elementen voor nodig waren die ik tot nu toe in dit project nog niet heb gebruikt. Omdat we toch een sorteerfunctie wouden heb ik heel wat research moeten doen en heb ik ook voor een deel chatGPT gebruikt. 
