@@ -395,21 +395,25 @@ chcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bc7c6f07-259e-4726-9359-bd072
 Sommige zijn nieuw en sommige zijn aangepast. Dit zijn nu de definitieve versies van registratie:
 
 Leeftijd verifiëren
+
 Aangeven of je boven de 18 bent, anders mag je geen account aanmaken
  
 ![Registreren1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/1235d805-1ff8-4289-9366-dca48da19c15)
 
 Aantal members
+
 In plaats van allemaal stappen maken om ieder bandlid toe te voegen, hebben we besloten het simpeler te maken en een pagina te maken om de aantal band members aan te geven.
 
 ![Registreren2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/5b306943-ddfd-42fe-b1e0-fd6a8820ea78)
 
 Naam band
+
 Daarna geef je je bandnaam op in plaats van iedereens naam.
 
 ![Registreren3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/66e9978c-93c6-4946-9fe9-efb2d3fa7d33)
 
 Genres en instrumenten aangeven
+
 Deze pagina's zijn het zelfde gebleven
 
 ![Registreren4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/d1cfc69f-c2b3-49bd-ab40-00f54ab90cbd)
@@ -417,26 +421,31 @@ Deze pagina's zijn het zelfde gebleven
 ![Registreren5](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ec2b7be8-ae8d-423b-9cfc-528f61cf5ca2)
 
 Video's toevoegen
+
 Helaas lukte de video preview niet meer, dus heb ik het op deze manier opgelost. Geen preview, maar wel kunnen uploaden.
 
 ![Registreren6](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/829ea0bb-437b-4128-9078-84eb4d6c9488)
 
 Beschrijving toevoegen
+
 Aangezien je niet meer iedereens naam, geslacht en leeftijd kan dat eventueel in de beschrijving. Hierin vertel je kort en krachtig over je band tot maximaal 125 karakters.
 
 ![Registreren7](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/faca9b8e-d07e-4a40-834e-56bfbbe5346a)
 
 Locatie toevoegen
+
 Aangezien bands graag iemand willen die in de buurt wonen, vul je je locatie in om andere bands of artiesten in jouw buurt te kunnen zien.
 
 ![Registreren8](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/8b951c5d-90f3-4289-94e3-99104643973d)
 
 Account aanmaken
+
 Als laatst vul je je email in en een nieuw wachtwoord. De 'Next' button is veranderd naar een 'Submit' button, omdat het de laatste pagina is.
 
 ![Registreren9](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/a6808954-5af1-4bcd-b8bb-022cc58f27f8)
 
 Account gelukt
+
 Eenmaal als alles goed is gelukt en het account opgeslagen is, kan je meteen inloggen en nieuwe connecties maken.
 
 ![Registreren10](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/3704a42f-4740-4ce8-ad46-4f1a1ab0d3c1)
