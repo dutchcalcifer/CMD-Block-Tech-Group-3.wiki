@@ -382,13 +382,11 @@ Na het toevoegen van nieuwe elementen, is de javascript code voor het editten va
 ![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
 ![profileEdit-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6ac152d7-36dc-435c-ab92-8974f74fa110)
 
-(Uitleg over aanpassingen registreer knop, stukje Ziggy over progressbar, keuzebuttons style en checkt de inputs)
 Dit geldt ook voor de 'Next' en 'Previous' buttons. Daar heb ik dezelfde check toegevoegd als dat van profiel. Dat er dus een class wordt toegevoegd wanneer erop geklikt wordt en dus de animatie aanstaat. Verder is de partial code wat aangepast. Naast dat het ervoor zorgt dat je door de pagina's kan klikken, laadt het ook de content die erin zit. Niet dat je alle content in een pagina krijgt.
 
 ![registerKnoppen-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/936f628b-03b0-439f-867e-8596b37739ee)
 ![registerKnoppen-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/2d343e47-ce40-4488-a56f-a9e24f609f61)
 ![registerKnoppen-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/152fe788-e5f7-44b4-b84d-76309ee7a714)
-chcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bc7c6f07-259e-4726-9359-bd072c9d04e6)
 ![registerKnoppen-4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e573778-6389-421b-ba10-3d0705d7c11e)
 
 ### Nieuwe pagina's registratie
