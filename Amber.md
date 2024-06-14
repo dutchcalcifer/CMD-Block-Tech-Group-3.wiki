@@ -376,7 +376,7 @@ Aan de keuze knoppen in registreren en profiel heb ik een kleine animatie toegev
 ![checkbuttonAnimation2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e6d40be-049a-4cbf-bda5-cb5b6011c5a2)
 
 ### Javascript
-(Uitleg over aanpassingen profiel edit, style input en buttons erbij gekomen)
+Na het toevoegen van nieuwe elementen, is de javascript code voor het editten van de profiel pagina nog wat veranderd.  
 
 ![profileEdit-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0e1980c7-d065-4f16-8f66-28093a96e4cd)
 ![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
@@ -389,6 +389,57 @@ Aan de keuze knoppen in registreren en profiel heb ik een kleine animatie toegev
 ![registerKnoppen-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/152fe788-e5f7-44b4-b84d-76309ee7a714)
 chcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bc7c6f07-259e-4726-9359-bd072c9d04e6)
 ![registerKnoppen-4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e573778-6389-421b-ba10-3d0705d7c11e)
+
+### Nieuwe pagina's registratie
+Sommige zijn nieuw en sommige zijn aangepast. Dit zijn nu de definitieve versies van registratie:
+
+Leeftijd verifiëren
+Aangeven of je boven de 18 bent, anders mag je geen account aanmaken
+ 
+![Registreren1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/1235d805-1ff8-4289-9366-dca48da19c15)
+
+Aantal members
+In plaats van allemaal stappen maken om ieder bandlid toe te voegen, hebben we besloten het simpeler te maken en een pagina te maken om de aantal band members aan te geven.
+
+![Registreren2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/5b306943-ddfd-42fe-b1e0-fd6a8820ea78)
+
+Naam band
+Daarna geef je je bandnaam op in plaats van iedereens naam.
+
+![Registreren3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/66e9978c-93c6-4946-9fe9-efb2d3fa7d33)
+
+Genres en instrumenten aangeven
+Deze pagina's zijn het zelfde gebleven
+
+![Registreren4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/d1cfc69f-c2b3-49bd-ab40-00f54ab90cbd)
+
+![Registreren5](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/ec2b7be8-ae8d-423b-9cfc-528f61cf5ca2)
+
+Video's toevoegen
+Helaas lukte de video preview niet meer, dus heb ik het op deze manier opgelost. Geen preview, maar wel kunnen uploaden.
+
+![Registreren6](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/829ea0bb-437b-4128-9078-84eb4d6c9488)
+
+Beschrijving toevoegen
+Aangezien je niet meer iedereens naam, geslacht en leeftijd kan dat eventueel in de beschrijving. Hierin vertel je kort en krachtig over je band tot maximaal 125 karakters.
+
+![Registreren7](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/faca9b8e-d07e-4a40-834e-56bfbbe5346a)
+
+Locatie toevoegen
+Aangezien bands graag iemand willen die in de buurt wonen, vul je je locatie in om andere bands of artiesten in jouw buurt te kunnen zien.
+
+![Registreren8](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/8b951c5d-90f3-4289-94e3-99104643973d)
+
+Account aanmaken
+Als laatst vul je je email in en een nieuw wachtwoord. De 'Next' button is veranderd naar een 'Submit' button, omdat het de laatste pagina is.
+
+![Registreren9](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/a6808954-5af1-4bcd-b8bb-022cc58f27f8)
+
+Account gelukt
+Eenmaal als alles goed is gelukt en het account opgeslagen is, kan je meteen inloggen en nieuwe connecties maken.
+
+![Registreren10](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/3704a42f-4740-4ce8-ad46-4f1a1ab0d3c1)
+
 
 ## Bronnen
 * ChatGPT
@@ -405,5 +456,3 @@ chcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bc7c6f07-259e-4726-9359-bd072
 Het nieuwe video design is overzichtelijk en professioneel. Door video's buiten de form te plaatsen en in een grid, staat het goed in formaat. Verder vinden ze de settings pagina gebruiksvriendelijker omdat er goede focus is gelegd op de feedback die je krijgt als je een actie wilt uitvoeren, zoals je account verwijderen of uitloggen. De tekst is compact en duidelijk. Ook maakt de transition het leuk om de overlay tevoorschijn te halen.
 
 Als laatst zijn de recente wijzigingen aan de registreer pagina's qua design goed en lijken de stappen wat logischer om doorheen te gaan dan voorheen. Dat is omdat er stappen in zaten wat zij toen twijfelachtig vonden en die wij nu veranderd hebben. Deze pagina's waren aan Ziggy, dus hij heeft geboortedatum veranderd in 18+, de splitsing van band of solo naar alleen band, gender weggehaald en een pagina toegevoegd waarbij je het aantal bandleden kan aangeven.
-
-(nieuwste registratie pagina's laten zien)
