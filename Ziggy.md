@@ -316,6 +316,8 @@ Persoonlijk heb ik nog een sorteer fucntie gemaakt en vooral gekeken naar wat vo
 Deze laatste dagen moesten Amber en ik beide vaak in het zelfde bestand werken, wat niet handig was, omdat dit conflicts oplevert. Om dit te voorkomen hebben wij beide neiwue branches aangemaakt om conflicts te voorkomen. Nadat wij klaar waren, hebben we dit weer samen gemerged naar de development branch.
 ![Schermafbeelding 2024-06-14 121504](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/ce164333-6dff-4352-865d-3fac15c1888e)
 
+Hierna hebben wij door elkaars werk gelopen dus een test en gezocht naar bugs. Vervolgens hebben wij de resulataten getackeld en aangepast
+![Schermafbeelding 2024-06-14 122701](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/2339ec91-8172-458a-8a6b-e7f3d422fb12)
 
 
 ### Javascript
