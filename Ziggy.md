@@ -303,7 +303,15 @@ Ik was deze week niet aanwezig bij de feedback omdat ik ziek was, maar wij hebbe
 
 ## Hulpvragen
 1. Kan er een nieuwe route worden gemaakt om het profiel van een gebruiker (niet eigen acc) te zien?
-2. Het lukt mij niet om een geuploade video van een gebruiker te weergeven, hoe zou ik dit kunenn doen?
+2. Het lukt mij niet om een geuploade video van een gebruiker te weergeven, hoe zou ik dit kunnen doen?
+
+## Resultaat van de vragen
+1. Dit was oke en ik heb een ander design gemaakt
+![Schermafbeelding 2024-06-14 123749](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/942c6bbc-c3e7-47bc-9131-e5f0612b8782)
+
+2. Dante heeft mij hierbij op school geholpen en alles werkte
+![Schermafbeelding 2024-06-14 123821](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/84a8cad0-18a7-460b-953e-1b0379e38a9e)
+
 
 # Week 8
 ## Process
