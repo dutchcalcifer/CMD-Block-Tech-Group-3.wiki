@@ -338,7 +338,7 @@ Ik heb ervoor gezorgd dat er ook gezocht kan worden als er filters aan staan en 
 Ik heb ervoor gezorgd dat gebruikers alleen hun form kunnen submitten wanneer ze bij de laatste stap van registratie zijn. Dit voorkomt vroegtijdige errors.
 ![Schermafbeelding 2024-06-13 230522](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/91463383/dee04072-b1da-46fc-a30a-483ef1f4d2bd)
 
-#Bronnen
+# Bronnen
 [Iconen](https://www.svgrepo.com/collection/smoothie-line-icons/)
 [ChatGPT](https://chatgpt.com)
 [W3Schools](https://www.w3schools.com/)
