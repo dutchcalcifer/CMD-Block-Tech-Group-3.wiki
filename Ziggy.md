@@ -183,7 +183,7 @@ Voor het stijlen van de buttons was het alleen nodig dat ik het juiste id aanspr
 
 
 ### Javascript
-Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen
+Ik heb een functie geschreven waardoor de progressbar verder gaat wanneer je verder gaat met de registreer stappen. Dit zorgt ervoor dat de gebruiker altijd op de hoogte is van hoever in het proces hij/zij zich bevindt.
 
 #### progressbar 
 Eerst declareer ik de current step met let omdat dit nummer kan veranderen en daarna de dom elementen met const omdat deze elementen vaststaan in de html. Daarna voeg ik een eventlistener toe aan de knoppen zodat deze interactief worden. Als eerste voor de next knop controleer ik of er nog ruimte is voor het activeren, zo ja, dan geef ik de huidige step van de progressbar een class die ik stijl met css. 
