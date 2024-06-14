@@ -376,16 +376,17 @@ Aan de keuze knoppen in registreren en profiel heb ik een kleine animatie toegev
 ![checkbuttonAnimation2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e6d40be-049a-4cbf-bda5-cb5b6011c5a2)
 
 ### Javascript
-Na het toevoegen van nieuwe elementen, is de javascript code voor het editten van de profiel pagina nog wat veranderd.  
+Na het toevoegen van nieuwe elementen, is de javascript code voor het editten van de profiel pagina nog wat veranderd. Deze code heeft extra functionaliteit voor het beheren van de media invoervelden, een toggle voor de zichtbaarheid van checks binnen de profielkeuzeknoppen en het toevoegen van een class aan de invoervelden tijdens het bewerken. 
 
 ![profileEdit-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/0e1980c7-d065-4f16-8f66-28093a96e4cd)
 ![profileEdit-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/c98db975-82aa-4273-9851-316396761968)
 ![profileEdit-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6ac152d7-36dc-435c-ab92-8974f74fa110)
 
 (Uitleg over aanpassingen registreer knop, stukje Ziggy over progressbar, keuzebuttons style en checkt de inputs)
+Dit geldt ook voor de 'Next' en 'Previous' buttons. Daar heb ik dezelfde check toegevoegd als dat van profiel. Dat er dus een class wordt toegevoegd wanneer erop geklikt wordt en dus de animatie aanstaat. Verder is de partial code wat aangepast. Naast dat het ervoor zorgt dat je door de pagina's kan klikken, laadt het ook de content die erin zit. Niet dat je alle content in een pagina krijgt.
 
 ![registerKnoppen-1](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/936f628b-03b0-439f-867e-8596b37739ee)
-![registerKnoppen-2](https://github.com/dut
+![registerKnoppen-2](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/2d343e47-ce40-4488-a56f-a9e24f609f61)
 ![registerKnoppen-3](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/152fe788-e5f7-44b4-b84d-76309ee7a714)
 chcalcifer/CMD-Block-Tech-Group-3/assets/143938031/bc7c6f07-259e-4726-9359-bd072c9d04e6)
 ![registerKnoppen-4](https://github.com/dutchcalcifer/CMD-Block-Tech-Group-3/assets/143938031/6e573778-6389-421b-ba10-3d0705d7c11e)
